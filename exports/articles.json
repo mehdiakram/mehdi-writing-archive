@@ -1,5 +1,60 @@
 [
   {
+    "archive_id": "shamokaldarpon-6538",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6538,
+    "title": "Royal Motion Effects: Elementor-এ ফ্রি Parallax, Mouse Track ও Sticky সেকশন তৈরির সহজ সমাধান",
+    "slug": "royalmotioneffects-extension-elementor",
+    "language": "bn",
+    "excerpt": "ক্লায়েন্টের জন্য ল্যান্ডিং পেজ কিংবা নিজের WooCommerce স্টোরের প্রোডাক্ট পেজ সাজাতে গেলে একটা সাধারণ চাহিদা প্রায়ই সামনে আসে। লম্বা প্রাইসিং টেবিল বা পণ্যের বিবরণের পাশে অর্ডার বক্স ও সাইডবারটি যেন স্ক্রল করার সময় আটকে থাকে, অথবা হিরো সেকশনের ছবিগুলো স্ক্রল ও মাউসের নড়াচড়ার সাথে হালকা ভেসে ওঠে। কিন্তু Elementor-এর ফ্রি ভার্সনে Scrolling Motion Effects এবং […]",
+    "published_at": "2026-11-29T09:31:56",
+    "modified_at": "2026-11-29T09:31:56",
+    "original_url": "https://www.shamokaldarpon.com/6538/royalmotioneffects-extension-elementor",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Elementor Motion Effects Free",
+      "Mouse Track Effects",
+      "Parallax Scrolling WordPress",
+      "Royal Addons",
+      "Sticky Sidebar Elementor"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-motioneffects.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalmotioneffects-extension-elementor.md",
+    "content_hash": "a8ffc2d362cde7a07f6283f35adc9a97852a37395efe4853f813c48628655211"
+  },
+  {
+    "archive_id": "royaltechbd-4625",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4625,
+    "title": "Create Interactive Expanding Image Galleries in Elementor with Royal Image Accordion",
+    "slug": "royalimageaccordion-widget-elementor",
+    "language": "en",
+    "excerpt": "Static image grids often take up huge vertical space on landing pages while still looking ordinary. When you want visitors to interact with your photography, services, or product collections without leaving the hero or showcase fold, an expanding Image Accordion immediately creates movement, depth, and curiosity. In Part 4 of our new widgets series, we […]",
+    "published_at": "2026-11-29T09:02:09",
+    "modified_at": "2026-11-29T09:02:09",
+    "original_url": "https://www.royaltechbd.com/royalimageaccordion-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Elementor Image Accordion",
+      "Expanding Image Gallery",
+      "Interactive Showcase Elementor",
+      "Royal Addons"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-image-accordion.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalimageaccordion-widget-elementor.md",
+    "content_hash": "b813aeb586035b5ce71900ffd1c27aeae782194e1b49a90abacbefa0865dc09b"
+  },
+  {
     "archive_id": "royaltechbd-4623",
     "source": "royaltechbd",
     "source_name": "Royal Technologies",
