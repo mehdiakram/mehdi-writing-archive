@@ -1,5 +1,104 @@
 [
   {
+    "archive_id": "royaltechbd-4627",
+    "title": "Keep Long Pages Clean with Smooth Read More Toggles Using Royal Unfold for Elementor",
+    "slug": "royalunfold-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-11-30T09:42:35",
+    "year": "2026",
+    "excerpt": "Long product descriptions, detailed legal notes, and SEO-rich category copy are great for search engines—but dumping walls of text directly onto a landing page overwhelms visitors and pushes key calls to action below the fold. At the same time, hiding content completely behind tabs can bury important context. In Part 5 of our new widgets […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Elementor Read More Widget",
+      "Expand Collapse Widget",
+      "Unfold Content Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-unfold.jpg",
+    "original_url": "https://www.royaltechbd.com/royalunfold-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalunfold-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6540",
+    "title": "Royal Display Conditions: Elementor-এ ১০টি শর্তে কনটেন্ট দেখানো ও লুকানোর সহজ সমাধান",
+    "slug": "displayconditions-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-11-30T09:40:06",
+    "year": "2026",
+    "excerpt": "ওয়েবসাইট পরিচালনার সময় আমাদের প্রায়ই একই পেজে ভিজিটরভেদে ভিন্ন কনটেন্ট দেখানোর প্রয়োজন পড়ে। যেমন, লগইন করা ক্রেতাদের জন্য ভিআইপি অফার দেখানো, নির্দিষ্ট সময়ের জন্য হলিডে কুপন চালু রাখা, কিংবা ভিজিটরের অপারেটিং সিস্টেম ও দেশ অনুযায়ী আলাদা ডাউনলোড বাটন বা শিপিং নোটিশ দেখানো। সাধারণত এই কাজগুলো করতে গেলে আলাদা থার্ড-পার্টি কন্ডিশনাল লজিক প্লাগইন ইনস্টল করতে হয় […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Display Conditions Elementor",
+      "Royal Addons",
+      "ওয়ার্ডপ্রেস লজিক এক্সটেনশন",
+      "কন্ডিশনাল ভিজিবিলিটি"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-displayconditions.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6540/displayconditions-extension-elementor",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/displayconditions-extension-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6889",
+    "title": "Royal WP2Buffer: ওয়ার্ডপ্রেস থেকে Buffer-এ অটো-পাবলিশিংয়ের শক্তিশালী ও পরিপূর্ণ সমাধান",
+    "slug": "royal-wp2buffer",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-11-29T13:39:59",
+    "year": "2026",
+    "excerpt": "একটি ওয়ার্ডপ্রেস ব্লগ, নিউজ পোর্টাল কিংবা WooCommerce ই-কমার্স সাইট চালানোর ক্ষেত্রে সবচেয়ে সময়সাপেক্ষ কাজগুলোর একটি হলো—প্রতিটি নতুন আর্টিকেল বা প্রোডাক্ট প্রকাশের পর সেগুলো আলাদা আলাদা সোশ্যাল মিডিয়া প্ল্যাটফর্মে শেয়ার করা। Facebook Page, Instagram, Google Business Profile, X (Twitter), LinkedIn কিংবা Pinterest—প্রতিটি প্ল্যাটফর্মের জন্য আলাদা টেক্সট ফরম্যাটিং, হ্যাশট্যাগ, ছবি ও শিডিউল ঠিক করা বেশ ঝামেলার। এই […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "social media automation",
+      "Buffer Auto Post",
+      "Evergreen Auto Repost",
+      "Facebook Auto Post",
+      "Google Business Profile",
+      "Royal WP2Buffer",
+      "WooCommerce Auto Share",
+      "WordPress Plugin",
+      "WordPress to Buffer",
+      "ওয়ার্ডপ্রেস প্লাগইন"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-wp2buffer.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6889/royal-wp2buffer",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-wp2buffer.md"
+  },
+  {
+    "archive_id": "royaltechbd-4975",
+    "title": "Royal WP2Buffer: The Complete WordPress-to-Buffer Social Media Automation Plugin",
+    "slug": "royal-wp2buffer",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-11-29T13:14:10",
+    "year": "2026",
+    "excerpt": "Publishing great content on WordPress is only half the battle—getting it consistently in front of your audience across every social platform is what drives sustainable traffic, engagement, and sales. Yet manually formatting posts, resizing images, adding hashtags, and copying links across Facebook, Instagram, LinkedIn, Google Business Profile, and X quickly eats up hours every week. […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins"
+    ],
+    "tags": [],
+    "featured_image": "media/royaltechbd/royal-wp2buffer.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-wp2buffer/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-wp2buffer.md"
+  },
+  {
     "archive_id": "shamokaldarpon-6538",
     "title": "Royal Motion Effects: Elementor-এ ফ্রি Parallax, Mouse Track ও Sticky সেকশন তৈরির সহজ সমাধান",
     "slug": "royalmotioneffects-extension-elementor",

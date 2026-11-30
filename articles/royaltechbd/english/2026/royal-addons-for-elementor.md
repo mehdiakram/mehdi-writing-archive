@@ -17,8 +17,8 @@ categories:
 - Our Plugins
 - Royal Addons for Elementor
 tags: []
-content_hash: 212d69fcc13e79f39c3c803b644dfe8fad85d9e0af93fff23e4b80aa0c37ce6f
-archived_at: '2026-11-28T06:34:42.502632+00:00'
+content_hash: f954aab3eb075166f9953e72018c68a34bf96f00be7c7ff9ac5c880ebae4837d
+archived_at: '2026-11-30T06:34:24.642020+00:00'
 ---
 
 ###### ✦ Royal Addons for Elementor ✦
@@ -309,6 +309,74 @@ Step 03
 
 Drop any widget, style it with Elementor's full control panel, and publish. Full live preview included throughout.
 
+FREE & PRO PRICING (USD & BDT)
+
+## Start Free or Unlock All 193+ Elementor Widgets & Extensions
+
+Download the Free version directly or activate a RoyalAuth Pro License in USD or BDT.
+
+USD ($)BDT (৳)
+
+Pay in USD or BDT via bKash, Nagad, Bank Transfer, or International Card.
+
+Free Version
+
+### Starter Pack
+
+131+ free Elementor widgets & extensions out of the box.
+
+$0/ free forever
+
+৳0 BDT • Free Forever
+
+- ✅131+ Free Elementor Widgets
+- ✅Elementor 4 Atomic Support
+- ✅Built-in Custom Fonts & Icons
+- ✅Direct ZIP Download
+
+[⬇️ Download Free ZIP](https://www.royaltechbd.com/royalsoftwares/royal-addons-for-elementor.zip)
+
+[Browse Live Demo →](https://demo.royaltechbd.com/widgets/)
+
+Most Popular
+
+### Pro Single Site
+
+Unlock all 193+ widgets, extensions & pro presets.
+
+$19৳2,000/ year
+
+≈ ৳2,000 BDT≈ $19 USD
+
+- ✅**1 WordPress Website**
+- ✅All 193+ Widgets & 26 Extensions
+- ✅Mega Menu, Sticky Header & Display Conditions
+- ✅GSAP ScrollTrigger, Content Toggle & Woo Filters
+- ✅1 Year Pro Updates & Support
+
+[Order License Now →](https://www.royaltechbd.com/orderquery/?productservice=Royal%20Addons%20for%20Elementor%20-%20Pro%20Single%20Site%20%28%2419%20%2F%20%E0%A7%B32%2C000%29)
+
+[Order via WhatsApp](https://wa.me/8801552333272?text=Hello%20Royal%20Technologies%2C%20I%20want%20to%20order%20Royal%20Addons%20for%20Elementor%20Pro%20Single%20Site%20%28%2419%20%2F%20%E0%A7%B32%2C000%29.)
+
+Agency Unlimited
+
+### Agency License
+
+Use Royal Addons Pro on unlimited client websites.
+
+$49৳5,000/ year
+
+≈ ৳5,000 BDT≈ $49 USD
+
+- ✅**Unlimited Client Websites**
+- ✅All Pro Widgets, Extensions & Templates
+- ✅Priority Elementor Compatibility Updates
+- ✅Dedicated Agency Technical Support
+
+[Order License Now →](https://www.royaltechbd.com/orderquery/?productservice=Royal%20Addons%20for%20Elementor%20-%20Agency%20Unlimited%20%28%2449%20%2F%20%E0%A7%B35%2C000%29)
+
+[Order via WhatsApp](https://wa.me/8801552333272?text=Hello%20Royal%20Technologies%2C%20I%20want%20to%20order%20Royal%20Addons%20for%20Elementor%20Agency%20Unlimited%20%28%2449%20%2F%20%E0%A7%B35%2C000%29.)
+
 ###### Got Questions?
 
 **Frequently** *Asked Questions*
@@ -347,9 +415,9 @@ Free users: community forum on WordPress.org. Pro users: dedicated priority tick
 Join thousands of WordPress designers using Royal Addons for Elementor.  
 Free forever — upgrade only when you’re ready.
 
-[⬇️ Get Free Version](https://www.royaltechbd.com/contact-us/)
+[⬇️ Get Free Version](https://www.royaltechbd.com/royalsoftwares/royal-addons-for-elementor.zip)
 
-[Get License →](https://www.royaltechbd.com/contact-us/)
+[Get License →](#pricing)
 
 Free Widgets
 

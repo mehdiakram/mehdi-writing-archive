@@ -828,6 +828,15 @@
     "count": 0
   },
   {
+    "id": 73571,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1047,
+    "name": "Buffer Automation",
+    "slug": "buffer-automation",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 36,
     "source": "royaltechbd",
     "wordpress_tag_id": 169,
@@ -2391,7 +2400,7 @@
     "name": "Elementor Read More Widget",
     "slug": "elementor-read-more-widget",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53161,
@@ -2538,6 +2547,15 @@
     "count": 0
   },
   {
+    "id": 73771,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1046,
+    "name": "Evergreen Auto Repost",
+    "slug": "evergreen-auto-repost",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 103,
     "source": "royaltechbd",
     "wordpress_tag_id": 253,
@@ -2562,7 +2580,7 @@
     "name": "Expand Collapse Widget",
     "slug": "expand-collapse-widget",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53181,
@@ -3067,6 +3085,15 @@
     "slug": "google-antigravity",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 73833,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1049,
+    "name": "Google Business Profile",
+    "slug": "google-business-profile",
+    "description": "",
+    "count": 0
   },
   {
     "id": 53239,
@@ -5397,7 +5424,7 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 6
+    "count": 7
   },
   {
     "id": 238,
@@ -5434,6 +5461,15 @@
     "slug": "royal-technologies",
     "description": "",
     "count": 3
+  },
+  {
+    "id": 74115,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1050,
+    "name": "Royal WP2Buffer",
+    "slug": "royal-wp2buffer",
+    "description": "",
+    "count": 0
   },
   {
     "id": 241,
@@ -5981,6 +6017,15 @@
     "wordpress_tag_id": 632,
     "name": "Social Feed Grid Elementor",
     "slug": "social-feed-grid-elementor",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 74177,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1044,
+    "name": "Social Media Auto Post",
+    "slug": "social-media-auto-post",
     "description": "",
     "count": 0
   },
@@ -6576,7 +6621,7 @@
     "name": "Unfold Content Elementor",
     "slug": "unfold-content-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 286,
@@ -7164,6 +7209,15 @@
     "count": 0
   },
   {
+    "id": 74312,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1043,
+    "name": "WooCommerce Social Sharing",
+    "slug": "woocommerce-social-sharing",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 316,
     "source": "royaltechbd",
     "wordpress_tag_id": 62,
@@ -7180,6 +7234,15 @@
     "slug": "wordpress-audio-widget",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 74316,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1051,
+    "name": "WordPress Automation",
+    "slug": "wordpress-automation",
+    "description": "",
+    "count": 0
   },
   {
     "id": 318,
@@ -7216,6 +7279,15 @@
     "slug": "wordpress-plugin",
     "description": "",
     "count": 3
+  },
+  {
+    "id": 74321,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1045,
+    "name": "WordPress Plugins",
+    "slug": "wordpress-plugins",
+    "description": "",
+    "count": 0
   },
   {
     "id": 320,
@@ -7261,6 +7333,15 @@
     "slug": "wordpress-widget",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 74325,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1048,
+    "name": "WordPress to Buffer",
+    "slug": "wordpress-to-buffer",
+    "description": "",
+    "count": 0
   },
   {
     "id": 321,
@@ -10359,6 +10440,15 @@
     "count": 1
   },
   {
+    "id": 74722,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5091,
+    "name": "Buffer Auto Post",
+    "slug": "buffer-auto-post",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 663,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 3110,
@@ -12381,7 +12471,7 @@
     "name": "Display Conditions Elementor",
     "slug": "display-conditions-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 895,
@@ -13743,6 +13833,15 @@
     "count": 0
   },
   {
+    "id": 75202,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5088,
+    "name": "Evergreen Auto Repost",
+    "slug": "evergreen-auto-repost",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 1003,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 964,
@@ -13946,6 +14045,15 @@
     "wordpress_tag_id": 2481,
     "name": "FTP Solution",
     "slug": "ftp-solution",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 75222,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5087,
+    "name": "Facebook Auto Post",
+    "slug": "facebook-auto-post",
     "description": "",
     "count": 1
   },
@@ -15100,6 +15208,15 @@
     "slug": "google-bookmarks",
     "description": "",
     "count": 2
+  },
+  {
+    "id": 75406,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5089,
+    "name": "Google Business Profile",
+    "slug": "google-business-profile",
+    "description": "",
+    "count": 1
   },
   {
     "id": 1186,
@@ -20913,7 +21030,7 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 4
+    "count": 5
   },
   {
     "id": 55678,
@@ -21247,6 +21364,15 @@
     "slug": "royal-tooltip",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 76321,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5090,
+    "name": "Royal WP2Buffer",
+    "slug": "royal-wp2buffer",
+    "description": "",
+    "count": 1
   },
   {
     "id": 55715,
@@ -25425,6 +25551,15 @@
     "count": 0
   },
   {
+    "id": 76933,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5092,
+    "name": "WooCommerce Auto Share",
+    "slug": "woocommerce-auto-share",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 56327,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4937,
@@ -25641,6 +25776,15 @@
     "count": 0
   },
   {
+    "id": 76971,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5086,
+    "name": "WordPress Plugin",
+    "slug": "wordpress-plugin",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 56364,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4823,
@@ -25799,6 +25943,15 @@
     "wordpress_tag_id": 4084,
     "name": "WordPress site protection",
     "slug": "wordpress-site-protection",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 76980,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5093,
+    "name": "WordPress to Buffer",
+    "slug": "wordpress-to-buffer",
     "description": "",
     "count": 1
   },
@@ -30660,7 +30813,7 @@
     "name": "social media automation",
     "slug": "social-media-automation",
     "description": "",
-    "count": 1
+    "count": 2
   },
   {
     "id": 2064,
@@ -35244,6 +35397,15 @@
     "count": 0
   },
   {
+    "id": 77420,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5094,
+    "name": "ওয়ার্ডপ্রেস প্লাগইন",
+    "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%b8-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%97%e0%a6%87%e0%a6%a8",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 56811,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4656,
@@ -35286,7 +35448,7 @@
     "name": "ওয়ার্ডপ্রেস লজিক এক্সটেনশন",
     "slug": "%e0%a6%93%e0%a7%9f%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%b8-%e0%a6%b2%e0%a6%9c%e0%a6%bf%e0%a6%95-%e0%a6%8f%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a6%9f%e0%a7%87%e0%a6%a8",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 2893,
@@ -35646,7 +35808,7 @@
     "name": "কন্ডিশনাল ভিজিবিলিটি",
     "slug": "%e0%a6%95%e0%a6%a8%e0%a7%8d%e0%a6%a1%e0%a6%bf%e0%a6%b6%e0%a6%a8%e0%a6%be%e0%a6%b2-%e0%a6%ad%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%ac%e0%a6%bf%e0%a6%b2%e0%a6%bf%e0%a6%9f%e0%a6%bf",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 56864,

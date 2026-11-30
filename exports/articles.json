@@ -1,5 +1,112 @@
 [
   {
+    "archive_id": "royaltechbd-4627",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4627,
+    "title": "Keep Long Pages Clean with Smooth Read More Toggles Using Royal Unfold for Elementor",
+    "slug": "royalunfold-widget-elementor",
+    "language": "en",
+    "excerpt": "Long product descriptions, detailed legal notes, and SEO-rich category copy are great for search engines—but dumping walls of text directly onto a landing page overwhelms visitors and pushes key calls to action below the fold. At the same time, hiding content completely behind tabs can bury important context. In Part 5 of our new widgets […]",
+    "published_at": "2026-11-30T09:42:35",
+    "modified_at": "2026-11-30T09:42:35",
+    "original_url": "https://www.royaltechbd.com/royalunfold-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Elementor Read More Widget",
+      "Expand Collapse Widget",
+      "Royal Addons",
+      "Unfold Content Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-unfold.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalunfold-widget-elementor.md",
+    "content_hash": "2e7b21fc4307b1879a4ba26c0b18c48c391e2c0ff55cc3260e7666ff6fffd39f"
+  },
+  {
+    "archive_id": "shamokaldarpon-6540",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6540,
+    "title": "Royal Display Conditions: Elementor-এ ১০টি শর্তে কনটেন্ট দেখানো ও লুকানোর সহজ সমাধান",
+    "slug": "displayconditions-extension-elementor",
+    "language": "bn",
+    "excerpt": "ওয়েবসাইট পরিচালনার সময় আমাদের প্রায়ই একই পেজে ভিজিটরভেদে ভিন্ন কনটেন্ট দেখানোর প্রয়োজন পড়ে। যেমন, লগইন করা ক্রেতাদের জন্য ভিআইপি অফার দেখানো, নির্দিষ্ট সময়ের জন্য হলিডে কুপন চালু রাখা, কিংবা ভিজিটরের অপারেটিং সিস্টেম ও দেশ অনুযায়ী আলাদা ডাউনলোড বাটন বা শিপিং নোটিশ দেখানো। সাধারণত এই কাজগুলো করতে গেলে আলাদা থার্ড-পার্টি কন্ডিশনাল লজিক প্লাগইন ইনস্টল করতে হয় […]",
+    "published_at": "2026-11-30T09:40:06",
+    "modified_at": "2026-11-30T09:40:06",
+    "original_url": "https://www.shamokaldarpon.com/6540/displayconditions-extension-elementor",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Display Conditions Elementor",
+      "Royal Addons",
+      "ওয়ার্ডপ্রেস লজিক এক্সটেনশন",
+      "কন্ডিশনাল ভিজিবিলিটি"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-displayconditions.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/displayconditions-extension-elementor.md",
+    "content_hash": "47df5db072d4ca02ababb8b7ab4aed536e8e600f636adeac5133b5c1420874a9"
+  },
+  {
+    "archive_id": "shamokaldarpon-6889",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6889,
+    "title": "Royal WP2Buffer: ওয়ার্ডপ্রেস থেকে Buffer-এ অটো-পাবলিশিংয়ের শক্তিশালী ও পরিপূর্ণ সমাধান",
+    "slug": "royal-wp2buffer",
+    "language": "bn",
+    "excerpt": "একটি ওয়ার্ডপ্রেস ব্লগ, নিউজ পোর্টাল কিংবা WooCommerce ই-কমার্স সাইট চালানোর ক্ষেত্রে সবচেয়ে সময়সাপেক্ষ কাজগুলোর একটি হলো—প্রতিটি নতুন আর্টিকেল বা প্রোডাক্ট প্রকাশের পর সেগুলো আলাদা আলাদা সোশ্যাল মিডিয়া প্ল্যাটফর্মে শেয়ার করা। Facebook Page, Instagram, Google Business Profile, X (Twitter), LinkedIn কিংবা Pinterest—প্রতিটি প্ল্যাটফর্মের জন্য আলাদা টেক্সট ফরম্যাটিং, হ্যাশট্যাগ, ছবি ও শিডিউল ঠিক করা বেশ ঝামেলার। এই […]",
+    "published_at": "2026-11-29T13:39:59",
+    "modified_at": "2026-11-29T13:40:03",
+    "original_url": "https://www.shamokaldarpon.com/6889/royal-wp2buffer",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Buffer Auto Post",
+      "Evergreen Auto Repost",
+      "Facebook Auto Post",
+      "Google Business Profile",
+      "Royal WP2Buffer",
+      "WooCommerce Auto Share",
+      "WordPress Plugin",
+      "WordPress to Buffer",
+      "social media automation",
+      "ওয়ার্ডপ্রেস প্লাগইন"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-wp2buffer.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-wp2buffer.md",
+    "content_hash": "8d86da5b9547c210c86a80f3e22a33d156f5abb152673704e8175655dd210e33"
+  },
+  {
+    "archive_id": "royaltechbd-4975",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4975,
+    "title": "Royal WP2Buffer: The Complete WordPress-to-Buffer Social Media Automation Plugin",
+    "slug": "royal-wp2buffer",
+    "language": "en",
+    "excerpt": "Publishing great content on WordPress is only half the battle—getting it consistently in front of your audience across every social platform is what drives sustainable traffic, engagement, and sales. Yet manually formatting posts, resizing images, adding hashtags, and copying links across Facebook, Instagram, LinkedIn, Google Business Profile, and X quickly eats up hours every week. […]",
+    "published_at": "2026-11-29T13:14:10",
+    "modified_at": "2026-11-29T13:15:21",
+    "original_url": "https://www.royaltechbd.com/royal-wp2buffer/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins"
+    ],
+    "tags": [],
+    "featured_image": "media/royaltechbd/royal-wp2buffer.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-wp2buffer.md",
+    "content_hash": "a71405a3491829e5f5b86a7f78e9f906fff98d0d4efacc9229df99108aba3bfb"
+  },
+  {
     "archive_id": "shamokaldarpon-6538",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
@@ -238,7 +345,7 @@
     "tags": [],
     "featured_image": "media/royaltechbd/Royal-Addons-for-Elementor.png",
     "markdown_path": "articles/royaltechbd/english/2026/royal-addons-for-elementor.md",
-    "content_hash": "212d69fcc13e79f39c3c803b644dfe8fad85d9e0af93fff23e4b80aa0c37ce6f"
+    "content_hash": "f954aab3eb075166f9953e72018c68a34bf96f00be7c7ff9ac5c880ebae4837d"
   },
   {
     "archive_id": "royaltechbd-4600",
