@@ -1,5 +1,59 @@
 [
   {
+    "archive_id": "royaltechbd-4629",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4629,
+    "title": "Build Full-Viewport Presentation Pages in Elementor with Royal One Page Scroll",
+    "slug": "royalonepagescroll-widget-elementor",
+    "language": "en",
+    "excerpt": "If you are designing a product launch showcase, creative agency portfolio, or pitch deck landing page, standard vertical scrolling can feel uninspired. Visitors often scroll halfway past a key visual and lose the dramatic pacing of your story. Full-viewport scroll sections solve this by snapping each slide cleanly into frame—yet third-party scripts like fullPage.js often […]",
+    "published_at": "2026-12-01T09:45:49",
+    "modified_at": "2026-12-01T09:45:49",
+    "original_url": "https://www.royaltechbd.com/royalonepagescroll-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Dot Navigation Widget",
+      "Elementor One Page Scroll",
+      "Fullpage Scroll Elementor",
+      "Royal Addons"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-one-page-scroll.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalonepagescroll-widget-elementor.md",
+    "content_hash": "09f663f3ec0bc09c564961a5fd99253f81b785f24eef976441343faaf6caf445"
+  },
+  {
+    "archive_id": "shamokaldarpon-6542",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6542,
+    "title": "Royal GSAP Scroll Trigger: Elementor-এ স্মুথ স্ক্রল অ্যানিমেশন তৈরির সহজ সমাধান",
+    "slug": "royalgsapscrolltrigger-extension-elementor",
+    "language": "bn",
+    "excerpt": "একটি ওয়েবসাইটে ভিজিটর আসার পর পুরো পেজটি যদি একদম স্থির ও প্রাণহীন মনে হয়, তবে অনেকেই মাঝপথেই পেজ ছেড়ে বেরিয়ে যান। স্ক্রল করার সময় কনটেন্টের সাথে স্বাভাবিক নড়াচড়া বা ভিজ্যুয়াল গতি না থাকলে ব্যবহারকারীর মনোযোগ ধরে রাখা কঠিন হয়ে পড়ে, আর এর সরাসরি প্রভাব পড়ে সাইটের কনভার্সনের ওপর। পেশাদার মানের ওয়েবসাইটে 60fps স্মুথ স্ক্রল অ্যানিমেশন […]",
+    "published_at": "2026-12-01T09:40:59",
+    "modified_at": "2026-12-01T09:40:59",
+    "original_url": "https://www.shamokaldarpon.com/6542/royalgsapscrolltrigger-extension-elementor",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "GSAP ScrollTrigger Elementor",
+      "GreenSock Scroll Animation WordPress",
+      "Royal Addons",
+      "Visual GSAP Trigger Extension"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-gsapscrolltrigger.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalgsapscrolltrigger-extension-elementor.md",
+    "content_hash": "bca1f84f407ae8133c1a203111c106c31f3631a2b8ef1c57a64488954a11ea36"
+  },
+  {
     "archive_id": "royaltechbd-4627",
     "source": "royaltechbd",
     "source_name": "Royal Technologies",
