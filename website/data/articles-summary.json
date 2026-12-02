@@ -1,5 +1,221 @@
 [
   {
+    "archive_id": "shamokaldarpon-6902",
+    "title": "Royal Property Listing: বাংলাদেশি রিয়েল এস্টেট, ফ্ল্যাট ও জমি বিক্রির জন্য পূর্ণাঙ্গ WordPress প্লাগইন",
+    "slug": "royal-property-listing",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-02T12:19:05",
+    "year": "2026",
+    "excerpt": "BDT লাখ/কোটি, কাঠা/বিঘা, বাংলাদেশের ৮ বিভাগ ও ১,০৩৩ উপজেলা, ফ্রি OpenStreetMap সার্চ এবং বিকাশ/নগদ টোকেন বুকিংসহ পূর্ণাঙ্গ WordPress রিয়েল এস্টেট প্লাগইন।",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "ওয়ার্ডপ্রেস প্লাগইন",
+      "bKash Property Booking",
+      "OpenStreetMap WordPress",
+      "Property Listing Bangladesh",
+      "Royal Property Listing",
+      "WordPress Real Estate Plugin",
+      "রিয়েল এস্টেট ওয়েবসাইট"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-property-listing.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6902/royal-property-listing",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-property-listing.md"
+  },
+  {
+    "archive_id": "royaltechbd-5028",
+    "title": "Royal Property Listing: Build a Complete Real Estate Portal on WordPress Without Google Maps Fees",
+    "slug": "royal-property-listing",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-02T12:18:02",
+    "year": "2026",
+    "excerpt": "Build a Bangladesh-ready real estate portal on WordPress with BDT Lakh/Crore pricing, 1,033 Upazilas, zero-cost OpenStreetMap search, WhatsApp leads, and bKash/Nagad token booking.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Bangladesh Real Estate",
+      "bKash Property Booking",
+      "Elementor Real Estate",
+      "OpenStreetMap Property Search",
+      "Property Showcase Plugin",
+      "Real Estate WordPress Plugin",
+      "Royal Property Listing"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-property-listing.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-property-listing/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-property-listing.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6900",
+    "title": "Royal Hotel Booking: ওয়ার্ডপ্রেসে ডাইরেক্ট হোটেল বুকিং ও পূর্ণাঙ্গ PMS-এর স্মার্ট সমাধান",
+    "slug": "royal-hotel-booking",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-02T12:16:12",
+    "year": "2026",
+    "excerpt": "হোটেল, রিসোর্ট কিংবা ইকো-কটেজ পরিচালনার সময় বেশির ভাগ প্রতিষ্ঠানই থার্ড-পার্টি বুকিং প্ল্যাটফর্ম বা OTA-র (যেমন Booking.com বা Airbnb) ওপর নির্ভর করে। কিন্তু প্রতিটি বুকিংয়ে ১৫% থেকে ২৫% পর্যন্ত কমিশন দিতে দিতে বছর শেষে লাভের বড় একটি অংশ চলে যায়। অথচ অনেক অতিথি সামাজিক যোগাযোগমাধ্যম বা গুগল সার্চ থেকে সরাসরি হোটেলের নিজস্ব ওয়েবসাইটে এসেই রুম বুক […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "ওয়ার্ডপ্রেস প্লাগইন",
+      "bKash Nagad Hotel Booking",
+      "Elementor Hotel Widget",
+      "iCal Sync Booking.com Airbnb",
+      "Royal Hotel Booking",
+      "WordPress Hotel Booking Plugin",
+      "WordPress PMS",
+      "হোটেল বুকিং প্লাগইন"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-hotel-booking.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6900/royal-hotel-booking",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-hotel-booking.md"
+  },
+  {
+    "archive_id": "royaltechbd-5025",
+    "title": "Royal Hotel Booking: Turning WordPress Into a Direct-Booking PMS Without OTA Commissions",
+    "slug": "royal-hotel-booking",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-02T12:15:13",
+    "year": "2026",
+    "excerpt": "Online travel agencies fill empty rooms, yet paying 15% to 25% commission on every reservation quietly erodes hotel profitability—especially when repeat guests and social-media visitors are ready to book directly on your website. Unfortunately, most generic WordPress booking forms treat hotel rooms like simple appointment slots, leaving property managers juggling spreadsheets for physical room numbers, […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Elementor",
+      "bKash",
+      "Direct Hotel Booking",
+      "iCal Sync",
+      "Nagad",
+      "Royal Hotel Booking",
+      "Stripe",
+      "WordPress Hotel Booking Plugin",
+      "WordPress PMS"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-hotel-booking-en.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-hotel-booking/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-hotel-booking.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6898",
+    "title": "Elementor ওয়েবসাইটে ৬টি প্রিসেট ও ৩ডি ডিটেইল মোডালসহ ইন্টারঅ্যাক্টিভ 3D Book Hero Slider যুক্ত করুন",
+    "slug": "royalsliderbook3d-widget-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-02T12:12:32",
+    "year": "2026",
+    "excerpt": "Royal Addons Pro-এর 3D Book Hero Slider উইজেট দিয়ে Elementor-এ ৬টি প্রিসেট, ৫টি 3D মোশন, কাস্টম কাভার ও ডিটেইল মোডালসহ বইয়ের সেলফ স্লাইডার তৈরি করুন।",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Royal Addons",
+      "3D Book Carousel WordPress",
+      "3D Book Hero Slider Elementor Pro",
+      "Book Detail Modal WordPress",
+      "Interactive Bookshelf Elementor"
+    ],
+    "featured_image": "media/shamokaldarpon/sd_featured_book3d.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6898/royalsliderbook3d-widget-elementor",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalsliderbook3d-widget-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-5022",
+    "title": "Build Interactive 3D Book Shelf Hero Sliders in Elementor [Pro]",
+    "slug": "royalsliderbook3d-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-02T11:51:03",
+    "year": "2026",
+    "excerpt": "Showcase books, digital magazines, and WooCommerce catalogs on a tactile 3D shelf with 6 design presets, 5 motion styles, custom covers & a 3D Detail Modal.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "3D Book Carousel WordPress",
+      "3D Book Hero Slider Elementor Pro",
+      "Book Detail Modal WordPress",
+      "Interactive Bookshelf Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-slider-book3d-clean.jpg",
+    "original_url": "https://www.royaltechbd.com/royalsliderbook3d-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalsliderbook3d-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6544",
+    "title": "Elementor-এর যেকোনো সেকশন, কন্টেইনার বা কার্ড ক্লিকেবল করুন Royal Wrapper Link দিয়ে",
+    "slug": "royalwrapperlink-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-02T09:08:52",
+    "year": "2026",
+    "excerpt": "ধরুন আপনার একটি সার্ভিস ওয়েবসাইট রয়েছে, যেখানে Elementor দিয়ে আপনি সুন্দর একটি Flexbox সার্ভিস কার্ড বানিয়েছেন। কার্ডটির ভেতর একটি আইকন উইজেট, শিরোনাম, ছোট একটি চেকলিস্ট আর প্রাইস ব্যাজ রেখেছেন। সাধারণত ভিজিটররা এমন পুরো কার্ডের যেকোনো জায়গায় ক্লিক বা ট্যাপ করে সার্ভিস পেজে যেতে চান। কিন্তু Elementor-এর ডিফল্ট সেকশন বা কন্টেইনারে পুরো ব্লককে একসাথে ক্লিকেবল করার […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Clickable Container Section Elementor",
+      "Full Card Link Elementor",
+      "Royal Addons",
+      "Wrapper Link Extension WordPress"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-wrapperlink.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6544/royalwrapperlink-extension-elementor",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalwrapperlink-extension-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4631",
+    "title": "Create Searchable, Sortable & Paginated Tables in Elementor with Advanced Data Table",
+    "slug": "royaladvanceddatatable-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-02T09:05:31",
+    "year": "2026",
+    "excerpt": "Displaying structured lists—like pricing specs, employee directories, product catalogs, or course schedules—inside WordPress often forces you into installing bulky separate table plugins or writing fragile HTML <table> markup by hand. Worse, static tables become unreadable on mobile and leave visitors scrolling endlessly when you have dozens of rows. In Part 7 of our new widgets […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Elementor Data Table",
+      "Searchable Table Elementor",
+      "Sortable Table Widget"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-advanced-data-table.jpg",
+    "original_url": "https://www.royaltechbd.com/royaladvanceddatatable-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royaladvanceddatatable-widget-elementor.md"
+  },
+  {
     "archive_id": "royaltechbd-4629",
     "title": "Build Full-Viewport Presentation Pages in Elementor with Royal One Page Scroll",
     "slug": "royalonepagescroll-widget-elementor",

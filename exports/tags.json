@@ -72,6 +72,24 @@
     "count": 0
   },
   {
+    "id": 83817,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1053,
+    "name": "3D Book Carousel WordPress",
+    "slug": "3d-book-carousel-wordpress",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 83818,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1052,
+    "name": "3D Book Hero Slider Elementor Pro",
+    "slug": "3d-book-hero-slider-elementor-pro",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 52893,
     "source": "royaltechbd",
     "wordpress_tag_id": 738,
@@ -675,6 +693,15 @@
     "count": 1
   },
   {
+    "id": 83888,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1066,
+    "name": "Bangladesh Real Estate",
+    "slug": "bangladesh-real-estate",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 30,
     "source": "royaltechbd",
     "wordpress_tag_id": 283,
@@ -781,6 +808,15 @@
     "slug": "blur-effect-showcase-slider",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 83903,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1055,
+    "name": "Book Detail Modal WordPress",
+    "slug": "book-detail-modal-wordpress",
+    "description": "",
+    "count": 1
   },
   {
     "id": 52974,
@@ -1854,6 +1890,15 @@
     "count": 0
   },
   {
+    "id": 84025,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1059,
+    "name": "Direct Hotel Booking",
+    "slug": "direct-hotel-booking",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 53094,
     "source": "royaltechbd",
     "wordpress_tag_id": 542,
@@ -2085,7 +2130,7 @@
     "name": "Elementor",
     "slug": "elementor",
     "description": "",
-    "count": 1
+    "count": 2
   },
   {
     "id": 100,
@@ -2175,7 +2220,7 @@
     "name": "Elementor Data Table",
     "slug": "elementor-data-table",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53136,
@@ -2399,6 +2444,15 @@
     "wordpress_tag_id": 528,
     "name": "Elementor Read More Widget",
     "slug": "elementor-read-more-widget",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 84093,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1068,
+    "name": "Elementor Real Estate",
+    "slug": "elementor-real-estate",
     "description": "",
     "count": 1
   },
@@ -3492,6 +3546,15 @@
     "count": 0
   },
   {
+    "id": 84221,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1054,
+    "name": "Interactive Bookshelf Elementor",
+    "slug": "interactive-bookshelf-elementor",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 53285,
     "source": "royaltechbd",
     "wordpress_tag_id": 691,
@@ -4284,6 +4347,15 @@
     "count": 1
   },
   {
+    "id": 84317,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1063,
+    "name": "Nagad",
+    "slug": "nagad",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 177,
     "source": "royaltechbd",
     "wordpress_tag_id": 342,
@@ -4453,6 +4525,15 @@
     "slug": "openstreetmap-dealer-finder-wordpress",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 84340,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1067,
+    "name": "OpenStreetMap Property Search",
+    "slug": "openstreetmap-property-search",
+    "description": "",
+    "count": 1
   },
   {
     "id": 53402,
@@ -5058,6 +5139,15 @@
     "count": 0
   },
   {
+    "id": 84413,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1070,
+    "name": "Property Showcase Plugin",
+    "slug": "property-showcase-plugin",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 214,
     "source": "royaltechbd",
     "wordpress_tag_id": 359,
@@ -5182,6 +5272,15 @@
     "slug": "real-estate-widget-elementor",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 84428,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1065,
+    "name": "Real Estate WordPress Plugin",
+    "slug": "real-estate-wordpress-plugin",
+    "description": "",
+    "count": 1
   },
   {
     "id": 223,
@@ -5424,7 +5523,25 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 8
+    "count": 10
+  },
+  {
+    "id": 84457,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1056,
+    "name": "Royal Hotel Booking",
+    "slug": "royal-hotel-booking",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 84458,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1064,
+    "name": "Royal Property Listing",
+    "slug": "royal-property-listing",
+    "description": "",
+    "count": 1
   },
   {
     "id": 238,
@@ -5802,7 +5919,7 @@
     "name": "Searchable Table Elementor",
     "slug": "searchable-table-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53543,
@@ -6072,7 +6189,7 @@
     "name": "Sortable Table Widget",
     "slug": "sortable-table-widget",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53586,
@@ -6188,6 +6305,15 @@
     "wordpress_tag_id": 103,
     "name": "Streaming",
     "slug": "streaming",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 84544,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1061,
+    "name": "Stripe",
+    "slug": "stripe",
     "description": "",
     "count": 1
   },
@@ -7263,6 +7389,15 @@
     "count": 0
   },
   {
+    "id": 84668,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1057,
+    "name": "WordPress Hotel Booking Plugin",
+    "slug": "wordpress-hotel-booking-plugin",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 53720,
     "source": "royaltechbd",
     "wordpress_tag_id": 539,
@@ -7270,6 +7405,15 @@
     "slug": "wordpress-live-chat-widget",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 84672,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1058,
+    "name": "WordPress PMS",
+    "slug": "wordpress-pms",
+    "description": "",
+    "count": 1
   },
   {
     "id": 319,
@@ -7479,6 +7623,24 @@
     "count": 1
   },
   {
+    "id": 83898,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1062,
+    "name": "bKash",
+    "slug": "bkash",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 83899,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1069,
+    "name": "bKash Property Booking",
+    "slug": "bkash-property-booking",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 26,
     "source": "royaltechbd",
     "wordpress_tag_id": 158,
@@ -7619,6 +7781,15 @@
     "wordpress_tag_id": 355,
     "name": "hosting panel",
     "slug": "hosting-panel",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 84207,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1060,
+    "name": "iCal Sync",
+    "slug": "ical-sync",
     "description": "",
     "count": 1
   },
@@ -8350,6 +8521,24 @@
     "slug": "3d",
     "description": "",
     "count": 7
+  },
+  {
+    "id": 84769,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5096,
+    "name": "3D Book Carousel WordPress",
+    "slug": "3d-book-carousel-wordpress",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 84770,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5095,
+    "name": "3D Book Hero Slider Elementor Pro",
+    "slug": "3d-book-hero-slider-elementor-pro",
+    "description": "",
+    "count": 1
   },
   {
     "id": 53817,
@@ -10269,6 +10458,15 @@
     "count": 1
   },
   {
+    "id": 85049,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5098,
+    "name": "Book Detail Modal WordPress",
+    "slug": "book-detail-modal-wordpress",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 54093,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4651,
@@ -11130,7 +11328,7 @@
     "name": "Clickable Container Section Elementor",
     "slug": "clickable-container-section-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 54203,
@@ -13095,6 +13293,15 @@
     "count": 0
   },
   {
+    "id": 85468,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5105,
+    "name": "Elementor Hotel Widget",
+    "slug": "elementor-hotel-widget",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 54510,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4591,
@@ -14865,7 +15072,7 @@
     "name": "Full Card Link Elementor",
     "slug": "full-card-link-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 54749,
@@ -16475,6 +16682,15 @@
     "wordpress_tag_id": 2036,
     "name": "Integrated Gmail",
     "slug": "integrated-gmail",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 85933,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5097,
+    "name": "Interactive Bookshelf Elementor",
+    "slug": "interactive-bookshelf-elementor",
     "description": "",
     "count": 1
   },
@@ -18918,6 +19134,15 @@
     "count": 0
   },
   {
+    "id": 86315,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5109,
+    "name": "OpenStreetMap WordPress",
+    "slug": "openstreetmap-wordpress",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 55351,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4782,
@@ -20124,6 +20349,15 @@
     "count": 0
   },
   {
+    "id": 86504,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5108,
+    "name": "Property Listing Bangladesh",
+    "slug": "property-listing-bangladesh",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 55539,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4931,
@@ -21030,7 +21264,7 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 6
+    "count": 8
   },
   {
     "id": 55678,
@@ -21168,6 +21402,15 @@
     "count": 0
   },
   {
+    "id": 86659,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5099,
+    "name": "Royal Hotel Booking",
+    "slug": "royal-hotel-booking",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 55693,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4768,
@@ -21238,6 +21481,15 @@
     "slug": "royal-profile-card",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 86668,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5106,
+    "name": "Royal Property Listing",
+    "slug": "royal-property-listing",
+    "description": "",
+    "count": 1
   },
   {
     "id": 55701,
@@ -25731,6 +25983,15 @@
     "count": 0
   },
   {
+    "id": 87326,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5100,
+    "name": "WordPress Hotel Booking Plugin",
+    "slug": "wordpress-hotel-booking-plugin",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 56356,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5065,
@@ -25776,11 +26037,29 @@
     "count": 0
   },
   {
+    "id": 87336,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5102,
+    "name": "WordPress PMS",
+    "slug": "wordpress-pms",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 76971,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5086,
     "name": "WordPress Plugin",
     "slug": "wordpress-plugin",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 87337,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5107,
+    "name": "WordPress Real Estate Plugin",
+    "slug": "wordpress-real-estate-plugin",
     "description": "",
     "count": 1
   },
@@ -26169,7 +26448,7 @@
     "name": "Wrapper Link Extension WordPress",
     "slug": "wrapper-link-extension-wordpress",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 2499,
@@ -26800,6 +27079,24 @@
     "slug": "avi",
     "description": "",
     "count": 5
+  },
+  {
+    "id": 85032,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5103,
+    "name": "bKash Nagad Hotel Booking",
+    "slug": "bkash-nagad-hotel-booking",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 85033,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5110,
+    "name": "bKash Property Booking",
+    "slug": "bkash-property-booking",
+    "description": "",
+    "count": 1
   },
   {
     "id": 582,
@@ -28670,6 +28967,15 @@
     "wordpress_tag_id": 3793,
     "name": "https",
     "slug": "https",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 85882,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5104,
+    "name": "iCal Sync Booking.com Airbnb",
+    "slug": "ical-sync-booking-com-airbnb",
     "description": "",
     "count": 1
   },
@@ -35403,7 +35709,7 @@
     "name": "ওয়ার্ডপ্রেস প্লাগইন",
     "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%b8-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%97%e0%a6%87%e0%a6%a8",
     "description": "",
-    "count": 1
+    "count": 3
   },
   {
     "id": 56811,
@@ -43776,6 +44082,15 @@
     "count": 1
   },
   {
+    "id": 88713,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5111,
+    "name": "রিয়েল এস্টেট ওয়েবসাইট",
+    "slug": "%e0%a6%b0%e0%a6%bf%e0%a7%9f%e0%a7%87%e0%a6%b2-%e0%a6%8f%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a7%87%e0%a6%9f-%e0%a6%93%e0%a7%9f%e0%a7%87%e0%a6%ac%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%9f",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 3798,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 665,
@@ -46265,6 +46580,15 @@
     "wordpress_tag_id": 3459,
     "name": "হেল্প ফাইল",
     "slug": "%e0%a6%b9%e0%a7%87%e0%a6%b2%e0%a7%8d%e0%a6%aa-%e0%a6%ab%e0%a6%be%e0%a6%87%e0%a6%b2",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 89004,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5101,
+    "name": "হোটেল বুকিং প্লাগইন",
+    "slug": "%e0%a6%b9%e0%a7%8b%e0%a6%9f%e0%a7%87%e0%a6%b2-%e0%a6%ac%e0%a7%81%e0%a6%95%e0%a6%bf%e0%a6%82-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%97%e0%a6%87%e0%a6%a8",
     "description": "",
     "count": 1
   },
