@@ -1,5 +1,81 @@
 [
   {
+    "archive_id": "royaltechbd-4969",
+    "title": "Animate Vertical Vine, Rocket & SVG Scroll Progress Indicators in Elementor",
+    "slug": "royalscrollindicator-extension-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-03T14:16:19",
+    "year": "2026",
+    "excerpt": "Flat horizontal reading progress bars do the job nicely, yet bespoke brand experiences—like an eco site whose undulating vine grows leaves down the margin, a courier page whose delivery car traces a winding road, or a tech story with a rocket racing down a zig-zag rail—make scroll feedback truly memorable. In Part 176—the grand finale […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Custom SVG Path Scroll Extension",
+      "Scroll Progress Indicator Elementor Pro",
+      "Wavy Vine Rocket Scroll Line WordPress"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-scrollindicator.jpg",
+    "original_url": "https://www.royaltechbd.com/royalscrollindicator-extension-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalscrollindicator-extension-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4633",
+    "title": "Add a Floating WhatsApp Chat Button & Popup Box in Elementor with Royal WhatsApp Chat",
+    "slug": "royalwhatsappchat-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-03T09:58:25",
+    "year": "2026",
+    "excerpt": "Visitors often hesitate to fill out a multi-field contact form when they just have one quick question about pricing, shipping, or availability. Giving them a direct one-click path to message your team on WhatsApp removes friction and turns hesitant browsers into active leads immediately. In Part 8 of our complete widget series, we showcase the […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Elementor WhatsApp Chat",
+      "Floating WhatsApp Button",
+      "WordPress Live Chat Widget"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-whatsapp-chat.jpg",
+    "original_url": "https://www.royaltechbd.com/royalwhatsappchat-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalwhatsappchat-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6546",
+    "title": "Elementor-এ ব্যাকগ্রাউন্ড ভিডিওকে কাস্টম SVG শেপে সাজান Royal Video Mask দিয়ে",
+    "slug": "royalvideomask-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-03T09:07:39",
+    "year": "2026",
+    "excerpt": "সাধারণত Elementor-এ কোনো Section বা Container-এর ব্যাকগ্রাউন্ডে ভিডিও দিলে সেটি সবসময় চারকোনা বক্সের মতো দেখায়। কিন্তু আধুনিক অনেক ওয়েবসাইটের হিরো সেকশনে ভিডিওকে অর্গানিক SVG ব্লব, ডায়মন্ড মনোগ্রাম, ব্রাশ স্প্ল্যাশ কিংবা অক্ষরের শেপের ভেতর চালাতে দেখা যায়। ডিফল্ট Elementor অপশনে ব্যাকগ্রাউন্ড ভিডিওকে এভাবে কাস্টম কোনো শেপের ভেতর কেটে দেখানোর সরাসরি সুবিধা থাকে না। এই কাজটি সাধারণত […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Wordpress",
+      "Elementor Extension",
+      "Royal Addons",
+      "SVG Video Mask",
+      "Video Mask"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-videomask.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6546/royalvideomask-extension-elementor",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalvideomask-extension-elementor.md"
+  },
+  {
     "archive_id": "shamokaldarpon-6902",
     "title": "Royal Property Listing: বাংলাদেশি রিয়েল এস্টেট, ফ্ল্যাট ও জমি বিক্রির জন্য পূর্ণাঙ্গ WordPress প্লাগইন",
     "slug": "royal-property-listing",

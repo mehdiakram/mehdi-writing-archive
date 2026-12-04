@@ -1,5 +1,87 @@
 [
   {
+    "archive_id": "royaltechbd-4969",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4969,
+    "title": "Animate Vertical Vine, Rocket & SVG Scroll Progress Indicators in Elementor",
+    "slug": "royalscrollindicator-extension-elementor",
+    "language": "en",
+    "excerpt": "Flat horizontal reading progress bars do the job nicely, yet bespoke brand experiences—like an eco site whose undulating vine grows leaves down the margin, a courier page whose delivery car traces a winding road, or a tech story with a rocket racing down a zig-zag rail—make scroll feedback truly memorable. In Part 176—the grand finale […]",
+    "published_at": "2026-12-03T14:16:19",
+    "modified_at": "2026-12-03T14:16:22",
+    "original_url": "https://www.royaltechbd.com/royalscrollindicator-extension-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Custom SVG Path Scroll Extension",
+      "Royal Addons",
+      "Scroll Progress Indicator Elementor Pro",
+      "Wavy Vine Rocket Scroll Line WordPress"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-scrollindicator.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalscrollindicator-extension-elementor.md",
+    "content_hash": "257b04068510541e380599070ce4ffd078e8300ea34779ca7176dfc2e5aa2516"
+  },
+  {
+    "archive_id": "royaltechbd-4633",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4633,
+    "title": "Add a Floating WhatsApp Chat Button & Popup Box in Elementor with Royal WhatsApp Chat",
+    "slug": "royalwhatsappchat-widget-elementor",
+    "language": "en",
+    "excerpt": "Visitors often hesitate to fill out a multi-field contact form when they just have one quick question about pricing, shipping, or availability. Giving them a direct one-click path to message your team on WhatsApp removes friction and turns hesitant browsers into active leads immediately. In Part 8 of our complete widget series, we showcase the […]",
+    "published_at": "2026-12-03T09:58:25",
+    "modified_at": "2026-12-03T09:58:25",
+    "original_url": "https://www.royaltechbd.com/royalwhatsappchat-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Elementor WhatsApp Chat",
+      "Floating WhatsApp Button",
+      "Royal Addons",
+      "WordPress Live Chat Widget"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-whatsapp-chat.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalwhatsappchat-widget-elementor.md",
+    "content_hash": "d63a465e85adeccc9d0e4f45536782230609c971cecef90fe8e07fad8706d2e2"
+  },
+  {
+    "archive_id": "shamokaldarpon-6546",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6546,
+    "title": "Elementor-এ ব্যাকগ্রাউন্ড ভিডিওকে কাস্টম SVG শেপে সাজান Royal Video Mask দিয়ে",
+    "slug": "royalvideomask-extension-elementor",
+    "language": "bn",
+    "excerpt": "সাধারণত Elementor-এ কোনো Section বা Container-এর ব্যাকগ্রাউন্ডে ভিডিও দিলে সেটি সবসময় চারকোনা বক্সের মতো দেখায়। কিন্তু আধুনিক অনেক ওয়েবসাইটের হিরো সেকশনে ভিডিওকে অর্গানিক SVG ব্লব, ডায়মন্ড মনোগ্রাম, ব্রাশ স্প্ল্যাশ কিংবা অক্ষরের শেপের ভেতর চালাতে দেখা যায়। ডিফল্ট Elementor অপশনে ব্যাকগ্রাউন্ড ভিডিওকে এভাবে কাস্টম কোনো শেপের ভেতর কেটে দেখানোর সরাসরি সুবিধা থাকে না। এই কাজটি সাধারণত […]",
+    "published_at": "2026-12-03T09:07:39",
+    "modified_at": "2026-12-03T09:07:39",
+    "original_url": "https://www.shamokaldarpon.com/6546/royalvideomask-extension-elementor",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Elementor Extension",
+      "Royal Addons",
+      "SVG Video Mask",
+      "Video Mask",
+      "Wordpress"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-videomask.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalvideomask-extension-elementor.md",
+    "content_hash": "df8982eb7efb5268cd22ecaa142021ace45529b9d33daeaeae93b9aaf81eeca9"
+  },
+  {
     "archive_id": "shamokaldarpon-6902",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
