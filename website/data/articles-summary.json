@@ -1,5 +1,56 @@
 [
   {
+    "archive_id": "shamokaldarpon-6548",
+    "title": "Elementor-এর যেকোনো উইজেটে অ্যানিমেটেড Hover ও Click টুলটিপ যুক্ত করুন Royal Tooltip দিয়ে",
+    "slug": "royaltooltip-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-04T09:20:23",
+    "year": "2026",
+    "excerpt": "প্রাইসিং টেবিলের ছোট স্টার চিহ্ন, শুধু আইকনযুক্ত টুলবার, ফর্মের ফিল্ড হিন্ট কিংবা পণ্যের বিশেষ ব্যাজের পাশে বাড়তি ব্যাখ্যা যোগ করতে গিয়ে কি আপনার পেজের ডিজাইন এলোমেলো হয়ে যাচ্ছে? কার্ডের সুন্দর স্পেসিং বজায় রেখে আলাদা কয়েক লাইনের নোট বসাতে গেলে লেআউট অনেক সময়ই অগোছালো দেখায়। অথচ Elementor-এ ডিফল্টভাবে সাধারণ বাটন, হেডিং, আইকন বা কন্টেইনারের ওপর সরাসরি […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "ওয়ার্ডপ্রেস",
+      "Elementor Tooltip Extension",
+      "Hover Click টুলটিপ",
+      "Royal Addons",
+      "Royal Tooltip"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-tooltip.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6548/royaltooltip-extension-elementor",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royaltooltip-extension-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4635",
+    "title": "Boost Promo Conversions with One-Click Copy Using Royal Coupon Box for Elementor",
+    "slug": "royalcouponbox-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-04T09:19:53",
+    "year": "2026",
+    "excerpt": "Running a seasonal flash sale, Black Friday campaign, or first-order welcome offer loses impact if shoppers have to highlight and manually copy a messy text string. Every extra friction point costs conversions—especially on mobile devices. In Part 9 of our complete widget series, we introduce the Coupon Box widget in Royal Addons for Elementor. Completely […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Discount Code Copy Elementor",
+      "Elementor Coupon Box",
+      "Promo Code Widget"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-coupon-box.jpg",
+    "original_url": "https://www.royaltechbd.com/royalcouponbox-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalcouponbox-widget-elementor.md"
+  },
+  {
     "archive_id": "royaltechbd-4969",
     "title": "Animate Vertical Vine, Rocket & SVG Scroll Progress Indicators in Elementor",
     "slug": "royalscrollindicator-extension-elementor",
