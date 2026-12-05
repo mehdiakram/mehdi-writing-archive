@@ -1,5 +1,60 @@
 [
   {
+    "archive_id": "shamokaldarpon-6550",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6550,
+    "title": "Elementor ওয়েবসাইটে ভার্টিক্যাল টেক্সট, ব্লেন্ড মোড ও ইমেজ ক্লিপিং যুক্ত করুন Royal Text Upset দিয়ে",
+    "slug": "royaltextupset-extension-elementor",
+    "language": "bn",
+    "excerpt": "একজন ওয়েব ডিজাইনার বা অনলাইন স্টোর মালিক হিসেবে আপনি নিশ্চয়ই চান আপনার ক্লায়েন্টের সাইট কিংবা নিজের দোকানের ল্যান্ডিং পেজটি যেন আর দশটা সাধারণ ওয়েবসাইটের চেয়ে আলাদা দেখায়। বিশেষ করে হিরো সেকশন, ফ্যাশন ব্যানার বা পোর্টফোলিও সাইটের পাশে খাড়াভাবে লেখা শিরোনাম, ছবির ওপর রঙ মিশে থাকা হেডলাইন কিংবা বড় অক্ষরের ভেতর ছবির টেক্সচার থাকলে পুরো ডিজাইনের […]",
+    "published_at": "2026-12-05T09:38:58",
+    "modified_at": "2026-12-05T09:38:58",
+    "original_url": "https://www.shamokaldarpon.com/6550/royaltextupset-extension-elementor",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Background Clip Text",
+      "Royal Addons",
+      "Text Blend Mode",
+      "Text Upset",
+      "Vertical Text Elementor"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-textupset.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royaltextupset-extension-elementor.md",
+    "content_hash": "f32d376eaac3af5c8c40ce20d7152094f0a332a83b3df5369cb3118438de0d6b"
+  },
+  {
+    "archive_id": "royaltechbd-4637",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4637,
+    "title": "Lock Members-Only Sections & Templates in Elementor with Royal Protected Content",
+    "slug": "royalprotectedcontent-widget-elementor",
+    "language": "en",
+    "excerpt": "Sometimes you do not need a heavy membership plugin just to restrict a client proofing gallery, downloadable lead magnet, event replay, or internal team guide. WordPress’s built-in page visibility locks the entire post—leaving you with no way to display an introductory sales pitch above a locked section inside Elementor. In Part 10 of our complete […]",
+    "published_at": "2026-12-05T09:22:10",
+    "modified_at": "2026-12-05T09:22:10",
+    "original_url": "https://www.royaltechbd.com/royalprotectedcontent-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Elementor Protected Content",
+      "Password Protect Section Elementor",
+      "Role Based Content WordPress",
+      "Royal Addons"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-protected-content.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalprotectedcontent-widget-elementor.md",
+    "content_hash": "6706502f2ca944f622cf3d3c9518ef0d155dd2af789cf9981a2dc898ff43a5a0"
+  },
+  {
     "archive_id": "shamokaldarpon-6548",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
