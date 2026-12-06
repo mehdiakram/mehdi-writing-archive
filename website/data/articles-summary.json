@@ -1,5 +1,56 @@
 [
   {
+    "archive_id": "shamokaldarpon-6552",
+    "title": "Royal Textz: Elementor-এ প্যারাগ্রাফ, নেস্টেড লিস্ট ও Blockquote সাজানোর সহজ সমাধান",
+    "slug": "royaltextz-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-06T09:44:32",
+    "year": "2026",
+    "excerpt": "অনেক সময় আমরা ব্লগ পোস্ট বা লম্বা কোনো আর্টিকেলের প্যারাগ্রাফ গ্যাপ, হেডিং মার্জিন, বুলেট লিস্ট বা কোটেশন ঠিকমতো সাজাতে গিয়ে আলাদা থার্ড-পার্টি প্লাগইন ইনস্টল করি। কেউ কেউ আবার থিমের ভেতরে অনেকগুলো Custom CSS কোড যোগ করেন। এতে ওয়েবসাইট অযথা ভারী হয়ে যায়, পেজ লোড হতে সময় বেশি লাগে এবং পরে ডিজাইন আপডেট করাও বেশ ঝামেলার […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Post Content Typography Control",
+      "Royal Addons",
+      "Royal Textz",
+      "Style Text Editor Headings UL OL WordPress",
+      "Textz Elementor Extension"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-textz.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6552/royaltextz-extension-elementor",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royaltextz-extension-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4639",
+    "title": "Style WPForms Visually Without CSS Using Royal WPForms Styler for Elementor",
+    "slug": "royalwpformsstyler-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-06T09:43:38",
+    "year": "2026",
+    "excerpt": "WPForms is one of the most popular contact form plugins for WordPress, but embedding a form via shortcode inside Elementor often leaves it looking plain and disconnected from your page design. Matching input padding, focus borders, label fonts, and button hover colors usually forces you to inspect CSS selectors and write custom overrides in your […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Elementor Form Widget",
+      "Style WPForms Elementor",
+      "WPForms Styler Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-wpforms-styler.jpg",
+    "original_url": "https://www.royaltechbd.com/royalwpformsstyler-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalwpformsstyler-widget-elementor.md"
+  },
+  {
     "archive_id": "shamokaldarpon-6550",
     "title": "Elementor ওয়েবসাইটে ভার্টিক্যাল টেক্সট, ব্লেন্ড মোড ও ইমেজ ক্লিপিং যুক্ত করুন Royal Text Upset দিয়ে",
     "slug": "royaltextupset-extension-elementor",
@@ -9609,14 +9660,14 @@
   },
   {
     "archive_id": "shamokaldarpon-2798",
-    "title": "গুগল প্লাসের পোষ্ট টুইটারে নেওয়া",
+    "title": "আবেদনের ছবি ও স্বাক্ষরের সাইজ: ৩০০×৩০০ ও ৩০০×৮০ পিক্সেল (Application Photo & Signature Size)",
     "slug": "%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%8b%e0%a6%b7%e0%a7%8d%e0%a6%9f-%e0%a6%9f%e0%a7%81%e0%a6%87%e0%a6%9f%e0%a6%be",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-07-18T23:21:42",
     "year": "2011",
-    "excerpt": "গুগলের সামাজিক ওয়েবসাইট গুগল+ এর কোন পোষ্ট যদি সয়ংক্রিয়ভাবে টুইটারে নেওয়া যেত তাহলে কেমন হতো! এজন্য গুগল প্লাসের ফেড ব্যবহার করে কাজটি করা যাবে। আপনার গুগল প্লাসের পাবলিক লিংক যদি https://plus.google.com/111670173570585456902 হয় তাহলে আপনার গুগল",
+    "excerpt": "অনলাইনে চাকরি বা ভর্তির আবেদন করতে গিয়ে সবচেয়ে বেশি আটকায় ছবি আর স্বাক্ষর আপলোডে। কারণ এখানে দুটি আলাদা শর্ত থাকে — ছবির মাপ (পিক্সেল) এবং ফাইলের ওজন (KB)। দুটোই ঠিক না হলে ফর্ম ছবি নেবে না। বাংলাদেশের বেশিরভাগ সরকারি আবেদনে প্রচলিত মাপ হলো: ছবি ৩০০×৩০০ পিক্সেল, সর্বোচ্চ ১০০ KB; স্বাক্ষর ৩০০×৮০ পিক্সেল, সর্বোচ্চ ৬০ KB […]",
     "author": "মেহেদী আকরাম",
     "categories": [
       "ব্রাউজার"
@@ -9635,7 +9686,7 @@
       "প্লাস",
       "ফেসবুক"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/application-photo-signature-size-bangladesh.png",
     "original_url": "https://www.shamokaldarpon.com/2798/%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%8b%e0%a6%b7%e0%a7%8d%e0%a6%9f-%e0%a6%9f%e0%a7%81%e0%a6%87%e0%a6%9f%e0%a6%be",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/গুগল-প্লাসের-পোষ্ট-টুইটা.md"
   },
@@ -9668,14 +9719,14 @@
   },
   {
     "archive_id": "shamokaldarpon-2791",
-    "title": "গুগল+ এর নোটিফিকেশন মোবাইলে পাওয়া",
+    "title": "বিকাশ ও নগদ ক্যাশ আউট চার্জ কত: প্রতি হাজারে হিসাব (bKash Nagad Cash Out Charge)",
     "slug": "google-plus-notification",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-07-11T20:50:58",
     "year": "2011",
-    "excerpt": "ফেসবুকের মত গুগল প্লাসের নোটিফিকেশনও মোবাইলে এসএমএস হিসাবে পাওয়া যায়, এজন্য কোন চার্জ দেওয়া লাগবে না। গুগল প্লাসের ফোন নোটিফিকেশনে শুধুমাত্র যুক্তরাষ্ট্র এবং ভারতের নাম রয়েছে ফলে স্বাভাবিকভাবে অন্যদেশ থেকে নোটিফিকেশনের সুবিধা বর্তমানে পাওয়া যাবে না। তবে এজন্য একটু খাটুনি করতে",
+    "excerpt": "বিকাশ বা নগদ থেকে টাকা তুলতে গেলে চার্জ কত কাটবে, সেটা আগে থেকে জানা থাকলে হিসাব মেলাতে সুবিধা হয়। সংক্ষেপে — নগদ অ্যাপে ক্যাশ আউট সবচেয়ে সস্তা, প্রতি হাজারে ১২.৯৯ টাকা। বিকাশে প্রিয় এজেন্ট থেকে তুললে প্রতি হাজারে ১৩.৯৫ টাকা, আর সাধারণ এজেন্ট থেকে তুললে ১৮.৫০ টাকা। সর্বশেষ যাচাই: ৫ ডিসেম্বর ২০২৬ — চার্জ যেকোনো […]",
     "author": "মেহেদী আকরাম",
     "categories": [
       "কম্পিউটার ও প্রযুক্তি"
@@ -9687,20 +9738,20 @@
       "গুগল",
       "গুগল প্লাস"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/bkash-nagad-cash-out-charge.png",
     "original_url": "https://www.shamokaldarpon.com/2791/google-plus-notification",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/google-plus-notification.md"
   },
   {
     "archive_id": "shamokaldarpon-2787",
-    "title": "গুগল+ এর মধ্যে ফেসবুকের স্ট্যাটাস",
+    "title": "নামজারির অবস্থা চেক করার নিয়ম: ই-নামজারি স্ট্যাটাস ও ফি (Namjari Status Check)",
     "slug": "%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%8f%e0%a6%b0-%e0%a6%ae%e0%a6%a7%e0%a7%8d%e0%a6%af%e0%a7%87-%e0%a6%ab%e0%a7%87%e0%a6%b8%e0%a6%ac%e0%a7%81%e0%a6%95%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a7%8d",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-07-11T14:39:15",
     "year": "2011",
-    "excerpt": "জনপ্রিয় সার্চ ইঞ্জিন জয়ান্ট গুগল এর সামাজিক নেটওয়ার্কের সাইট গুগল+ এর মধ্যে ফেসবুকের স্ট্যাটাস দেখা গেলে কেমন হয়! একটি প্লাগইন দ্বারা এই সুবিধা পাওয়া যাবে। এজন্য http://crossrider.com/install/519-google-facebook সাইটে গিয়ে Get Google+Facebook বাটনে ক্লিক করে",
+    "excerpt": "জমি কেনা বা উত্তরাধিকারের পর নামজারির (মিউটেশন) আবেদন করেছেন, কিন্তু ফাইল এখন কোন টেবিলে আছে জানেন না? ভূমি অফিসে না গিয়েই অনলাইনে নামজারির সর্বশেষ অবস্থা দেখা যায়। লাগবে শুধু জমির বিভাগ আর আবেদনের আবেদন নম্বর। অফিসিয়াল পোর্টাল: mutation.land.gov.bd (ভূমি মন্ত্রণালয়ের মিউটেশন সিস্টেম) সর্বশেষ যাচাই: ৫ ডিসেম্বর ২০২৬ নামজারির অবস্থা চেকের ধাপ এই চেকের জন্য লগইন […]",
     "author": "মেহেদী আকরাম",
     "categories": [
       "ব্রাউজার"
@@ -9712,7 +9763,7 @@
       "ফেসবুক",
       "স্ট্যাটাস"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/namjari-status-check-online.png",
     "original_url": "https://www.shamokaldarpon.com/2787/%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%8f%e0%a6%b0-%e0%a6%ae%e0%a6%a7%e0%a7%8d%e0%a6%af%e0%a7%87-%e0%a6%ab%e0%a7%87%e0%a6%b8%e0%a6%ac%e0%a7%81%e0%a6%95%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a7%8d",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/গুগল-এর-মধ্যে-ফেসবুকের-স্.md"
   },
@@ -9781,14 +9832,14 @@
   },
   {
     "archive_id": "shamokaldarpon-2769",
-    "title": "‘গুগল প্লাস’ এর কিছু তথ্য",
+    "title": "অনলাইনে খতিয়ান চেক করার নিয়ম: পর্চা দেখা ও কপি তোলা (Khatian Check Online)",
     "slug": "google-plus",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-07-02T15:15:23",
     "year": "2011",
-    "excerpt": "জনপ্রিয় সামাজিক নেটওয়ার্কের সাইট ফেসবুকের নতুন প্রতিদ্বন্দ্বি হিসাবে আসলো সার্চ জায়ান্ট গুগল ইনকোর্পরেশনের গুগল প্লাস (গুগল+)। গুগলের আরেক সামাজিক সাইট অরকুট জনপ্রিয়তা না পেয়ে নতুন এই সামাজিক নেটওয়ার্কের সাইট নিয়ে আসলো। এখন দেখার বিষয় ফেসবুকের সাথে এটা কতটা পাল্লা দিয়ে চলতে পারে।",
+    "excerpt": "জমি কেনাবেচা, ব্যাংক ঋণ বা পারিবারিক সম্পত্তি ভাগের আগে খতিয়ান (পর্চা) যাচাই করা সবচেয়ে জরুরি কাজ। এখন আর রেকর্ডরুমে ঘোরাঘুরি না করে ঘরে বসেই অনলাইনে খতিয়ান খোঁজা যায় — খোঁজা ও প্রাথমিক তথ্য দেখা সম্পূর্ণ ফ্রি, আর কপি তুলতে লাগে মাত্র ১২০ টাকা। অফিসিয়াল পোর্টাল: dlrms.land.gov.bd (ভূমি মন্ত্রণালয়ের ভূমি রেকর্ড ও ম্যাপ সেবা; লোকমুখে একে […]",
     "author": "মেহেদী আকরাম",
     "categories": [
       "ব্রাউজার"
@@ -9803,20 +9854,20 @@
       "ফেসবুক",
       "সামাজিক নেটওয়ার্ক"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/khatian-check-online-bangladesh.png",
     "original_url": "https://www.shamokaldarpon.com/2769/google-plus",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/google-plus.md"
   },
   {
     "archive_id": "shamokaldarpon-2767",
-    "title": "গুগল নিয়ে এলো সামাজিক সাইট ‘গুগল প্লাস’",
+    "title": "NID দিয়ে কয়টি SIM আছে চেক করার নিয়ম: *16001# কোড (Check SIM Registration by NID)",
     "slug": "%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a6%8f%e0%a6%b2%e0%a7%8b-%e0%a6%b8%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9c%e0%a6%bf%e0%a6%95-%e0%a6%b8%e0%a6%be%e0%a6%87",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-07-01T20:05:25",
     "year": "2011",
-    "excerpt": "বর্তমানে সবচেয়ে জনপ্রিয় সামাজি সাইট হচ্ছে ফেসবুক। গুগলের সামাজিক সাইট অরকুট বা গুগল বাজ খুব বেশী জনপ্রিয়তা না পেয়ে নতুন সামাজিক সাইট নিয়ে আসলো। গুগল প্লাস (গুগল+) নামের এই সামাজিক সাইট অবশ্য ইতিমধ্যে বেশ জনপ্রিয়তা পেয়েছে। এখন দেখার বিষয় ফেসবুকের সাথে টেক্কা দিতে পারে কি না!",
+    "excerpt": "আপনার জাতীয় পরিচয়পত্র (NID) দিয়ে কয়টি SIM নিবন্ধন করা আছে, তা অফিসে না গিয়েই ঘরে বসে জানা যায় — সম্পূর্ণ বিনামূল্যে, মাত্র এক মিনিটে। নিজের নামে নিবন্ধিত যেকোনো নম্বর থেকে *16001# ডায়াল করে NID-র শেষ ৪টি সংখ্যা দিলেই ফিরতি SMS-এ সব অপারেটরের নিবন্ধিত নম্বরের তালিকা চলে আসবে। সর্বশেষ যাচাই: ৫ ডিসেম্বর ২০২৬ এক নজরে বিষয় […]",
     "author": "মেহেদী আকরাম",
     "categories": [
       "বিবিধ"
@@ -9829,7 +9880,7 @@
       "ফেসবুক",
       "সামাজিক সাইট"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/check-sim-registration-by-nid.png",
     "original_url": "https://www.shamokaldarpon.com/2767/%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a6%8f%e0%a6%b2%e0%a7%8b-%e0%a6%b8%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9c%e0%a6%bf%e0%a6%95-%e0%a6%b8%e0%a6%be%e0%a6%87",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/গুগল-নিয়ে-এলো-সামাজিক-সাই.md"
   },
@@ -9864,14 +9915,14 @@
   },
   {
     "archive_id": "shamokaldarpon-2760",
-    "title": "ফেসবুকের পেজে নিজস্ব একটি ট্যাব",
+    "title": "e-Passport স্ট্যাটাস চেক করার নিয়ম: কোন স্ট্যাটাসের মানে কী (E-Passport Status Check)",
     "slug": "%e0%a6%ab%e0%a7%87%e0%a6%b8%e0%a6%ac%e0%a7%81%e0%a6%95%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%87%e0%a6%9c%e0%a7%87-%e0%a6%a8%e0%a6%bf%e0%a6%9c%e0%a6%b8%e0%a7%8d%e0%a6%ac-%e0%a6%8f%e0%a6%95%e0%a6%9f",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-07-01T09:25:13",
     "year": "2011",
-    "excerpt": "জনপ্রিয় সামাজিক সাইট ফেসবুকে অনেকেরই নিজের বা কোম্পানী বা কোন পণ্যের নামে ফেসবুকের পেজ রয়েছে। এসকল পেজে ইচ্ছামত ট্যাব বা তথ্য যোগ করা যায় না। তবে চাইলে পেজটিকে নিজের ইচ্ছামত আরেকটু সাজিয়ে নেওয়া যায় নতুন একটি ট্যাব দ্বারা। ফেসবুকের পেজে নতুন ট্যাব যুক্ত করার দারুন একটি",
+    "excerpt": "ই-পাসপোর্টের জন্য আবেদন করার পর সবচেয়ে বড় প্রশ্ন — পাসপোর্টটা এখন কোন ধাপে আছে, কবে হাতে পাব? অফিসে না গিয়েই অনলাইনে এই তথ্য দেখা যায়, সম্পূর্ণ বিনামূল্যে। লাগবে শুধু ডেলিভারি স্লিপে থাকা Application ID (অথবা Online Registration ID) আর আপনার জন্মতারিখ। অফিসিয়াল স্ট্যাটাস পেজ: epassport.gov.bd/authorization/application-status সর্বশেষ যাচাই: ৫ ডিসেম্বর ২০২৬ চেক করতে যা লাগবে যা […]",
     "author": "মেহেদী আকরাম",
     "categories": [
       "ব্রাউজার"
@@ -9886,20 +9937,20 @@
       "পেজ",
       "ফেসবুক"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/e-passport-status-check.png",
     "original_url": "https://www.shamokaldarpon.com/2760/%e0%a6%ab%e0%a7%87%e0%a6%b8%e0%a6%ac%e0%a7%81%e0%a6%95%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%87%e0%a6%9c%e0%a7%87-%e0%a6%a8%e0%a6%bf%e0%a6%9c%e0%a6%b8%e0%a7%8d%e0%a6%ac-%e0%a6%8f%e0%a6%95%e0%a6%9f",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/ফেসবুকের-পেজে-নিজস্ব-একট.md"
   },
   {
     "archive_id": "shamokaldarpon-2755",
-    "title": "গুগল সার্চে ফেসবুক লাইক বাটন",
+    "title": "অনলাইনে জন্ম নিবন্ধন যাচাই করার নিয়ম (Birth Registration Verification)",
     "slug": "like-button-in-google-search-for-firefox",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-06-30T22:00:54",
     "year": "2011",
-    "excerpt": "কোন লিংক বা আর্টিকেল পছন্দ হলে আমরা সাধারণত ফেসবুকে লাইক করে থাকি। ফায়ারফক্স, গুগল ক্রোম এবং ইন্টারনেট এক্সপ্লোরার ব্যবহারকারীরা গুগল সার্চের কোন ফলাফল পছন্দ হলে ফেসবুকে লাইক করতে পারবে। এজন্য http://crossrider.com/install/124-google-like থেকে এ্যাড-অন্স/প্লাগইনটি ইনস্টল করে ব্রাউজারটি রিস্টার্ট করুন।",
+    "excerpt": "স্কুলে ভর্তি, পাসপোর্ট, NID কার্ড — সব জায়গাতেই এখন ডিজিটাল জন্ম নিবন্ধন সনদ লাগে। কিন্তু আপনার সনদটি সরকারি ডাটাবেজে আছে কিনা, তথ্যগুলো ঠিক আছে কিনা, তা অফিসে না গিয়েই ঘরে বসে যাচাই করা যায়। মাত্র দুটি তথ্য লাগবে: ১৭ ডিজিটের জন্ম নিবন্ধন নম্বর আর জন্মতারিখ। অফিসিয়াল যাচাইয়ের ওয়েবসাইট: everify.bdris.gov.bd সর্বশেষ যাচাই: ৫ ডিসেম্বর ২০২৬ যাচাই […]",
     "author": "মেহেদী আকরাম",
     "categories": [
       "ব্রাউজার"
@@ -9921,20 +9972,20 @@
       "লাইক বাটন",
       "সার্চ"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/birth-registration-verification-online.png",
     "original_url": "https://www.shamokaldarpon.com/2755/like-button-in-google-search-for-firefox",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/like-button-in-google-search-for-firefox.md"
   },
   {
     "archive_id": "shamokaldarpon-2751",
-    "title": "নতুন ফায়ারফক্সে পুরাতন এ্যাড-অন্স ব্যবহার",
+    "title": "অনলাইনে NID সংশোধন করার নিয়ম: ফি ও কাগজপত্র (NID Correction Online)",
     "slug": "old-adons-in-new-firefox",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-06-30T13:20:56",
     "year": "2011",
-    "excerpt": "জনপ্রিয় ওপেন সোর্স ওয়েব ব্রাউজার মজিলা ফায়ারফক্স আপডেট হলে অনেক এ্যাড-অন্সই আপডেট না হবার ফলে কাজ করে না। ফলে দরকারী এ্যাড-অন্সের জন্য অনেককেই বিপাকে পড়তে হয়। এসমস্যা সমাধানে ম্যানুয়ালী অব্যবহারযোগ্য এ্যাড-অন্সটিকে কমপ্যাটিবিলিটি করতে হয়। তবে সয়ংক্রিয়ভাবে সকল অব্যবহারযোগ্য",
+    "excerpt": "জাতীয় পরিচয়পত্রে নিজের নামের বানান, জন্মতারিখ বা পিতা-মাতার নামে ভুল থাকলে ই-পাসপোর্ট, ব্যাংক অ্যাকাউন্ট, জমি রেজিস্ট্রি, চাকরির আবেদন — সব জায়গাতেই আটকে যেতে হয়। সুখবর হলো, এখন আর দালালের পেছনে ঘুরতে হয় না। বাংলাদেশ নির্বাচন কমিশনের অফিসিয়াল পোর্টাল থেকে ঘরে বসেই অনলাইনে NID সংশোধনের আবেদন করা যায়। অফিসিয়াল ওয়েবসাইট: services.nidw.gov.bd শুরুতেই সবচেয়ে জরুরি কথাটা জেনে […]",
     "author": "মেহেদী আকরাম",
     "categories": [],
     "tags": [
@@ -9953,7 +10004,7 @@
       "মজিলা",
       "রিপোটার"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/nid-correction-online-bangladesh.png",
     "original_url": "https://www.shamokaldarpon.com/2751/old-adons-in-new-firefox",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/old-adons-in-new-firefox.md"
   },
@@ -10014,14 +10065,14 @@
   },
   {
     "archive_id": "shamokaldarpon-2724",
-    "title": "ফ্রি এসএমএস করুন ফেসবুককে ব্যবহার করে",
+    "title": "অনলাইনে NID কার্ড ডাউনলোড করার নিয়ম (NID Card Download Online)",
     "slug": "free-sms-from-facebook",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-06-13T15:58:20",
     "year": "2011",
-    "excerpt": "আমরা জানি যে ফেসবুকে স্ট্যাটস বা ম্যাসেজ বিনামূল্যে এসএমএস হিসাবে মোবাইলে পাওয়া যায়। এই সুবিধাটা ব্যবহার করে ফেসবুকের বন্ধুদেরকে বিনামূল্যে এসএমএস পাঠাতে পারেন। বাংলাদেশের প্রায় সকল অপারেটরই ফেসবুক সমর্থন করে। এজন্য ফেসবুকের ব্যবহারকারীদেরকে মোবাইল নোটিফিকেশন সক্রিয় করতে হবে। এরপরে",
+    "excerpt": "ভোটার নিবন্ধন করেছেন, কিন্তু এখনো জাতীয় পরিচয়পত্রের কার্ড হাতে পাননি? অথবা কার্ড থাকলেও জরুরি কাজের জন্য অনলাইন কপি দরকার? বাংলাদেশ নির্বাচন কমিশনের অফিসিয়াল NID পোর্টাল থেকে নিজেই জাতীয় পরিচয়পত্রের অনলাইন কপি ডাউনলোড করা যায়। অফিসে না গিয়ে মোবাইল বা কম্পিউটার থেকেই এই কাজ করা সম্ভব। অফিসিয়াল ওয়েবসাইট: services.nidw.gov.bd তবে সবার ক্ষেত্রে পথ এক নয়। আপনার […]",
     "author": "মেহেদী আকরাম",
     "categories": [
       "ব্রাউজার"
@@ -10035,7 +10086,7 @@
       "ফেসবুক",
       "ফ্রি"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/nid-card-download-online.png",
     "original_url": "https://www.shamokaldarpon.com/2724/free-sms-from-facebook",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/free-sms-from-facebook.md"
   },
@@ -10123,14 +10174,14 @@
   },
   {
     "archive_id": "shamokaldarpon-2705",
-    "title": "গুগল ডক্সের সাথে অফিসের ফাইল সিঙক্রোনাইজ করা",
+    "title": "Facebook হ্যাক বা লক হলে অ্যাকাউন্ট ফেরত পাওয়ার নিয়ম (Facebook Account Recovery)",
     "slug": "%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%a1%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a6%a5%e0%a7%87-%e0%a6%85%e0%a6%ab%e0%a6%bf%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%ab",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
     "language": "bn",
     "published_at": "2011-04-21T17:44:47",
     "year": "2011",
-    "excerpt": "গুগল অনলাইনে অফিস সোয়ীটের (ওয়ার্ড, এক্সেল, পাওয়ারপয়েন্ট) ব্যাবহার এবং দেখার সুবিধা বেশ আগেই দিয়েছে। এবার কম্পিউটারে ব্যবহৃত মাইক্রোসফট অফিস ব্যবহারের সময় গুগল ডক্সে সিঙক্রোনাইজ করার সুবিধাও দিলো। ‘গুগল ক্লাউড কানেক্ট’ নামে এই সেবার ফলে ব্যবহারকারীরা সয়ংক্রিভাবে গুগল ডক্সে তাদের",
+    "excerpt": "Facebook অ্যাকাউন্টে ঢুকতে পারছেন না — পাসওয়ার্ড বদলে গেছে, অথবা লগইন করলেই “অ্যাকাউন্ট লক” দেখাচ্ছে? প্রথমেই জেনে রাখুন: অ্যাকাউন্ট ফেরত পাওয়ার একমাত্র পথ Facebook-এর নিজের অফিসিয়াল প্রক্রিয়া, এবং তা সম্পূর্ণ বিনামূল্যে। টাকা নিয়ে অ্যাকাউন্ট ফেরত দেওয়ার প্রতিশ্রুতি যারা দেয়, তারা প্রায় সবাই প্রতারক। সর্বশেষ যাচাই: ৫ ডিসেম্বর ২০২৬ আগে বুঝুন আপনার সমস্যা কোনটি সব সমস্যার […]",
     "author": "মেহেদী আকরাম",
     "categories": [],
     "tags": [
@@ -10158,7 +10209,7 @@
       "সিঙক",
       "সিঙক্রোনাইজ"
     ],
-    "featured_image": "",
+    "featured_image": "media/shamokaldarpon/facebook-account-recovery-bangla.png",
     "original_url": "https://www.shamokaldarpon.com/2705/%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%a1%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a6%a5%e0%a7%87-%e0%a6%85%e0%a6%ab%e0%a6%bf%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%ab",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/গুগল-ডক্সের-সাথে-অফিসের-ফ.md"
   },

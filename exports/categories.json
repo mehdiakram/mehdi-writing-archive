@@ -69,7 +69,7 @@
     "name": "Our Plugins",
     "slug": "our-plugins",
     "description": "",
-    "count": 29
+    "count": 30
   },
   {
     "id": 9,
@@ -78,7 +78,7 @@
     "name": "Royal Addons for Elementor",
     "slug": "royal-addons-for-elementor",
     "description": "",
-    "count": 20
+    "count": 21
   },
   {
     "id": 10,
@@ -213,7 +213,7 @@
     "name": "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
     "slug": "web-design-and-development",
     "description": "",
-    "count": 21
+    "count": 22
   },
   {
     "id": 24,
@@ -222,7 +222,7 @@
     "name": "ওয়ার্ডপ্রেস",
     "slug": "wordpress",
     "description": "",
-    "count": 36
+    "count": 37
   },
   {
     "id": 26,
@@ -249,7 +249,7 @@
     "name": "কম্পিউটার ও প্রযুক্তি",
     "slug": "computer-technology",
     "description": "",
-    "count": 166
+    "count": 165
   },
   {
     "id": 29,
@@ -279,13 +279,22 @@
     "count": 14
   },
   {
+    "id": 883,
+    "source": "shamokaldarpon",
+    "wordpress_category_id": 5112,
+    "name": "নাগরিক সেবা",
+    "slug": "citizen-services",
+    "description": "",
+    "count": 10
+  },
+  {
     "id": 32,
     "source": "shamokaldarpon",
     "wordpress_category_id": 3,
     "name": "বিবিধ",
     "slug": "miscellaneous",
     "description": "",
-    "count": 58
+    "count": 57
   },
   {
     "id": 33,
@@ -294,7 +303,7 @@
     "name": "ব্রাউজার",
     "slug": "browser",
     "description": "",
-    "count": 82
+    "count": 76
   },
   {
     "id": 34,
