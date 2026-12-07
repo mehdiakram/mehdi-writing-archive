@@ -69,7 +69,7 @@
     "name": "Our Plugins",
     "slug": "our-plugins",
     "description": "",
-    "count": 30
+    "count": 31
   },
   {
     "id": 9,
@@ -78,7 +78,7 @@
     "name": "Royal Addons for Elementor",
     "slug": "royal-addons-for-elementor",
     "description": "",
-    "count": 21
+    "count": 22
   },
   {
     "id": 10,
@@ -204,7 +204,7 @@
     "name": "ইসলাম",
     "slug": "islam",
     "description": "",
-    "count": 5
+    "count": 4
   },
   {
     "id": 25,
@@ -213,7 +213,7 @@
     "name": "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
     "slug": "web-design-and-development",
     "description": "",
-    "count": 22
+    "count": 23
   },
   {
     "id": 24,
@@ -222,7 +222,7 @@
     "name": "ওয়ার্ডপ্রেস",
     "slug": "wordpress",
     "description": "",
-    "count": 37
+    "count": 38
   },
   {
     "id": 26,
@@ -249,7 +249,7 @@
     "name": "কম্পিউটার ও প্রযুক্তি",
     "slug": "computer-technology",
     "description": "",
-    "count": 165
+    "count": 163
   },
   {
     "id": 29,
@@ -258,7 +258,7 @@
     "name": "জীবন ও জীবিকা",
     "slug": "life",
     "description": "",
-    "count": 17
+    "count": 16
   },
   {
     "id": 30,
@@ -267,7 +267,7 @@
     "name": "টিপস এন্ড ট্রিকস",
     "slug": "tips-and-tricks",
     "description": "",
-    "count": 389
+    "count": 387
   },
   {
     "id": 31,
@@ -285,7 +285,7 @@
     "name": "নাগরিক সেবা",
     "slug": "citizen-services",
     "description": "",
-    "count": 10
+    "count": 25
   },
   {
     "id": 32,
@@ -294,7 +294,7 @@
     "name": "বিবিধ",
     "slug": "miscellaneous",
     "description": "",
-    "count": 57
+    "count": 56
   },
   {
     "id": 33,
@@ -303,7 +303,7 @@
     "name": "ব্রাউজার",
     "slug": "browser",
     "description": "",
-    "count": 76
+    "count": 75
   },
   {
     "id": 34,
@@ -330,7 +330,7 @@
     "name": "সামাজিক নেটওয়ার্ক",
     "slug": "social-network",
     "description": "",
-    "count": 25
+    "count": 23
   },
   {
     "id": 37,
@@ -339,6 +339,6 @@
     "name": "হ্যাকিং / নিরাপত্তা",
     "slug": "hacking-or-security",
     "description": "",
-    "count": 56
+    "count": 55
   }
 ]
