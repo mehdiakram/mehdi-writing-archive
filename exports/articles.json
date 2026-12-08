@@ -1,5 +1,244 @@
 [
   {
+    "archive_id": "shamokaldarpon-7122",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 7122,
+    "title": "প্রত্যয়নপত্র নির্মাতা: অনলাইনে শিক্ষার্থীদের সনদ তৈরি ও প্রিন্ট",
+    "slug": "prottoyonpotro-nirmata",
+    "language": "bn",
+    "excerpt": "বিদ্যালয়ের তথ্য একবার বসিয়ে শিক্ষার্থীদের তালিকা দিলেই সবার প্রত্যয়নপত্র একসাথে তৈরি। Excel থেকে পেস্ট, ১০টি ডিজাইন, গ্রেডের হিসাব নিজে থেকে — তারপর A4 সাইজে প্রিন্ট বা PDF।",
+    "published_at": "2026-12-08T15:43:35",
+    "modified_at": "2026-12-08T15:43:50",
+    "original_url": "https://www.shamokaldarpon.com/7122/prottoyonpotro-nirmata",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "টিপস এন্ড ট্রিকস"
+    ],
+    "tags": [
+      "A4 সনদ",
+      "Excel থেকে সনদ",
+      "certificate maker",
+      "online certificate",
+      "পঞ্চম শ্রেণির প্রত্যয়নপত্র",
+      "প্রত্যয়নপত্র",
+      "প্রত্যয়নপত্র নির্মাতা",
+      "শিক্ষার্থীর সনদ",
+      "সনদ প্রিন্ট",
+      "স্কুলের সনদ তৈরি"
+    ],
+    "featured_image": "media/shamokaldarpon/prottoyonpotro-nirmata.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/prottoyonpotro-nirmata.md",
+    "content_hash": "0e266618cff0bcd59fd3069fc14b71ee3ab8bc9b28047a3489db9e7e9b49d06d"
+  },
+  {
+    "archive_id": "shamokaldarpon-7083",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 7083,
+    "title": "BD Cities for WooCommerce: বাংলাদেশি অনলাইন স্টোরে জেলা, থানা ও এরিয়াভিত্তিক ডেলিভারি চার্জ সেটআপের ফ্রি প্লাগইন",
+    "slug": "bd-cities-for-woocommerce",
+    "language": "bn",
+    "excerpt": "বাংলাদেশের যেকোনো WooCommerce অনলাইন শপে অর্ডার আসার পর ডেলিভারি টিমকে প্রায়ই একটি সাধারণ ঝামেলায় পড়তে হয়। ক্রেতা চেকআউট ফর্মের City ঘরে হাতে টাইপ করে লেখেন মিরপুর, সাভার বা কখনো শুধু ঢাকা। এতে ঢাকা সিটি আর ঢাকার বাইরের (যেমন সাভার, আশুলিয়া, কেরানীগঞ্জ বা গাজীপুর) ডেলিভারি চার্জ আলাদাভাবে ধরা কঠিন হয়ে পড়ে এবং কুরিয়ার বুকিংয়ের সময় ঠিকানা […]",
+    "published_at": "2026-12-08T14:15:42",
+    "modified_at": "2026-12-08T14:15:42",
+    "original_url": "https://www.shamokaldarpon.com/7083/bd-cities-for-woocommerce",
+    "author": "admin",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "BD Cities for WooCommerce",
+      "WooCommerce Bangladesh",
+      "ওয়ার্ডপ্রেস প্লাগইন",
+      "কুরিয়ার ডেলিভারি চার্জ",
+      "ঢাকা সিটি আউটসাইড ঢাকা"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-bd-cities-for-woocommerce.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/bd-cities-for-woocommerce.md",
+    "content_hash": "2728571f372b9d847d0263a572f9fc8493cc634cb9580f595fd19ccb9c868a75"
+  },
+  {
+    "archive_id": "royaltechbd-5057",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 5057,
+    "title": "BD Cities for WooCommerce: Fix Bangladesh Checkout Addresses & Area-Based Shipping",
+    "slug": "bd-cities-for-woocommerce",
+    "language": "en",
+    "excerpt": "Ask any store owner shipping parcels across Bangladesh what breaks WooCommerce checkout most often, and the answer rarely involves payment gateways—it is messy address text. One customer types “Mirpur-10”, the next writes “mirpur Dhaka”, and another picks “Dhaka” even though their parcel is bound for Savar or Keraniganj. Flat-rate rules misfire, couriers ask for manual […]",
+    "published_at": "2026-12-08T14:08:17",
+    "modified_at": "2026-12-08T14:08:17",
+    "original_url": "https://www.royaltechbd.com/bd-cities-for-woocommerce/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "BD Cities for WooCommerce",
+      "Bangladesh WooCommerce Shipping",
+      "Dhaka City Outside Shipping",
+      "Free WooCommerce Plugin",
+      "WooCommerce Block Checkout Bangladesh"
+    ],
+    "featured_image": "media/royaltechbd/featured-bd-cities-for-woocommerce.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/bd-cities-for-woocommerce.md",
+    "content_hash": "50c3ea493c8f7f1e28d4082525393f6896d816fadf0373a963748104becbbc67"
+  },
+  {
+    "archive_id": "royaltechbd-4643",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4643,
+    "title": "Let Shoppers Preview Products Instantly with Royal Woo Quick View for Elementor",
+    "slug": "royalwooquickview-widget-elementor",
+    "language": "en",
+    "excerpt": "In WooCommerce stores, shoppers often want to check product specifications, pricing, ratings, and stock details across several items before committing to a single product page. Forcing full page reloads back and forth between archive grids and single product views slows down browsing and increases drop-off—especially on mobile networks. In Part 13 of our complete widget […]",
+    "published_at": "2026-12-08T09:43:09",
+    "modified_at": "2026-12-08T09:43:09",
+    "original_url": "https://www.royaltechbd.com/royalwooquickview-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Elementor WooCommerce Grid",
+      "Quick View Modal WordPress",
+      "Royal Addons",
+      "WooCommerce Quick View Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-woo-quick-view.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalwooquickview-widget-elementor.md",
+    "content_hash": "d53db739104ec21da3bec08d4a46f3740672c62099b53a77723988e7edae0b22"
+  },
+  {
+    "archive_id": "shamokaldarpon-6556",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6556,
+    "title": "Elementor ওয়েবসাইটে গ্লোবাল রিডিং প্রগ্রেস বার যুক্ত করুন Royal Reading Progress Bar দিয়ে",
+    "slug": "royalreadingprogressbar-extension-elementor",
+    "language": "bn",
+    "excerpt": "ধরুন, আপনার একটি বাংলা বা ইংরেজি টেক ব্লগ কিংবা টিউটোরিয়াল ওয়েবসাইট রয়েছে, যেখানে নিয়মিত ২,০০০ শব্দের বড় গাইড বা দীর্ঘ আর্টিকেল প্রকাশ করা হয়। একজন পাঠক যখন এমন লম্বা কোনো পোস্ট পড়তে শুরু করেন, তখন তিনি তাৎক্ষণিকভাবে বুঝতে চান লেখাটি শেষ হতে আর কতটুকু বাকি আছে। অন্যদিকে সাইট পরিচালনাকারীরাও চান না প্রতিটি পোস্ট বা টেমপ্লেটে […]",
+    "published_at": "2026-12-08T09:13:40",
+    "modified_at": "2026-12-08T09:13:40",
+    "original_url": "https://www.shamokaldarpon.com/6556/royalreadingprogressbar-extension-elementor",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Circular Scroll Progress Icon",
+      "Reading Progress Bar Elementor",
+      "Royal Addons",
+      "Scroll Progress Top Bar WordPress Extension"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-readingprogressbar.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalreadingprogressbar-extension-elementor.md",
+    "content_hash": "fc4642f75b1efed748030b33db6006254aba6c1ce2fa43a8cf51cbb96628d606"
+  },
+  {
+    "archive_id": "royaltechbd-5071",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 5071,
+    "title": "Royal Draft Publisher Released: Send WordPress Draft Posts Through an API",
+    "slug": "royal-draft-publisher-wordpress-plugin",
+    "language": "en",
+    "excerpt": "Royal Draft Publisher 1.0.0 is a free WordPress plugin for sending draft posts and featured images through a scoped API key, without a browser login. No publish or delete endpoint.",
+    "published_at": "2026-12-07T23:37:29",
+    "modified_at": "2026-12-08T12:35:37",
+    "original_url": "https://www.royaltechbd.com/royal-draft-publisher-wordpress-plugin/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "API key",
+      "REST API",
+      "Rank Math",
+      "Royal Draft Publisher",
+      "Royal Technologies",
+      "WordPress Automation",
+      "WordPress Plugin",
+      "Yoast SEO",
+      "draft post",
+      "github"
+    ],
+    "featured_image": "media/royaltechbd/royal-draft-publisher-wordpress-plugin.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-draft-publisher-wordpress-plugin.md",
+    "content_hash": "aa8a0eda881a1f5828e9261a6379ae883b8ac14f08e26b5caf1d28c00cfcba33"
+  },
+  {
+    "archive_id": "shamokaldarpon-7113",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 7113,
+    "title": "Royal Draft Publisher: API দিয়ে WordPress-এ Draft পোস্ট পাঠানোর প্লাগইন",
+    "slug": "royal-draft-publisher-wordpress-plugin",
+    "language": "bn",
+    "excerpt": "Royal Draft Publisher দিয়ে ব্রাউজারে লগইন না করেই API key ব্যবহার করে WordPress-এ Draft পোস্ট ও ফিচার ইমেজ পাঠানো যায়। Publish বা Delete করার কোনো সুযোগ নেই, তাই প্রতিটি পোস্ট মানুষের যাচাইয়ের পরই প্রকাশিত হয়।",
+    "published_at": "2026-12-07T23:19:28",
+    "modified_at": "2026-12-07T23:19:47",
+    "original_url": "https://www.shamokaldarpon.com/7113/royal-draft-publisher-wordpress-plugin",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "টিপস এন্ড ট্রিকস"
+    ],
+    "tags": [
+      "API key",
+      "GitHub",
+      "REST API",
+      "Rank Math",
+      "Royal Draft Publisher",
+      "Royal Technologies",
+      "WordPress Plugin",
+      "WordPress automation",
+      "Yoast SEO",
+      "draft post"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-draft-publisher-wordpress-plugin.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-draft-publisher-wordpress-plugin.md",
+    "content_hash": "f7a386ca1938e6593552d70ba8792ec3b02bc4367af25c7bf88f20eae0a7f745"
+  },
+  {
+    "archive_id": "shamokaldarpon-7106",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 7106,
+    "title": "নিজের কণ্ঠ ক্লোন করে ভিডিওর ভয়েসওভার বানানোর উপায়",
+    "slug": "fish-audio-voice-clone-bangla",
+    "language": "bn",
+    "excerpt": "নিজের কণ্ঠের ১৫–৩০ সেকেন্ডের রেকর্ডিং থেকে Fish Audio দিয়ে ভয়েস ক্লোন করে ভিডিওর ভয়েসওভার বানানোর নিয়ম, ফ্রি প্ল্যানের সীমা ও সতর্কতাসহ।",
+    "published_at": "2026-12-07T20:03:47",
+    "modified_at": "2026-12-07T20:04:15",
+    "original_url": "https://www.shamokaldarpon.com/7106/fish-audio-voice-clone-bangla",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "টিপস এন্ড ট্রিকস"
+    ],
+    "tags": [
+      "AI tools",
+      "AI voice",
+      "Fish Audio",
+      "text to speech",
+      "voice clone",
+      "কণ্ঠ ক্লোন",
+      "বাংলা টেক টিপস",
+      "ভয়েস ক্লোন",
+      "ভয়েসওভার",
+      "ভিডিও এডিটিং"
+    ],
+    "featured_image": "media/shamokaldarpon/fish-audio-voice-clone-bangla.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/fish-audio-voice-clone-bangla.md",
+    "content_hash": "587609a1a6869f70d45335996ee3d2e09c7eb3e07fc71c46380978a20156ef16"
+  },
+  {
     "archive_id": "shamokaldarpon-6554",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
