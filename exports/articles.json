@@ -1,5 +1,115 @@
 [
   {
+    "archive_id": "shamokaldarpon-7085",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 7085,
+    "title": "Royal RecruitPress: ওয়ার্ডপ্রেসে চাকরির বিজ্ঞাপন, আবেদন ফর্ম ও অটো PDF সিভি তৈরির সম্পূর্ণ ফ্রি প্লাগইন",
+    "slug": "royal-recruitpress",
+    "language": "bn",
+    "excerpt": "প্রতিষ্ঠানে জনবল নিয়োগের সময় সাধারণ কোনো কন্ট্যাক্ট ফর্ম দিয়ে আবেদন নিলে এইচআর টিমকে বেশ ঝামেলায় পড়তে হয়। প্রার্থীরা কেউ পিডিএফ, কেউ ওয়ার্ড ফাইল, আবার কেউ ছবি তুলে ইমেইলে পাঠান। সবার তথ্য এক ফরম্যাটে না থাকায় যাচাই-বাছাই করতে অনেক সময় চলে যায়। এই কাজটি নিজের ওয়েবসাইটেই গুছিয়ে করার জন্য Royal Technologies তৈরি করেছে সম্পূর্ণ ফ্রি ও […]",
+    "published_at": "2026-12-09T14:19:05",
+    "modified_at": "2026-12-09T14:19:05",
+    "original_url": "https://www.shamokaldarpon.com/7085/royal-recruitpress",
+    "author": "admin",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "PDF CV Generator",
+      "Royal RecruitPress",
+      "WordPress Job Board",
+      "ফ্রি ওয়ার্ডপ্রেস প্লাগইন",
+      "রিক্রুটমেন্ট প্লাগইন"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-recruitpress.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-recruitpress.md",
+    "content_hash": "49f217fc0e091453fd3405335d8ac0ebf9e1d49cb2d657b320129b7a8773ed1a"
+  },
+  {
+    "archive_id": "royaltechbd-5058",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 5058,
+    "title": "Royal RecruitPress: Free WordPress Job Board, Application Forms & PDF CV Generator",
+    "slug": "royal-recruitpress",
+    "language": "en",
+    "excerpt": "Hiring through generic contact forms creates an immediate bottleneck for HR teams. Candidate resumes arrive scattered across inbox threads as inconsistent Word documents, missing academic dates, and broken phone numbers—while external job portals and SaaS applicant tracking subscriptions charge monthly fees just to collect structured submissions. Royal RecruitPress eliminates both problems without charging a license […]",
+    "published_at": "2026-12-09T14:11:29",
+    "modified_at": "2026-12-09T14:11:29",
+    "original_url": "https://www.royaltechbd.com/royal-recruitpress/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Free WordPress ATS",
+      "PDF Resume Generator WordPress",
+      "Recruitment Plugin",
+      "Royal RecruitPress",
+      "WordPress Job Board Plugin"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-recruitpress.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-recruitpress.md",
+    "content_hash": "f6e655e1568a85dbaf384fb8b64580078d0157fa8873130eb76ce849f0e7cb82"
+  },
+  {
+    "archive_id": "royaltechbd-4645",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4645,
+    "title": "Build Side-by-Side WooCommerce Comparison Tables with Royal Woo Product Compare",
+    "slug": "royalwoocompare-widget-elementor",
+    "language": "en",
+    "excerpt": "When shoppers compare laptops, headphones, hosting tiers, or skincare bundles across multiple browser tabs, purchase confidence drops. Presenting key product specifications side by side inside one clean comparison table helps customers make decisions faster and buy the right option on the spot. In Part 14 of our complete widget series, we showcase the Woo Product […]",
+    "published_at": "2026-12-09T09:42:46",
+    "modified_at": "2026-12-09T09:42:46",
+    "original_url": "https://www.royaltechbd.com/royalwoocompare-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Compare Products Table WordPress",
+      "Royal Addons",
+      "Woo Compare Widget",
+      "WooCommerce Product Compare Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-woo-compare.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalwoocompare-widget-elementor.md",
+    "content_hash": "a1dec27e05160f72ae18065b7b49c20ce32c14e154fc7a360990f424b6dd497f"
+  },
+  {
+    "archive_id": "shamokaldarpon-6558",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6558,
+    "title": "Royal Pseudo: Elementor-এ কোড ছাড়াই CSS ::before ডিজাইন তৈরির সহজ সমাধান",
+    "slug": "royalpseudo-extension-elementor",
+    "language": "bn",
+    "excerpt": "Elementor দিয়ে ওয়েবসাইট ডিজাইন করার সময় আমরা প্রায়ই কোনো কার্ড, ছবি বা হেডিংয়ের পেছনে হালকা বর্ডার ফ্রেম, রিবন ট্যাগ, ছবির পেছনে গ্লো ইফেক্ট কিংবা ছোট জ্যামিতিক শেপ বসাতে চাই। কিন্তু সাধারণ Elementor উইজেট বা কন্টেইনারের ডিফল্ট স্টাইলিং অপশনে সরাসরি CSS ::before সুডো এলিমেন্ট নিয়ন্ত্রণ করার কোনো ব্যবস্থা থাকে না। ফলে বাধ্য হয়েই অপ্রয়োজনীয় বাড়তি কন্টেইনার […]",
+    "published_at": "2026-12-09T09:09:17",
+    "modified_at": "2026-12-09T09:09:17",
+    "original_url": "https://www.shamokaldarpon.com/6558/royalpseudo-extension-elementor",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "CSS Before Layer",
+      "Elementor Pseudo Elements",
+      "Royal Addons",
+      "Royal Pseudo",
+      "WordPress Design"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-pseudo.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalpseudo-extension-elementor.md",
+    "content_hash": "87000d25729e04e9d90edfa46ae3e774b6425d73584a691394287538d9ba95dd"
+  },
+  {
     "archive_id": "shamokaldarpon-7122",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
