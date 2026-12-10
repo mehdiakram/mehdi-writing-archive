@@ -1,5 +1,114 @@
 [
   {
+    "archive_id": "shamokaldarpon-7087",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 7087,
+    "title": "Royal Personal Finance: কর্জে হাসানা, ব্যক্তিগত হিসাব ও যাকাত পরিচালনার ফ্রি ওয়ার্ডপ্রেস প্লাগইন",
+    "slug": "royal-personal-finance",
+    "language": "bn",
+    "excerpt": "ব্যক্তিগত আয়-ব্যয়ের হিসাব নগদ টাকা, ব্যাংক অ্যাকাউন্ট এবং বিকাশ বা নগদের মতো মোবাইল ওয়ালেটে ছড়িয়ে থাকলে মাস শেষে সঠিক স্থিতি মেলানো কঠিন হয়ে পড়ে। এর সাথে পরিচিত কাউকে দেওয়া বা নেওয়া কর্জে হাসানা (সুদমুক্ত ঋণ), কিস্তি পরিশোধ, সম্পদ ও বিনিয়োগের হিসাব এবং বাৎসরিক যাকাত যোগ হলে সাধারণ ডায়েরি বা এক্সেল শিটে সব তথ্য গুছিয়ে রাখা […]",
+    "published_at": "2026-12-10T14:14:33",
+    "modified_at": "2026-12-10T14:14:33",
+    "original_url": "https://www.shamokaldarpon.com/7087/royal-personal-finance",
+    "author": "admin",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Qard Hasanah",
+      "Royal Personal Finance",
+      "ফ্রি ওয়ার্ডপ্রেস প্লাগইন",
+      "ব্যক্তিগত হিসাব",
+      "যাকাত ক্যালকুলেটর"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-personal-finance.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-personal-finance.md",
+    "content_hash": "1177cc36d83d438cc2f8fff3b3658847c8d91ccf1311c4442bb347f6249d747e"
+  },
+  {
+    "archive_id": "royaltechbd-5059",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 5059,
+    "title": "Royal Personal Finance: Free WordPress Qard Hasanah, Wealth Ledger & Zakat ERP",
+    "slug": "royal-personal-finance",
+    "language": "en",
+    "excerpt": "Keeping personal finances organized is tricky enough when money moves across cash wallets, bank accounts, and mobile financial services like bKash or Nagad. Add interest-free Qard Hasanah loans given to friends or borrowed during tight months, long-term assets, Mudarabah or stock investments, recurring commitments, and annual Zakat calculations—and generic budgeting apps quickly lose the thread. […]",
+    "published_at": "2026-12-10T14:06:51",
+    "modified_at": "2026-12-10T14:06:51",
+    "original_url": "https://www.royaltechbd.com/royal-personal-finance/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Islamic Finance WordPress",
+      "Personal Finance ERP",
+      "Qard Hasanah WordPress Plugin",
+      "Royal Personal Finance",
+      "Zakat Calculator Plugin"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-personal-finance.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-personal-finance.md",
+    "content_hash": "5a9a8542fc27f8a48496202b362ae7639d94e14c1cbbec81d62c5b105692a444"
+  },
+  {
+    "archive_id": "royaltechbd-4647",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4647,
+    "title": "Add Live Category, Price & Search Filtering with Royal Woo AJAX Filter for Elementor",
+    "slug": "royalwooajaxfilter-widget-elementor",
+    "language": "en",
+    "excerpt": "Modern online shoppers expect instant product filtering—just like major marketplaces. If clicking a category, adjusting a price slider, or sorting by rating reloads the entire WordPress page every time, browsing feels sluggish and conversion rates drop. In Part 15 of our complete widget series, we highlight the Woo AJAX Filter widget inside Royal Addons for […]",
+    "published_at": "2026-12-10T09:20:06",
+    "modified_at": "2026-12-10T09:20:06",
+    "original_url": "https://www.royaltechbd.com/royalwooajaxfilter-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Elementor Product Filter",
+      "Live Price Filter WooCommerce",
+      "Royal Addons",
+      "WooCommerce AJAX Filter Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-woo-ajax-filter.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalwooajaxfilter-widget-elementor.md",
+    "content_hash": "e2bfcc99b307851ce58c1e1a2d0ad6788e9951c5dc438f766f9bf5473615546d"
+  },
+  {
+    "archive_id": "shamokaldarpon-6560",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6560,
+    "title": "Elementor Background Overlay-তে কাস্টম সাইজ, মাস্ক ও Clip Path যুক্ত করুন Royal Overlayz দিয়ে",
+    "slug": "royaloverlayz-extension-elementor",
+    "language": "bn",
+    "excerpt": "Elementor দিয়ে সেকশন বা ব্যানার ডিজাইন করার সময় Background Overlay নিয়ে কখনো আটকে গেছেন? সাধারণত Elementor-এর নিজস্ব Background Overlay সবসময় পুরো Section বা Container-এর ১০০% জায়গা জুড়ে থাকে। তাই বাড়তি কোনো কাস্টম ওভারলে div না বসিয়ে ৬০% চওড়া একটি অফসেট কর্নার রিবন, স্বচ্ছ ঘোরানো ব্যাজ প্যানেল, নিচে ড্রপ শ্যাডো কিংবা ব্রাশ স্ট্রোকের মতো শেপ তৈরি […]",
+    "published_at": "2026-12-10T09:02:55",
+    "modified_at": "2026-12-10T09:02:55",
+    "original_url": "https://www.shamokaldarpon.com/6560/royaloverlayz-extension-elementor",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Clipped Section Overlay Elementor",
+      "Custom Size Background Overlay WordPress",
+      "Overlayz Elementor Extension",
+      "Royal Addons"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-overlayz.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royaloverlayz-extension-elementor.md",
+    "content_hash": "4d9a5408b59d1d02874b162ecdabed1e999b951794c036a0b42ce49e5d898c0c"
+  },
+  {
     "archive_id": "shamokaldarpon-7085",
     "source": "shamokaldarpon",
     "source_name": "সমকাল দর্পণ",
