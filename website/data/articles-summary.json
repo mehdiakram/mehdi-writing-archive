@@ -1,5 +1,156 @@
 [
   {
+    "archive_id": "royaltechbd-5087",
+    "title": "Which Hosting Server Location Is Best for a Bangladesh Website?",
+    "slug": "which-hosting-server-location-is-best-for-a-bangladesh-website",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-11T15:16:13",
+    "year": "2026",
+    "excerpt": "If most visitors are in Bangladesh, a BDIX server inside the country is best. Prices and packages of 12 Bangladeshi hosting companies compared.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Online",
+      "Tips"
+    ],
+    "tags": [
+      "Hosting",
+      "Bangladesh hosting",
+      "BDIX hosting",
+      "web hosting"
+    ],
+    "featured_image": "media/royaltechbd/which-hosting-server-location-is-best-for-a-bangladesh-website.jpg",
+    "original_url": "https://www.royaltechbd.com/which-hosting-server-location-is-best-for-a-bangladesh-website/",
+    "markdown_path": "articles/royaltechbd/english/2026/which-hosting-server-location-is-best-for-a-bangladesh-website.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7138",
+    "title": "বাংলাদেশি ওয়েবসাইটের জন্য কোন সার্ভার লোকেশন ভালো?",
+    "slug": "bangladesh-website-hosting-server-location",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-11T15:16:00",
+    "year": "2026",
+    "excerpt": "ভিজিটর বেশিরভাগ বাংলাদেশের হলে BDIX সার্ভারই ভালো। বাংলাদেশি ১২টি হোস্টিং কোম্পানির শুরুর প্যাকেজ, দাম ও renewal খরচের তুলনা।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "ডোমেইন হোষ্টিং"
+    ],
+    "tags": [
+      "Hosting",
+      "Bangladesh hosting",
+      "BDIX hosting",
+      "web hosting"
+    ],
+    "featured_image": "media/shamokaldarpon/bangladesh-website-hosting-server-location.jpg",
+    "original_url": "https://www.shamokaldarpon.com/7138/bangladesh-website-hosting-server-location",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/bangladesh-website-hosting-server-location.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7089",
+    "title": "Royal Donation: ওয়ার্ডপ্রেসে ফান্ডরেইজিং ক্যাম্পেইন ও বিকাশ পেমেন্টসহ ডোনেশন গ্রহণের ফ্রি প্লাগইন",
+    "slug": "royal-donation",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-11T14:21:44",
+    "year": "2026",
+    "excerpt": "মসজিদ, মাদ্রাসা, এতিমখানা, স্বেচ্ছাসেবী সংগঠন বা দাতব্য প্রতিষ্ঠানগুলো অনলাইনে অনুদান সংগ্রহ করতে গেলে প্রায়ই একটি সীমাবদ্ধতার মুখোমুখি হয়। বিদেশি ওয়ার্ডপ্রেস ডোনেশন প্লাগইনগুলোতে পেপাল বা স্ট্রাইপ থাকলেও বাংলাদেশের জন্য সরাসরি বিকাশ পেমেন্ট থাকে না। ফলে অনেকেই সাধারণ ফর্মে পার্সোনাল নম্বর দিয়ে রাখেন, যেখানে দাতা অনুদানের প্রগ্রেস বার দেখতে পান না এবং প্রতিষ্ঠানের পক্ষেও TrxID মিলিয়ে হিসাব […]",
+    "author": "admin",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "bKash Donation Plugin",
+      "Royal Donation",
+      "ওয়ার্ডপ্রেস ডোনেশন",
+      "ফান্ডরেইজিং",
+      "ফ্রি ওয়ার্ডপ্রেস প্লাগইন"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-donation.jpg",
+    "original_url": "https://www.shamokaldarpon.com/7089/royal-donation",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-donation.md"
+  },
+  {
+    "archive_id": "royaltechbd-5060",
+    "title": "Royal Donation: Free WordPress Fundraising Campaigns & bKash Tokenized Checkout",
+    "slug": "royal-donation",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-11T14:14:08",
+    "year": "2026",
+    "excerpt": "Charities, mosques, madrasas, student welfare societies, and community NGOs across Bangladesh often hit the same hurdle when raising funds online: international WordPress donation plugins focus on Stripe and PayPal, forcing local organizations to cobble together WooCommerce carts or share personal phone numbers manually without verifiable receipts. Royal Donation, created by Royal Technologies as a 100% […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "bKash Donation WordPress",
+      "Charity WordPress",
+      "Free Fundraising Plugin",
+      "Royal Donation",
+      "WordPress Donation Plugin"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-donation.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-donation/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-donation.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6562",
+    "title": "Elementor-এর যেকোনো এলিমেন্টে মাস্ক ওভারলে, Blend Mode ও Clip Path যুক্ত করুন Royal Overlay Underlay দিয়ে",
+    "slug": "royaloverlayunderlay-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-11T09:09:00",
+    "year": "2026",
+    "excerpt": "একজন ওয়েব ডিজাইনার বা অনলাইন স্টোরের মালিক হিসেবে পেজ সাজানোর সময় অনেক ছোটখাটো ভিজ্যুয়াল কাজ করতে হয়। যেমন কোনো পোর্ট্রেট ছবির পেছনে কোনাকুনি কালার ব্লক বসানো, প্রোডাক্ট কার্ডের কিনারায় হালকা গ্রেডিয়েন্ট শেপ রাখা কিংবা ছবির ওপর নির্দিষ্ট শেপে কাটা হাল্ফটোন টেক্সচার দেখানো। সাধারণত Elementor-এ এই কাজগুলো করতে গেলে বাড়তি স্পেসার উইজেট বসাতে হয় অথবা আলাদা […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Clip Path",
+      "CSS Mask ও Blend Mode",
+      "Elementor এক্সটেনশন",
+      "Overlay Underlay",
+      "Royal Addons"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-overlayunderlay.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6562/royaloverlayunderlay-extension-elementor",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royaloverlayunderlay-extension-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4649",
+    "title": "Turn Complex Blueprints into Interactive Explainers with Royal Diagram Explainer for Elementor",
+    "slug": "royaldiagramexplainer-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-11T09:07:06",
+    "year": "2026",
+    "excerpt": "Trying to explain a layered architecture diagram, product teardown, or urban cross-section with a flat image and a wall of footnotes leaves visitors squinting and guessing which callout matches which component. Static graphics hide the story inside clutter instead of guiding attention piece by piece. In Part 16 of our widget series, we showcase Diagram […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Blueprint Widget Elementor",
+      "Diagram Explainer Elementor",
+      "Interactive SVG Diagram WordPress"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-diagram-explainer.jpg",
+    "original_url": "https://www.royaltechbd.com/royaldiagramexplainer-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royaldiagramexplainer-widget-elementor.md"
+  },
+  {
     "archive_id": "shamokaldarpon-7087",
     "title": "Royal Personal Finance: কর্জে হাসানা, ব্যক্তিগত হিসাব ও যাকাত পরিচালনার ফ্রি ওয়ার্ডপ্রেস প্লাগইন",
     "slug": "royal-personal-finance",

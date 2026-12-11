@@ -657,6 +657,15 @@
     "count": 1
   },
   {
+    "id": 132199,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1135,
+    "name": "BDIX hosting",
+    "slug": "bdix-hosting",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 52954,
     "source": "royaltechbd",
     "wordpress_tag_id": 623,
@@ -765,6 +774,15 @@
     "count": 1
   },
   {
+    "id": 132190,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1136,
+    "name": "Bangladesh hosting",
+    "slug": "bangladesh-hosting",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 30,
     "source": "royaltechbd",
     "wordpress_tag_id": 283,
@@ -861,7 +879,7 @@
     "name": "Blueprint Widget Elementor",
     "slug": "blueprint-widget-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 52973,
@@ -1230,7 +1248,7 @@
     "name": "Charity WordPress",
     "slug": "charity-wordpress",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53004,
@@ -1959,7 +1977,7 @@
     "name": "Diagram Explainer Elementor",
     "slug": "diagram-explainer-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 81,
@@ -3111,7 +3129,7 @@
     "name": "Free Fundraising Plugin",
     "slug": "free-fundraising-plugin",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 119,
@@ -3543,7 +3561,7 @@
     "name": "Hosting",
     "slug": "hosting",
     "description": "",
-    "count": 2
+    "count": 3
   },
   {
     "id": 53265,
@@ -3867,7 +3885,7 @@
     "name": "Interactive SVG Diagram WordPress",
     "slug": "interactive-svg-diagram-wordpress",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53296,
@@ -5838,7 +5856,7 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 19
+    "count": 20
   },
   {
     "id": 116044,
@@ -5874,7 +5892,7 @@
     "name": "Royal Donation",
     "slug": "royal-donation",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 116048,
@@ -7872,7 +7890,7 @@
     "name": "WordPress Donation Plugin",
     "slug": "wordpress-donation-plugin",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53719,
@@ -8187,7 +8205,7 @@
     "name": "bKash Donation WordPress",
     "slug": "bkash-donation-wordpress",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 83899,
@@ -8539,6 +8557,15 @@
     "slug": "video-2",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 132982,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 1137,
+    "name": "web hosting",
+    "slug": "web-hosting",
+    "description": "",
+    "count": 1
   },
   {
     "id": 331,
@@ -10683,6 +10710,15 @@
     "count": 1
   },
   {
+    "id": 133398,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5431,
+    "name": "BDIX hosting",
+    "slug": "bdix-hosting",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 105832,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5141,
@@ -10904,6 +10940,15 @@
     "wordpress_tag_id": 4442,
     "name": "Bangladesh Travel",
     "slug": "bangladesh-travel",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 133383,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5432,
+    "name": "Bangladesh hosting",
+    "slug": "bangladesh-hosting",
     "description": "",
     "count": 1
   },
@@ -11571,7 +11616,7 @@
     "name": "CSS Mask ও Blend Mode",
     "slug": "css-mask-%e0%a6%93-blend-mode",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 54306,
@@ -12030,7 +12075,7 @@
     "name": "Clip Path",
     "slug": "clip-path",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 54204,
@@ -14406,7 +14451,7 @@
     "name": "Elementor এক্সটেনশন",
     "slug": "elementor-%e0%a6%8f%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a6%9f%e0%a7%87%e0%a6%a8%e0%a6%b6%e0%a6%a8",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 54555,
@@ -16827,7 +16872,7 @@
     "name": "Hosting",
     "slug": "hosting",
     "description": "",
-    "count": 10
+    "count": 11
   },
   {
     "id": 54897,
@@ -20139,7 +20184,7 @@
     "name": "Overlay Underlay",
     "slug": "overlay-underlay",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 55373,
@@ -22173,7 +22218,7 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 16
+    "count": 17
   },
   {
     "id": 55678,
@@ -22272,7 +22317,7 @@
     "name": "Royal Donation",
     "slug": "royal-donation",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 118323,
@@ -28167,7 +28212,7 @@
     "name": "bKash Donation Plugin",
     "slug": "bkash-donation-plugin",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 85032,
@@ -33246,6 +33291,15 @@
     "count": 2
   },
   {
+    "id": 135673,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5433,
+    "name": "web hosting",
+    "slug": "web-hosting",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 2407,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 3903,
@@ -37275,7 +37329,7 @@
     "name": "ওয়ার্ডপ্রেস ডোনেশন",
     "slug": "%e0%a6%93%e0%a7%9f%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%b8-%e0%a6%a1%e0%a7%8b%e0%a6%a8%e0%a7%87%e0%a6%b6%e0%a6%a8",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 56810,
@@ -43305,7 +43359,7 @@
     "name": "ফান্ডরেইজিং",
     "slug": "%e0%a6%ab%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a1%e0%a6%b0%e0%a7%87%e0%a6%87%e0%a6%9c%e0%a6%bf%e0%a6%82",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 3438,
@@ -43809,7 +43863,7 @@
     "name": "ফ্রি ওয়ার্ডপ্রেস প্লাগইন",
     "slug": "%e0%a6%ab%e0%a7%8d%e0%a6%b0%e0%a6%bf-%e0%a6%93%e0%a7%9f%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%b8-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%97%e0%a6%87%e0%a6%a8",
     "description": "",
-    "count": 2
+    "count": 3
   },
   {
     "id": 3484,
