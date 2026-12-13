@@ -1401,7 +1401,7 @@
     "name": "Coaching Center WordPress Plugin",
     "slug": "coaching-center-wordpress-plugin",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 52,
@@ -5082,7 +5082,7 @@
     "name": "Pictogram Progress Elementor",
     "slug": "pictogram-progress-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 200,
@@ -5352,7 +5352,7 @@
     "name": "Progress Matrix Elementor",
     "slug": "progress-matrix-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53467,
@@ -5856,7 +5856,7 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 21
+    "count": 22
   },
   {
     "id": 116044,
@@ -5928,7 +5928,7 @@
     "name": "Royal Learn",
     "slug": "royal-learn",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 116052,
@@ -6243,7 +6243,7 @@
     "name": "School ERP WordPress",
     "slug": "school-erp-wordpress",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 244,
@@ -7458,7 +7458,7 @@
     "name": "Waffle Chart Widget WordPress",
     "slug": "waffle-chart-widget-wordpress",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53674,
@@ -7998,7 +7998,7 @@
     "name": "WordPress Student Management",
     "slug": "wordpress-student-management",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 322,
@@ -8223,7 +8223,7 @@
     "name": "bKash SSLCommerz Education",
     "slug": "bkash-sslcommerz-education",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 26,
@@ -14046,7 +14046,7 @@
     "name": "Elementor Hover Animator",
     "slug": "elementor-hover-animator",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 54511,
@@ -19521,6 +19521,15 @@
     "count": 1
   },
   {
+    "id": 145858,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5459,
+    "name": "NID কার্ড হারালে",
+    "slug": "nid-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1-%e0%a6%b9%e0%a6%be%e0%a6%b0%e0%a6%be%e0%a6%b2%e0%a7%87",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 107082,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5126,
@@ -22236,7 +22245,7 @@
     "name": "Royal Addons for Elementor",
     "slug": "royal-addons-for-elementor",
     "description": "",
-    "count": 1
+    "count": 2
   },
   {
     "id": 55679,
@@ -22452,7 +22461,7 @@
     "name": "Royal Learn",
     "slug": "royal-learn",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 55695,
@@ -24378,7 +24387,7 @@
     "name": "Student Management WordPress",
     "slug": "student-management-wordpress",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 55946,
@@ -27411,7 +27420,7 @@
     "name": "WordPress ডিজাইন",
     "slug": "wordpress-%e0%a6%a1%e0%a6%bf%e0%a6%9c%e0%a6%be%e0%a6%87%e0%a6%a8",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 56378,
@@ -29851,6 +29860,15 @@
     "slug": "gbridge",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 145315,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5464,
+    "name": "gd.police.gov.bd",
+    "slug": "gd-police-gov-bd",
+    "description": "",
+    "count": 0
   },
   {
     "id": 1147,
@@ -33912,6 +33930,15 @@
     "count": 1
   },
   {
+    "id": 147092,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5462,
+    "name": "অনলাইন জিডি",
+    "slug": "%e0%a6%85%e0%a6%a8%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%a8-%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2560,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4023,
@@ -35064,6 +35091,15 @@
     "count": 3
   },
   {
+    "id": 147221,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5473,
+    "name": "ই-ট্রেড লাইসেন্স",
+    "slug": "%e0%a6%87-%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%a1-%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%b8",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 108402,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5179,
@@ -35080,6 +35116,15 @@
     "slug": "%e0%a6%87-%e0%a6%aa%e0%a6%b0%e0%a7%8d%e0%a6%9a%e0%a6%be",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 147224,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5453,
+    "name": "ই-পাসপোর্ট আবেদন",
+    "slug": "%e0%a6%87-%e0%a6%aa%e0%a6%be%e0%a6%b8%e0%a6%aa%e0%a7%8b%e0%a6%b0%e0%a7%8d%e0%a6%9f-%e0%a6%86%e0%a6%ac%e0%a7%87%e0%a6%a6%e0%a6%a8",
+    "description": "",
+    "count": 0
   },
   {
     "id": 108404,
@@ -36522,6 +36567,33 @@
     "count": 1
   },
   {
+    "id": 147386,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5461,
+    "name": "এনআইডি ডাউনলোড",
+    "slug": "%e0%a6%8f%e0%a6%a8%e0%a6%86%e0%a6%87%e0%a6%a1%e0%a6%bf-%e0%a6%a1%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a6%b2%e0%a7%8b%e0%a6%a1",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 147387,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5460,
+    "name": "এনআইডি ফি",
+    "slug": "%e0%a6%8f%e0%a6%a8%e0%a6%86%e0%a6%87%e0%a6%a1%e0%a6%bf-%e0%a6%ab%e0%a6%bf",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 147388,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5457,
+    "name": "এনআইডি রিইস্যু",
+    "slug": "%e0%a6%8f%e0%a6%a8%e0%a6%86%e0%a6%87%e0%a6%a1%e0%a6%bf-%e0%a6%b0%e0%a6%bf%e0%a6%87%e0%a6%b8%e0%a7%8d%e0%a6%af%e0%a7%81",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 108551,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5128,
@@ -36771,7 +36843,7 @@
     "name": "এলিমেন্টর টিপস",
     "slug": "%e0%a6%8f%e0%a6%b2%e0%a6%bf%e0%a6%ae%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%9f%e0%a6%b0-%e0%a6%9f%e0%a6%bf%e0%a6%aa%e0%a6%b8",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 2843,
@@ -37392,7 +37464,7 @@
     "name": "ওয়ার্ডপ্রেস প্লাগইন",
     "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%b8-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%97%e0%a6%87%e0%a6%a8",
     "description": "",
-    "count": 5
+    "count": 6
   },
   {
     "id": 56811,
@@ -38238,7 +38310,7 @@
     "name": "কোচিং সেন্টার সফটওয়্যার",
     "slug": "%e0%a6%95%e0%a7%8b%e0%a6%9a%e0%a6%bf%e0%a6%82-%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b0-%e0%a6%b8%e0%a6%ab%e0%a6%9f%e0%a6%93%e0%a7%9f%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 2975,
@@ -39564,6 +39636,15 @@
     "count": 1
   },
   {
+    "id": 147728,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5458,
+    "name": "জাতীয় পরিচয়পত্র পুনর্মুদ্রণ",
+    "slug": "%e0%a6%9c%e0%a6%be%e0%a6%a4%e0%a7%80%e0%a6%af%e0%a6%bc-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%9a%e0%a6%af%e0%a6%bc%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%b0-%e0%a6%aa%e0%a7%81%e0%a6%a8%e0%a6%b0%e0%a7%8d%e0%a6%ae",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 108855,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5131,
@@ -39641,6 +39722,24 @@
     "wordpress_tag_id": 4811,
     "name": "জিওলোকেশন ফ্ল্যাগ",
     "slug": "%e0%a6%9c%e0%a6%bf%e0%a6%93%e0%a6%b2%e0%a7%8b%e0%a6%95%e0%a7%87%e0%a6%b6%e0%a6%a8-%e0%a6%ab%e0%a7%8d%e0%a6%b2%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%97",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 147737,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5470,
+    "name": "জিডি কপি",
+    "slug": "%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf-%e0%a6%95%e0%a6%aa%e0%a6%bf",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 147738,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5463,
+    "name": "জিডি করার নিয়ম",
+    "slug": "%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf-%e0%a6%95%e0%a6%b0%e0%a6%be%e0%a6%b0-%e0%a6%a8%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%ae",
     "description": "",
     "count": 0
   },
@@ -40426,6 +40525,42 @@
     "slug": "%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%bf",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 147826,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5471,
+    "name": "ট্রেড লাইসেন্স",
+    "slug": "%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%a1-%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%b8",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 147827,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5472,
+    "name": "ট্রেড লাইসেন্স করার নিয়ম",
+    "slug": "%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%a1-%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%b8-%e0%a6%95%e0%a6%b0%e0%a6%be%e0%a6%b0-%e0%a6%a8%e0%a6%bf%e0%a6%af%e0%a6%bc",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 147828,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5475,
+    "name": "ট্রেড লাইসেন্স নবায়ন",
+    "slug": "%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%a1-%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%b8-%e0%a6%a8%e0%a6%ac%e0%a6%be%e0%a6%af%e0%a6%bc%e0%a6%a8",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 147829,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5474,
+    "name": "ট্রেড লাইসেন্স ফি",
+    "slug": "%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%a1-%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%b8-%e0%a6%ab%e0%a6%bf",
+    "description": "",
+    "count": 0
   },
   {
     "id": 3170,
@@ -41319,6 +41454,15 @@
     "count": 5
   },
   {
+    "id": 147930,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5469,
+    "name": "থানায় জিডি",
+    "slug": "%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3255,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 405,
@@ -41542,6 +41686,15 @@
     "slug": "%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8-%e0%a6%9f%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%ac",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 147956,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5452,
+    "name": "নতুন পাসপোর্ট",
+    "slug": "%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8-%e0%a6%aa%e0%a6%be%e0%a6%b8%e0%a6%aa%e0%a7%8b%e0%a6%b0%e0%a7%8d%e0%a6%9f",
+    "description": "",
+    "count": 0
   },
   {
     "id": 114421,
@@ -42327,6 +42480,24 @@
     "count": 1
   },
   {
+    "id": 148047,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5455,
+    "name": "পাসপোর্ট অনলাইন আবেদন",
+    "slug": "%e0%a6%aa%e0%a6%be%e0%a6%b8%e0%a6%aa%e0%a7%8b%e0%a6%b0%e0%a7%8d%e0%a6%9f-%e0%a6%85%e0%a6%a8%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%a8-%e0%a6%86%e0%a6%ac%e0%a7%87%e0%a6%a6%e0%a6%a8",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 148048,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5454,
+    "name": "পাসপোর্ট করতে কি কি লাগে",
+    "slug": "%e0%a6%aa%e0%a6%be%e0%a6%b8%e0%a6%aa%e0%a7%8b%e0%a6%b0%e0%a7%8d%e0%a6%9f-%e0%a6%95%e0%a6%b0%e0%a6%a4%e0%a7%87-%e0%a6%95%e0%a6%bf-%e0%a6%95%e0%a6%bf-%e0%a6%b2%e0%a6%be%e0%a6%97%e0%a7%87",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 114507,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5343,
@@ -42759,6 +42930,15 @@
     "count": 6
   },
   {
+    "id": 148097,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5477,
+    "name": "পৌরসভা",
+    "slug": "%e0%a6%aa%e0%a7%8c%e0%a6%b0%e0%a6%b8%e0%a6%ad%e0%a6%be",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3375,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 469,
@@ -42774,7 +42954,7 @@
     "name": "প্যারেন্ট হোভার অ্যানিমেশন",
     "slug": "%e0%a6%aa%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%9f-%e0%a6%b9%e0%a7%8b%e0%a6%ad%e0%a6%be%e0%a6%b0-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a6%bf%e0%a6%ae%e0%a7%87",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 3376,
@@ -44577,6 +44757,15 @@
     "count": 1
   },
   {
+    "id": 148310,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5468,
+    "name": "বাংলাদেশ পুলিশ",
+    "slug": "%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3549,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4444,
@@ -45176,6 +45365,15 @@
     "wordpress_tag_id": 4386,
     "name": "ব্যবসা",
     "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%b8%e0%a6%be",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 148365,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5478,
+    "name": "ব্যবসা শুরু",
+    "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%b8%e0%a6%be-%e0%a6%b6%e0%a7%81%e0%a6%b0%e0%a7%81",
     "description": "",
     "count": 0
   },
@@ -48672,6 +48870,15 @@
     "count": 1
   },
   {
+    "id": 148757,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5465,
+    "name": "সাধারণ ডায়েরি",
+    "slug": "%e0%a6%b8%e0%a6%be%e0%a6%a7%e0%a6%be%e0%a6%b0%e0%a6%a3-%e0%a6%a1%e0%a6%be%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b0%e0%a6%bf",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3926,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 2879,
@@ -48985,6 +49192,15 @@
     "slug": "%e0%a6%b8%e0%a6%bf%e0%a6%99%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%9c",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 148793,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5476,
+    "name": "সিটি কর্পোরেশন",
+    "slug": "%e0%a6%b8%e0%a6%bf%e0%a6%9f%e0%a6%bf-%e0%a6%95%e0%a6%b0%e0%a7%8d%e0%a6%aa%e0%a7%8b%e0%a6%b0%e0%a7%87%e0%a6%b6%e0%a6%a8",
+    "description": "",
+    "count": 0
   },
   {
     "id": 3951,
@@ -49434,7 +49650,7 @@
     "name": "স্কুল ইআরপি",
     "slug": "%e0%a6%b8%e0%a7%8d%e0%a6%95%e0%a7%81%e0%a6%b2-%e0%a6%87%e0%a6%86%e0%a6%b0%e0%a6%aa%e0%a6%bf",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 120851,
@@ -50031,11 +50247,38 @@
     "count": 1
   },
   {
+    "id": 148907,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5456,
+    "name": "হারানো এনআইডি কার্ড",
+    "slug": "%e0%a6%b9%e0%a6%be%e0%a6%b0%e0%a6%be%e0%a6%a8%e0%a7%8b-%e0%a6%8f%e0%a6%a8%e0%a6%86%e0%a6%87%e0%a6%a1%e0%a6%bf-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 148908,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5467,
+    "name": "হারানো কাগজপত্র",
+    "slug": "%e0%a6%b9%e0%a6%be%e0%a6%b0%e0%a6%be%e0%a6%a8%e0%a7%8b-%e0%a6%95%e0%a6%be%e0%a6%97%e0%a6%9c%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%b0",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 115331,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5283,
     "name": "হারানো পাসপোর্ট",
     "slug": "%e0%a6%b9%e0%a6%be%e0%a6%b0%e0%a6%be%e0%a6%a8%e0%a7%8b-%e0%a6%aa%e0%a6%be%e0%a6%b8%e0%a6%aa%e0%a7%8b%e0%a6%b0%e0%a7%8d%e0%a6%9f",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 148910,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 5466,
+    "name": "হারানো মোবাইল জিডি",
+    "slug": "%e0%a6%b9%e0%a6%be%e0%a6%b0%e0%a6%be%e0%a6%a8%e0%a7%8b-%e0%a6%ae%e0%a7%8b%e0%a6%ac%e0%a6%be%e0%a6%87%e0%a6%b2-%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf",
     "description": "",
     "count": 0
   },

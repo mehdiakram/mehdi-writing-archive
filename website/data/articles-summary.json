@@ -1,5 +1,107 @@
 [
   {
+    "archive_id": "shamokaldarpon-7093",
+    "title": "Royal Learn: ওয়ার্ডপ্রেসে স্কুল, কলেজ ও কোচিং সেন্টারের শিক্ষার্থী, ফি ও অ্যাকাউন্টিং পরিচালনার পূর্ণাঙ্গ ERP",
+    "slug": "royal-learn",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-13T14:24:11",
+    "year": "2026",
+    "excerpt": "অনেক ওয়ার্ডপ্রেস এলএমএস প্লাগইনে অনলাইন ভিডিও কোর্স বা কুইজের ব্যবস্থা থাকলেও বাস্তব কোনো স্কুল, কলেজ, ট্রেনিং সেন্টার বা কোচিংয়ের কাজ তাতে পুরোপুরি চলে না। সেখানে ব্যাচ অনুযায়ী ফি নির্ধারণ, বকেয়া জরিমানা, শিক্ষক-কর্মচারীদের বেতন (Payroll), ডাবল-এন্ট্রি অ্যাকাউন্টিং এবং পরীক্ষার ট্রান্সক্রিপ্ট তৈরির জন্য আলাদা হিসাব রাখতে হয়। এই বাস্তব প্রয়োজনের কথা ভেবেই Royal Technologies তৈরি করেছে Royal […]",
+    "author": "admin",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "ওয়ার্ডপ্রেস প্লাগইন",
+      "Royal Learn",
+      "Student Management WordPress",
+      "কোচিং সেন্টার সফটওয়্যার",
+      "স্কুল ইআরপি"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-learn.jpg",
+    "original_url": "https://www.shamokaldarpon.com/7093/royal-learn",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-learn.md"
+  },
+  {
+    "archive_id": "royaltechbd-5062",
+    "title": "Royal Learn: WordPress Student, Accounting, Payroll & Institution ERP",
+    "slug": "royal-learn",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-13T14:16:44",
+    "year": "2026",
+    "excerpt": "Most WordPress education plugins focus purely on video quizzes and course drips. The moment a coaching center, training institute, or school needs batch-wise fee heads, overdue fines, staff payroll, double-entry general ledger vouchers, and exam transcripts, administrators end up running three separate spreadsheets alongside WordPress. Royal Learn solves that operational gap by embedding a complete […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "bKash SSLCommerz Education",
+      "Coaching Center WordPress Plugin",
+      "Royal Learn",
+      "School ERP WordPress",
+      "WordPress Student Management"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-learn.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-learn/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-learn.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6566",
+    "title": "Royal Hover Animator: Elementor-এ প্যারেন্ট হোভারে চাইল্ড উইজেট অ্যানিমেশনের সহজ সমাধান",
+    "slug": "royalhoveranimator-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-13T09:57:52",
+    "year": "2026",
+    "excerpt": "ওয়েবসাইটের কোনো সার্ভিস কার্ড, প্রোডাক্ট বক্স বা পোর্টফোলিও টাইলে মাউস নেওয়ার পর যদি ভেতরের একটি লুকানো লেখা ওপরের দিকে উঠে আসে, ব্যাজের স্বচ্ছতা ০ থেকে ১ পর্যন্ত ফুটে ওঠে এবং কল টু অ্যাকশন বাটনটি হালকা সরে দৃষ্টি কাড়ে, তবে ভিজিটরদের আগ্রহ সহজেই ধরে রাখা যায়। কিন্তু Elementor-এর নিজস্ব হোভার সেটিংসে একটি বড় সীমাবদ্ধতা রয়েছে: মাউস […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Elementor Hover Animator",
+      "Royal Addons for Elementor",
+      "WordPress ডিজাইন",
+      "এলিমেন্টর টিপস",
+      "প্যারেন্ট হোভার অ্যানিমেশন"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-hoveranimator.jpg",
+    "original_url": "https://www.shamokaldarpon.com/6566/royalhoveranimator-extension-elementor",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalhoveranimator-extension-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4653",
+    "title": "Build Interactive Waffle Grids & Pictogram Dashboards with Royal Progress Matrix for Elementor",
+    "slug": "royalprogressmatrix-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-13T09:23:33",
+    "year": "2026",
+    "excerpt": "Single percentage numbers rarely show the scale of real-world progress. Saying a bridge is 68% finished or a sprint is 72% complete fails to show how many structural spans stand built, how many units remain in assembly, or which stage still lags behind. In Part 18 of our widget series, we showcase Progress Matrix—a Pro […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Pictogram Progress Elementor",
+      "Progress Matrix Elementor",
+      "Waffle Chart Widget WordPress"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-progress-matrix.jpg",
+    "original_url": "https://www.royaltechbd.com/royalprogressmatrix-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalprogressmatrix-widget-elementor.md"
+  },
+  {
     "archive_id": "shamokaldarpon-7091",
     "title": "Royal BatchMate: ওয়ার্ডপ্রেসে এসএসসি ব্যাচ, অ্যালামনাই ডিরেক্টরি ও রিইউনিয়ন পরিচালনার পূর্ণাঙ্গ প্লাগইন",
     "slug": "royal-batchmate",
