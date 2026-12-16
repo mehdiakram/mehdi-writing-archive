@@ -1,5 +1,106 @@
 [
   {
+    "archive_id": "shamokaldarpon-7099",
+    "title": "Royal E-Paper: ওয়ার্ডপ্রেসে ইন্টারঅ্যাক্টিভ সংবাদপত্র ও ক্লিকেবল ই-পেপার প্রকাশের পূর্ণাঙ্গ প্লাগইন",
+    "slug": "royal-epaper",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-16T14:18:47",
+    "year": "2026",
+    "excerpt": "দৈনিক সংবাদপত্র বা সাপ্তাহিক ম্যাগাজিনের প্রিন্ট কপি সরাসরি বড় আকারের PDF ফাইল হিসেবে ওয়েবসাইটে আপলোড করলে মোবাইল পাঠকদের পড়তে বেশ অসুবিধা হয়। ছোট ফন্ট জুম করে পড়া সময়সাপেক্ষ, পুরো ফাইল ডাউনলোড হতেও ডেটা বেশি খরচ হয় এবং কোন সংবাদের অংশে পাঠক বেশি ক্লিক করছেন তা আলাদাভাবে জানা যায় না। এই কাজটিকে সহজ ও পাঠকবান্ধব করতে […]",
+    "author": "admin",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "ওয়ার্ডপ্রেস প্লাগইন",
+      "Royal E-Paper",
+      "অনলাইন সংবাদপত্র",
+      "ই-পেপার প্লাগইন",
+      "বাংলা ই-পেপার"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-epaper.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-epaper/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-epaper.md"
+  },
+  {
+    "archive_id": "royaltechbd-5065",
+    "title": "Royal E-Paper: Interactive Newspaper Editions & Cropped Article Popups for WordPress",
+    "slug": "royal-epaper",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-16T14:10:12",
+    "year": "2026",
+    "excerpt": "Uploading a 25-megabyte PDF of today’s print edition might feel convenient for a newspaper desk, yet for readers on mobile data it creates immediate friction: tiny text, endless pinch-zooming, slow rendering, and zero article-level click analytics or clickable links to online stories. Royal E-Paper, built by Royal Technologies for a one-time ৳2,500 ($20) commercial license, […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Bangla E-Paper",
+      "Digital Newspaper WordPress",
+      "Interactive Newspaper Hotspots",
+      "Royal E-Paper",
+      "WordPress E-Paper Plugin"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-epaper.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-epaper/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-epaper.md"
+  },
+  {
+    "archive_id": "royaltechbd-4659",
+    "title": "Create a Zero-API Store & Showroom Locator with Near Me GPS in Royal Store Locator for Elementor",
+    "slug": "royalstorelocator-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-16T09:53:48",
+    "year": "2026",
+    "excerpt": "Every multi-location brand eventually hits the same roadblock with embedded store maps: either visitors scroll through a slow, unsearchable list of addresses, or you pay recurring billing fees for proprietary mapping APIs just to let shoppers find your nearest showroom. In Part 21 of our widget series, we highlight Store Locator—a Pro location-finder widget in […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Near Me GPS Locator Elementor",
+      "OpenStreetMap Dealer Finder WordPress",
+      "Store Locator Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-store-locator.jpg",
+    "original_url": "https://www.royaltechbd.com/royalstorelocator-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalstorelocator-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6572",
+    "title": "Royal Equal Height: Elementor-এ কার্ড ও কলামের উচ্চতা সমান করার সহজ সমাধান",
+    "slug": "royalequalheight-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-16T09:13:29",
+    "year": "2026",
+    "excerpt": "ওয়েবসাইটে ৩ কলামের ফিচার কার্ড, প্রাইসিং টেবিল কিংবা টিম মেম্বারের পরিচিতি বক্স সাজাতে গিয়ে প্রায়ই কি দেখেন যে কার্ডগুলোর নিচের অংশ সমান থাকছে না? লেখার পরিমাণ একটু কমবেশি হলেই ডেস্কটপে একই সারিতে থাকা কার্ডগুলোর বর্ডার ও শ্যাডো উঁচুনিচু হয়ে দৃষ্টিকটু দেখায়। অনেকে এই সমস্যা সামাল দিতে কার্ডগুলোতে নির্দিষ্ট পিক্সেল হাইট (Fixed Height) বসিয়ে দেন। এতে […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Equal Height Atomic Flexbox",
+      "Equal Height Elementor Columns",
+      "Match Card Heights WordPress Extension",
+      "Royal Addons"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-equalheight.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalequalheight-extension-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalequalheight-extension-elementor.md"
+  },
+  {
     "archive_id": "shamokaldarpon-7157",
     "title": "ঘরে বসে অনলাইনে জিডি করার নিয়ম: হারানো জিনিস, হুমকি ও প্রাপ্তি সংবাদ (Online GD Bangladesh)",
     "slug": "online-gd-application-bangladesh",
