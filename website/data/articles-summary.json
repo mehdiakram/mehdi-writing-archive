@@ -1,5 +1,85 @@
 [
   {
+    "archive_id": "shamokaldarpon-6574",
+    "title": "Royal Custom CSS: Elementor ফ্রি ভার্সনে যেকোনো উইজেট ও কন্টেইনারে কাস্টম CSS লেখার সহজ সমাধান",
+    "slug": "royalcustomcss-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-17T09:32:00",
+    "year": "2026",
+    "excerpt": "একজন ওয়েব ডিজাইনার বা অনলাইন স্টোরের সাইট নিয়ে কাজ করার সময় প্রায়ই ছোট ছোট কিছু ডিজাইন পরিবর্তনের দরকার পড়ে। যেমন কোনো বাটনের :hover অবস্থায় ভেতরের আইকন বা লেখা আলাদাভাবে সাজানো, নির্দিষ্ট কোনো nested pseudo-element স্টাইল করা কিংবা স্ক্রলবারে হালকা ফরম্যাটিং যোগ করা। কিন্তু Elementor-এর ফ্রি ভার্সনে সরাসরি উইজেটের ভেতরে কাস্টম CSS লেখার অপশন না থাকায় […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Custom CSS Elementor Free",
+      "Elementor Container Custom CSS",
+      "Royal Addons",
+      "Selector Keyword CSS WordPress"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-customcss.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalcustomcss-extension-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalcustomcss-extension-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4661",
+    "title": "Build a 4-View GIS Branch Directory with CSV Export in Royal Branches Locator for Elementor",
+    "slug": "royalbrancheslocator-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-17T09:08:45",
+    "year": "2026",
+    "excerpt": "Corporate organizations, microfinance institutions, universities, banks, and regional service networks need more than a single map pinboard. Visitors frequently want quick cards for casual browsing, an interactive map to inspect coordinates, a structured district-by-district directory, or a printable administrative table they can download immediately. In Part 22 of our widget series, we introduce Branches Locator—a […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Branches Locator Elementor",
+      "GIS Branch Directory WordPress",
+      "Multi-View Branch Map Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-branches-locator.jpg",
+    "original_url": "https://www.royaltechbd.com/royalbrancheslocator-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalbrancheslocator-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7172",
+    "title": "জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরে অভিযোগ করার নিয়ম",
+    "slug": "dncrp-consumer-complaint-bangladesh",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-16T20:45:28",
+    "year": "2026",
+    "excerpt": "দোকান বা অনলাইন বিক্রেতার কাছে ঠকলে জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরে বিনা খরচে অভিযোগ করা যায়। dncrp.com-এ অনলাইন অভিযোগ, ১৬১২১ হটলাইন ও ৩০ দিনের সময়সীমার নিয়ম।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "নাগরিক সেবা"
+    ],
+    "tags": [
+      "নাগরিক সেবা",
+      "DNCRP",
+      "dncrp.com",
+      "dncrp.gov.bd",
+      "অনলাইনে অভিযোগ",
+      "জরিমানার ২৫ শতাংশ",
+      "জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তর",
+      "ভোক্তা অধিকার সংরক্ষণ আইন ২০০৯",
+      "ভোক্তা অধিকারে অভিযোগ",
+      "ভোক্তা বাতায়ন ১৬১২১"
+    ],
+    "featured_image": "media/shamokaldarpon/dncrp-consumer-complaint-bangladesh.jpg",
+    "original_url": "https://www.shamokaldarpon.com/dncrp-consumer-complaint-bangladesh/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/dncrp-consumer-complaint-bangladesh.md"
+  },
+  {
     "archive_id": "shamokaldarpon-7099",
     "title": "Royal E-Paper: ওয়ার্ডপ্রেসে ইন্টারঅ্যাক্টিভ সংবাদপত্র ও ক্লিকেবল ই-পেপার প্রকাশের পূর্ণাঙ্গ প্লাগইন",
     "slug": "royal-epaper",
