@@ -1,5 +1,106 @@
 [
   {
+    "archive_id": "shamokaldarpon-6578",
+    "title": "Elementor-এর যেকোনো ব্লকে স্মুথ স্ক্রল অ্যানিমেশন যুক্ত করুন Royal AOS Animation দিয়ে",
+    "slug": "royalaos-extension-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-19T09:48:04",
+    "year": "2026",
+    "excerpt": "Elementor দিয়ে তৈরি ওয়েবসাইটে স্ক্রল করার সাথে সাথে এলিমেন্টগুলোতে স্মুথ অ্যানিমেশন দেখাতে গিয়ে কি ঝামেলায় পড়ছেন? Elementor-এর ডিফল্ট এন্ট্রান্স অ্যানিমেশনগুলো পেজ লোড হওয়ার সময় কেবল একবার সাধারণ ফেড বা স্লাইড ইফেক্ট দেয়। কিন্তু স্ক্রলের কোথায় অ্যানিমেশন চালু হবে, ইজিং কেমন হবে, বা উপরে স্ক্রল করলে উল্টোভাবে অ্যানিমেট হবে কি না, সেসব নিয়ন্ত্রণ এতে পাওয়া যায় […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Animate On Scroll WordPress",
+      "Elementor AOS Animation",
+      "Elementor অ্যানিমেশন",
+      "Royal Addons"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-aos.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalaos-extension-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalaos-extension-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4665",
+    "title": "Build Multi-Step Wizard Forms, Conditional Logic & Webhooks with Royal Form for Elementor",
+    "slug": "royalform-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-19T09:44:34",
+    "year": "2026",
+    "excerpt": "Relying on external form plugins for simple lead capture, multi-step onboarding wizards, or CRM webhook integrations often forces you to juggle mismatched stylesheets and extra monthly add-on subscriptions just to unlock conditional logic or step progress indicators. In Part 24 of our widget series, we examine Royal Form—a flagship Pro form builder inside Royal Addons […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Conditional Logic Form Elementor",
+      "Elementor Form Builder",
+      "Multi-Step Form WordPress"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-form.jpg",
+    "original_url": "https://www.royaltechbd.com/royalform-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalform-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7103",
+    "title": "Royal Travel Guide: বাংলাদেশের ৬৪ জেলার ভ্রমণ গাইড, ট্যুর প্যাকেজ ও হোয়াটসঅ্যাপ বুকিংয়ের ওয়ার্ডপ্রেস প্লাগইন",
+    "slug": "royal-travel-guide",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-18T14:13:26",
+    "year": "2026",
+    "excerpt": "ট্যুর অপারেটর বা ভ্রমণবিষয়ক ওয়েবসাইটে সাধারণ ব্লগ পোস্ট আকারে ভ্রমণ গাইড প্রকাশ করলে পাঠকের প্রয়োজনীয় তথ্য খুঁজে পেতে সময় লাগে। দর্শনীয় স্থানে যাওয়ার উপায়, প্রবেশ ফি, কোথায় থাকবেন, আশপাশের হোটেল, জরুরি হেল্পলাইন এবং ট্যুর প্যাকেজের খরচ আলাদা জায়গায় থাকলে আগ্রহী ভ্রমণকারীরা সহজে এজেন্সির সাথে যোগাযোগ করতে পারেন না। ট্যুর এজেন্সি ও ট্রাভেল পোর্টালগুলোর জন্য Royal […]",
+    "author": "admin",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "ওয়ার্ডপ্রেস প্লাগইন",
+      "Elementor Travel Widget",
+      "Royal Travel Guide",
+      "ট্যুর এজেন্সি প্লাগইন",
+      "বাংলাদেশ ভ্রমণ ডিরেক্টরি"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-travel-guide.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-travel-guide/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-travel-guide.md"
+  },
+  {
+    "archive_id": "royaltechbd-5067",
+    "title": "Royal Travel Guide: Build a 64-District Bangladesh Tourism Portal & WhatsApp Tour Directory",
+    "slug": "royal-travel-guide",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-18T14:05:48",
+    "year": "2026",
+    "excerpt": "Generic travel blog templates force tourism agencies into plain articles where destination details, transport directions, entry fees, district hotels, emergency helplines, and tour package quotations live in disconnected paragraphs—leaving visitors to bounce back to Google Maps to check ratings or hunt for an agency contact number. Royal Travel Guide, engineered by Royal Technologies for a […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Bangladesh Travel Directory WordPress",
+      "Elementor Travel Widgets",
+      "Google Places Sync WordPress",
+      "Royal Travel Guide",
+      "Tour Package Plugin"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-travel-guide.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-travel-guide/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-travel-guide.md"
+  },
+  {
     "archive_id": "royaltechbd-4663",
     "title": "Design 10-Style Interactive Organization Charts with Royal Organogram for Elementor",
     "slug": "royalorganogram-widget-elementor",
