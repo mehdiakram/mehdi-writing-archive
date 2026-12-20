@@ -1,5 +1,81 @@
 [
   {
+    "archive_id": "royaltechbd-4667",
+    "title": "Animate Multi-Layer Section Waves & 38 SVG Dividers with Royal Animated Shape Divider for Elementor",
+    "slug": "royalanimatedshapedivider-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-20T09:38:49",
+    "year": "2026",
+    "excerpt": "Standard static section dividers give sections a clean horizontal cut, yet modern SaaS heroes, product showcases, and creative landing pages feel far more alive when transitions glide organically with multi-layer depth, translucent gradients, and subtle scroll interaction. In Part 25 of our widget series, we showcase Animated Shape Divider—a Pro motion-graphics transition widget inside Royal […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Animated Shape Divider Elementor",
+      "Flowing Wave Divider WordPress",
+      "Parallax SVG Section Divider Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-animated-shape-divider.jpg",
+    "original_url": "https://www.royaltechbd.com/royalanimatedshapedivider-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalanimatedshapedivider-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7105",
+    "title": "Royal Woo EMI: WooCommerce প্রোডাক্টে ব্যাংক কিস্তি, ০% ইন্টারেস্ট ও ডাউন পেমেন্ট ক্যালকুলেটর যুক্ত করার প্লাগইন",
+    "slug": "royal-woo-emi",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-19T14:20:51",
+    "year": "2026",
+    "excerpt": "ল্যাপটপ, স্মার্টফোন, এসি, ফ্রিজ, আসবাবপত্র কিংবা মোটরসাইকেলের মতো বেশি দামের পণ্য অনলাইনে বিক্রির সময় অনেক ক্রেতাই একবারে পুরো টাকা পরিশোধ করতে দ্বিধায় পড়েন। প্রোডাক্ট পেজেই যদি বিভিন্ন ব্যাংকের ক্রেডিট কার্ডে মাসিক কিস্তি কত টাকা পড়বে তা স্পষ্টভাবে দেখা যায়, তাহলে ক্রেতার সিদ্ধান্ত নেওয়া সহজ হয়। WooCommerce স্টোরে এই সুবিধা দ্রুত চালু করার জন্য Royal Technologies […]",
+    "author": "admin",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "ওয়ার্ডপ্রেস প্লাগইন",
+      "Royal Woo EMI",
+      "WooCommerce EMI",
+      "অনলাইন শপ EMI",
+      "কিস্তি ক্যালকুলেটর"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-woo-emi.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-woo-emi/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-woo-emi.md"
+  },
+  {
+    "archive_id": "royaltechbd-5068",
+    "title": "Royal Woo EMI: Bank Installment Tables, 0% EMI & Down Payment Calculator for WooCommerce",
+    "slug": "royal-woo-emi",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-19T14:12:19",
+    "year": "2026",
+    "excerpt": "High-ticket electronics, furniture, smartphones, motorcycles, and home appliances often stall right on the WooCommerce product page—not because buyers dislike the product, but because a full upfront price tag feels steep without clear monthly bank installment numbers beside the Add to Cart button. Royal Woo EMI, engineered by Royal Technologies for a one-time ৳2,500 ($20) commercial […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Elementor WooCommerce EMI",
+      "Monthly Installment WooCommerce",
+      "Royal Woo EMI",
+      "WooCommerce EMI Plugin",
+      "Zero Interest EMI WordPress"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-woo-emi.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-woo-emi/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-woo-emi.md"
+  },
+  {
     "archive_id": "shamokaldarpon-6578",
     "title": "Elementor-এর যেকোনো ব্লকে স্মুথ স্ক্রল অ্যানিমেশন যুক্ত করুন Royal AOS Animation দিয়ে",
     "slug": "royalaos-extension-elementor",

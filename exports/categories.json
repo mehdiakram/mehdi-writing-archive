@@ -69,7 +69,7 @@
     "name": "Our Plugins",
     "slug": "our-plugins",
     "description": "",
-    "count": 55
+    "count": 57
   },
   {
     "id": 9,
@@ -78,7 +78,7 @@
     "name": "Royal Addons for Elementor",
     "slug": "royal-addons-for-elementor",
     "description": "",
-    "count": 34
+    "count": 35
   },
   {
     "id": 10,
@@ -141,7 +141,7 @@
     "name": "Wordpress",
     "slug": "wordpress",
     "description": "",
-    "count": 35
+    "count": 36
   },
   {
     "id": 17,
@@ -222,7 +222,7 @@
     "name": "ওয়ার্ডপ্রেস",
     "slug": "wordpress",
     "description": "",
-    "count": 62
+    "count": 63
   },
   {
     "id": 26,
@@ -285,7 +285,7 @@
     "name": "নাগরিক সেবা",
     "slug": "citizen-services",
     "description": "",
-    "count": 32
+    "count": 33
   },
   {
     "id": 32,

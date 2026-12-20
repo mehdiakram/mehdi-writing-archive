@@ -1,20 +1,20 @@
 {
-  "archive_generation_timestamp": "2026-12-19T04:06:18.558642+00:00",
+  "archive_generation_timestamp": "2026-12-20T03:53:32.320165+00:00",
   "archive_name": "Mehdi's Digital Legacy",
   "archive_tagline": "A Lifetime of Thoughts, Knowledge and Experiences, Preserved for Generations.",
   "export_format_version": "1.0.0",
   "database_schema_version": 1,
   "archive_integrity_status": "verified",
-  "total_articles": 1369,
+  "total_articles": 1372,
   "article_counts_by_source": {
-    "shamokaldarpon": 1164,
-    "royaltechbd": 205
+    "royaltechbd": 207,
+    "shamokaldarpon": 1165
   },
   "article_counts_by_language": {
-    "bn": 1178,
-    "en": 191
+    "en": 193,
+    "bn": 1179
   },
   "total_categories": 38,
-  "total_tags": 5755,
-  "total_media_files": 291
+  "total_tags": 6771,
+  "total_media_files": 294
 }
