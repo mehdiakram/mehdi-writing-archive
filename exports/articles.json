@@ -1,5 +1,188 @@
 [
   {
+    "archive_id": "royaltechbd-5098",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 5098,
+    "title": "Corporate Website Design & Development",
+    "slug": "corporate-website-development",
+    "language": "en",
+    "excerpt": "Corporate website design and development in Bangladesh: brand-consistent templates, multi-language structure, staff roles, security and training.",
+    "published_at": "2026-12-22T10:23:00",
+    "modified_at": "2026-12-19T20:25:02",
+    "original_url": "https://www.royaltechbd.com/corporate-website-development/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Web Development"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "brand website",
+      "company website Bangladesh",
+      "corporate web design",
+      "corporate website design",
+      "corporate website development",
+      "enterprise website",
+      "institutional website",
+      "multi language website",
+      "website redesign"
+    ],
+    "featured_image": "media/royaltechbd/corporate-website-development.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/corporate-website-development.md",
+    "content_hash": "26d59f56ddf92ddf937c01dbeb568fe7e43ef21f0a2eafb77bd4c2a6f9b52858"
+  },
+  {
+    "archive_id": "shamokaldarpon-6584",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6584,
+    "title": "Royal Advanced Tabs: Elementor-এ স্টোরি কার্ড ও টেমপ্লেটসহ আধুনিক ট্যাব তৈরির সহজ সমাধান",
+    "slug": "royaladvancedtabs-widget-elementor",
+    "language": "bn",
+    "excerpt": "Elementor-এর সাধারণ ট্যাব উইজেট দিয়ে ক্লায়েন্ট রিভিউ, প্রোডাক্টের ধাপ বা ফিচারের তালিকা সাজাতে গিয়ে কি একঘেয়ে চারকোনা বাটনের ভেতর আটকে যাচ্ছেন? ডিফল্ট ট্যাবগুলোতে সাধারণত সাদামাটা টেক্সট প্যারাগ্রাফ ছাড়া আধুনিক লেআউট, অ্যাভাটার ইমেজ বা ডায়নামিক টেমপ্লেট ব্যবহারের সুযোগ কম থাকে। ক্লায়েন্টদের সাফল্যের গল্প, SaaS সফটওয়্যারের ফিচার পরিচিতি কিংবা প্রোডাক্টের বিস্তারিত তুলনা সুন্দরভাবে দেখাতে চাইলে শুধু সাধারণ […]",
+    "published_at": "2026-12-22T09:33:32",
+    "modified_at": "2026-12-22T09:33:32",
+    "original_url": "https://www.shamokaldarpon.com/royaladvancedtabs-widget-elementor/",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Advanced Tabs Elementor",
+      "Elementor Template Tabs",
+      "Royal Addons",
+      "Royal Advanced Tabs",
+      "Story Avatar Card Tabs"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-advanced-tabs.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royaladvancedtabs-widget-elementor.md",
+    "content_hash": "77d4a307952103fb5a8fb425de24ec15d55c1bea0fbd0a1ac3322acbd58aadd6"
+  },
+  {
+    "archive_id": "royaltechbd-4671",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4671,
+    "title": "Showcase Leadership & Staff Across 10 Card Styles with Royal Team for Elementor",
+    "slug": "royalteam-widget-elementor",
+    "language": "en",
+    "excerpt": "Default single-image profile boxes make every “Meet Our Team” page look identical—flat square photos stacked over plain text with barely aligned social icons. Rebuilding overlapping avatars, side social rails, dark glassmorphism cards, or interactive unfold drawers manually takes hours of CSS tweaking. In Part 27 of our widget series, we showcase Team—a Free showcase widget […]",
+    "published_at": "2026-12-22T09:27:41",
+    "modified_at": "2026-12-22T09:27:41",
+    "original_url": "https://www.royaltechbd.com/royalteam-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Meet The Team Elementor",
+      "Royal Addons",
+      "Staff Member Grid WordPress",
+      "Team Widget Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-team.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalteam-widget-elementor.md",
+    "content_hash": "0d081d5e5da75f9e1c4ff5c8fefa7ed679c7c1a6f4d19a876a4aa9a0830589d8"
+  },
+  {
+    "archive_id": "royaltechbd-5304",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 5304,
+    "title": "How Much Does a WordPress Website Cost in the USA in 2027?",
+    "slug": "wordpress-website-cost-usa",
+    "language": "en",
+    "excerpt": "A WordPress website in the USA typically costs $500-$3,000 with a theme or $3,000-$10,000 custom. See what drives the price and how to budget.",
+    "published_at": "2026-12-21T22:23:00",
+    "modified_at": "2026-12-21T12:06:12",
+    "original_url": "https://www.royaltechbd.com/wordpress-website-cost-usa/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Web Development"
+    ],
+    "tags": [
+      "custom wordpress website",
+      "small business website cost",
+      "website budget planning",
+      "website design cost usa",
+      "woocommerce website cost",
+      "wordpress agency cost",
+      "wordpress development cost",
+      "wordpress freelancer cost",
+      "wordpress website cost usa",
+      "wordpress website price"
+    ],
+    "featured_image": "media/royaltechbd/wordpress-website-cost-usa.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/wordpress-website-cost-usa.md",
+    "content_hash": "f68d9603b760aaaec1dfdab0c2e2be4fcfa84e6a775f5e362cfbea9107b3c903"
+  },
+  {
+    "archive_id": "royaltechbd-5096",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 5096,
+    "title": "Website তৈরির আগে যে বিষয়গুলো জানা দরকার",
+    "slug": "things-to-know-before-creating-website",
+    "language": "bn",
+    "excerpt": "ওয়েবসাইট বানাতে দেওয়ার আগে উদ্দেশ্য, পেজের তালিকা, লেখা-ছবি, ডোমেইন, হোস্টিং, বাজেট ও রক্ষণাবেক্ষণের বিষয়গুলো ঠিক করে নিন।",
+    "published_at": "2026-12-21T20:23:00",
+    "modified_at": "2026-12-19T20:24:59",
+    "original_url": "https://www.royaltechbd.com/things-to-know-before-creating-website/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Web Development"
+    ],
+    "tags": [
+      "Business Website",
+      "Royal Technologies",
+      "Website Security",
+      "WordPress Website",
+      "domain name",
+      "web hosting",
+      "website maintenance",
+      "website তৈরি",
+      "ওয়েবসাইট খরচ",
+      "ওয়েবসাইট গাইড"
+    ],
+    "featured_image": "media/royaltechbd/things-to-know-before-creating-website.jpg",
+    "markdown_path": "articles/royaltechbd/bangla/2026/things-to-know-before-creating-website.md",
+    "content_hash": "5fdd5b9f2c0b063c894688fd16af405e0a09390f9af73336b17f7d3cec7af623"
+  },
+  {
+    "archive_id": "royaltechbd-5094",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 5094,
+    "title": "Business Website Development in Bangladesh",
+    "slug": "business-website-development",
+    "language": "en",
+    "excerpt": "Business website development in Bangladesh: pages, features, process and cost factors, built by Royal Technologies with training and support.",
+    "published_at": "2026-12-21T10:23:00",
+    "modified_at": "2026-12-19T20:24:57",
+    "original_url": "https://www.royaltechbd.com/business-website-development/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Web Development"
+    ],
+    "tags": [
+      "Company Website",
+      "Responsive Website",
+      "Royal Technologies",
+      "Web Design Bangladesh",
+      "WordPress business site",
+      "business online presence",
+      "business website Bangladesh",
+      "business website development",
+      "small business website",
+      "website for shop"
+    ],
+    "featured_image": "media/royaltechbd/business-website-development.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/business-website-development.md",
+    "content_hash": "4ddce643f9811347fdb3a4aa66a2a9ebbf851fd76ec9e484ad66a56247d582a1"
+  },
+  {
     "archive_id": "royaltechbd-4669",
     "source": "royaltechbd",
     "source_name": "Royal Technologies",
@@ -12784,9 +12967,9 @@
     "title": "NID দিয়ে কয়টি SIM আছে চেক করার নিয়ম: *16001# কোড (Check SIM Registration by NID)",
     "slug": "%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a6%8f%e0%a6%b2%e0%a7%8b-%e0%a6%b8%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9c%e0%a6%bf%e0%a6%95-%e0%a6%b8%e0%a6%be%e0%a6%87",
     "language": "bn",
-    "excerpt": "আপনার জাতীয় পরিচয়পত্র (NID) দিয়ে কয়টি SIM নিবন্ধন করা আছে, তা অফিসে না গিয়েই ঘরে বসে জানা যায় — সম্পূর্ণ বিনামূল্যে, মাত্র এক মিনিটে। নিজের নামে নিবন্ধিত যেকোনো নম্বর থেকে *16001# ডায়াল করে NID-র শেষ ৪টি সংখ্যা দিলেই ফিরতি SMS-এ সব অপারেটরের নিবন্ধিত নম্বরের তালিকা চলে আসবে। সর্বশেষ যাচাই: ৫ ডিসেম্বর ২০২৬ এক নজরে বিষয় […]",
+    "excerpt": "এক NID-তে সর্বোচ্চ ৫টি SIM রাখার সিদ্ধান্ত হয়েছে। *16001# ডায়াল করে নিজের নামে কয়টি SIM আছে দেখুন। অতিরিক্ত SIM বাতিল ও মালিকানা হস্তান্তরের নিয়মসহ।",
     "published_at": "2011-07-01T20:05:25",
-    "modified_at": "2026-12-05T23:37:25",
+    "modified_at": "2026-12-21T18:25:58",
     "original_url": "https://www.shamokaldarpon.com/2767/%e0%a6%97%e0%a7%81%e0%a6%97%e0%a6%b2-%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a6%8f%e0%a6%b2%e0%a7%8b-%e0%a6%b8%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9c%e0%a6%bf%e0%a6%95-%e0%a6%b8%e0%a6%be%e0%a6%87",
     "author": "মেহেদী আকরাম",
     "categories": [
@@ -12802,7 +12985,7 @@
     ],
     "featured_image": "media/shamokaldarpon/check-sim-registration-by-nid.png",
     "markdown_path": "articles/shamokaldarpon/bangla/2011/গুগল-নিয়ে-এলো-সামাজিক-সাই.md",
-    "content_hash": "58ae098436c60b4fd9c8e25cb97325e8b47dd974d38593ed82817a51b098884a"
+    "content_hash": "6f7b401a5d582045f792e2ca9782c1ee0811fbb0f85c7f3a5bb53c7b559795d1"
   },
   {
     "archive_id": "shamokaldarpon-2763",
