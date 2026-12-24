@@ -1,5 +1,176 @@
 [
   {
+    "archive_id": "royaltechbd-4675",
+    "title": "Visualize Expertise & Metrics Across 10 Styles with Royal Skill Bar for Elementor",
+    "slug": "royalskillbar-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-24T09:47:16",
+    "year": "2026",
+    "excerpt": "Flat horizontal percentage bars often fail to make a resume, agency capabilities section, or product benchmark page feel modern. Building segmented step meters, floating tip pills, glossy gradients, or individual proficiency tags manually with custom CSS wastes valuable design time. In Part 29 of our widget series, we cover Skill Bar—a Free visual proficiency widget […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Progress Meter Widget WordPress",
+      "Segmented Skill Bar Elementor",
+      "Skill Bar Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-skill-bar.jpg",
+    "original_url": "https://www.royaltechbd.com/royalskillbar-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalskillbar-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6588",
+    "title": "Royal Products Carousel: Elementor-এ স্লাইডিং WooCommerce প্রোডাক্ট ক্যারোজেল তৈরির সহজ সমাধান",
+    "slug": "royalwooproductscarousel-widget-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-24T09:38:46",
+    "year": "2026",
+    "excerpt": "WooCommerce স্টোরের হোমপেজে ১২ থেকে ১৬টি ট্রেন্ডিং প্রোডাক্ট কিংবা সিঙ্গেল প্রোডাক্টের নিচে ক্রস-সেল (cross-sell) পণ্য সুন্দরভাবে স্লাইডারে দেখাতে গেলে অনেকেই আলাদা থার্ড-পার্টি প্লাগইন ইনস্টল করেন অথবা কাস্টম কোডিংয়ের সাহায্য নেন। এতে সাইটে বাড়তি স্ক্রিপ্ট ও স্টাইলশিট লোড হয়ে পুরো ওয়েবসাইট ভারী হয়ে যায় এবং পেজ খুলতে বেশি সময় লাগে। অন্যদিকে স্লাইডার বাদ দিয়ে সব প্রোডাক্ট […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Category Product Slider",
+      "Elementor প্রোডাক্ট ক্যারোজেল",
+      "Royal Addons for Elementor",
+      "WooCommerce Product Carousel Elementor"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-woo-products-carousel.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalwooproductscarousel-widget-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalwooproductscarousel-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7573",
+    "title": "Royal Woo2PDF: WooCommerce দোকানের পণ্য ক্যাটালগ PDF বানানোর ফ্রি প্লাগইন",
+    "slug": "royal-woo2pdf-woocommerce-pdf-catalog",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-24T09:23:00",
+    "year": "2026",
+    "excerpt": "WooCommerce দোকানের পণ্য, ছবি আর দাম সাজিয়ে বাংলা ফন্টসহ PDF ক্যাটালগ ও দামের তালিকা বানানোর ফ্রি প্লাগইন Royal Woo2PDF। স্থায়ী latest.pdf লিংকসহ।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "অনলাইন দোকান",
+      "latest.pdf",
+      "Royal Woo2PDF",
+      "WooCommerce PDF Catalog",
+      "WordPress প্লাগইন",
+      "দামের তালিকা",
+      "পণ্যের ক্যাটালগ",
+      "ফ্রি প্লাগইন",
+      "বাংলা ফন্ট"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-woo2pdf-woocommerce-pdf-catalog.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-woo2pdf-woocommerce-pdf-catalog/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-woo2pdf-woocommerce-pdf-catalog.md"
+  },
+  {
+    "archive_id": "royaltechbd-5366",
+    "title": "Royal Woo2PDF: Free WooCommerce PDF Catalog and Price List Plugin",
+    "slug": "royal-woo2pdf-woocommerce-pdf-catalog-plugin",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-24T09:23:00",
+    "year": "2026",
+    "excerpt": "Royal Woo2PDF is a free WooCommerce plugin for printable PDF product catalogs and price lists with Bengali font support, four templates and a permanent latest.pdf link.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "Bengali Font",
+      "Free WordPress Plugin",
+      "GPL Plugin",
+      "latest.pdf",
+      "Product Catalog PDF",
+      "Royal Woo2PDF",
+      "WooCommerce PDF Catalog",
+      "WooCommerce Plugin",
+      "WooCommerce Price List"
+    ],
+    "featured_image": "media/royaltechbd/royal-woo2pdf-woocommerce-pdf-catalog-plugin.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-woo2pdf-woocommerce-pdf-catalog-plugin/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-woo2pdf-woocommerce-pdf-catalog-plugin.md"
+  },
+  {
+    "archive_id": "royaltechbd-5308",
+    "title": "Custom WordPress Plugin Development Cost in the USA",
+    "slug": "custom-wordpress-plugin-development-cost-usa",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-23T22:23:00",
+    "year": "2026",
+    "excerpt": "Custom WordPress plugin development typically costs $2,000-$6,000 in the US market. See what affects price, the build process and how to brief a developer.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Wordpress"
+    ],
+    "tags": [
+      "custom plugin cost usa",
+      "custom wordpress development",
+      "custom wordpress plugin development",
+      "hire plugin developer",
+      "plugin development services",
+      "plugin maintenance",
+      "woocommerce extension development",
+      "wordpress api integration",
+      "wordpress plugin developer",
+      "wordpress plugin development cost"
+    ],
+    "featured_image": "media/royaltechbd/custom-wordpress-plugin-development-cost-usa.jpg",
+    "original_url": "https://www.royaltechbd.com/custom-wordpress-plugin-development-cost-usa/",
+    "markdown_path": "articles/royaltechbd/english/2026/custom-wordpress-plugin-development-cost-usa.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7564",
+    "title": "ক্যানসারসহ ৭ রোগে এক লাখ টাকা সরকারি সহায়তা পাওয়ার নিয়ম",
+    "slug": "cancer-7-disease-government-assistance-bangladesh",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-23T17:14:00",
+    "year": "2026",
+    "excerpt": "ক্যানসার, কিডনি, লিভার সিরোসিসসহ ৭ রোগে সরকারি সহায়তা বেড়ে এক লাখ টাকা। কারা পাবেন, কী কাগজ লাগবে আর অনলাইনে আবেদনের নিয়ম।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "নাগরিক সেবা"
+    ],
+    "tags": [
+      "সমাজসেবা অধিদপ্তর",
+      "এক লাখ টাকা চিকিৎসা সহায়তা",
+      "কিডনি রোগীর অনুদান",
+      "ক্যানসার রোগীর সরকারি সহায়তা",
+      "থ্যালাসেমিয়া সহায়তা",
+      "প্যারালাইসিস",
+      "লিউকেমিয়া",
+      "লিভার সিরোসিস",
+      "সরকারি অনুদান আবেদন",
+      "হৃদরোগের চিকিৎসা সহায়তা"
+    ],
+    "featured_image": "media/shamokaldarpon/cancer-7-disease-government-assistance-bangladesh.jpg",
+    "original_url": "https://www.shamokaldarpon.com/cancer-7-disease-government-assistance-bangladesh/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/cancer-7-disease-government-assistance-bangladesh.md"
+  },
+  {
     "archive_id": "royaltechbd-4673",
     "title": "Build Bento, Glass & Numbered Service Grids with Royal Features for Elementor",
     "slug": "royalfeatures-widget-elementor",
