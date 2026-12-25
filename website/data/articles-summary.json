@@ -1,5 +1,183 @@
 [
   {
+    "archive_id": "shamokaldarpon-6590",
+    "title": "Royal Products Category: Elementor-এ WooCommerce ক্যাটাগরি সাজানোর সহজ সমাধান",
+    "slug": "royalwoocategory-widget-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-25T09:52:41",
+    "year": "2026",
+    "excerpt": "কোনো মাল্টি ক্যাটাগরি ই-কমার্স ওয়েবসাইটে প্রথমবার ভিজিটর এলে তারা শুরুতেই জুতা, ঘড়ি, হেডফোন বা হোম ডেকোরের মতো মূল বিভাগগুলোর পরিষ্কার দিকনির্দেশনা খোঁজেন। একের পর এক অসংখ্য পণ্যের তালিকা স্ক্রল করার বদলে নিজের পছন্দের ক্যাটাগরিতে সরাসরি ঢুকে পড়াই ক্রেতাদের জন্য সহজ। কিন্তু সেই পথটা স্পষ্ট না থাকলে ভিজিটরের অভিজ্ঞতা যেমন থমকে যায়, তেমনি সাইটের সেলস বা […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Elementor ক্যাটাগরি শোকেস",
+      "Royal Addons",
+      "WooCommerce ক্যাটাগরি কার্ড",
+      "শপ কালেকশন টাইলস"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-woo-category.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalwoocategory-widget-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalwoocategory-widget-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4677",
+    "title": "Display Campaign, Staggered & Telemetry Meters Across 10 Styles with Royal Progress Bar for Elementor",
+    "slug": "royalchartprogressbar-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-25T09:25:08",
+    "year": "2026",
+    "excerpt": "Single basic progress strips rarely convey context like fundraising milestones, project phase status notes, or staggered team rollouts. Visitors want to see exact target goals alongside visual bars—complete with readable milestone checkpoints, tooltips, and gradient shimmer—without stacking custom text blocks above and below every meter. In Part 30 of our widget series, we highlight Progress […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Animated Progress Meter Elementor",
+      "Campaign Goal Bar WordPress",
+      "Progress Bar Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-chart-progressbar.jpg",
+    "original_url": "https://www.royaltechbd.com/royalchartprogressbar-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalchartprogressbar-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7582",
+    "title": "Royal Post2Social: ওয়ার্ডপ্রেস পোস্ট সোশ্যাল মিডিয়ায় পাঠানোর ফ্রি প্লাগইন",
+    "slug": "royal-post2social-wordpress-social-media-auto-post",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-24T22:35:00",
+    "year": "2026",
+    "excerpt": "ওয়ার্ডপ্রেস পোস্ট প্রকাশ হলেই Buffer, Zernio, Telegram, Bluesky, Mastodon, Discord ও Slack-এ পাঠানোর ফ্রি প্লাগইন Royal Post2Social। সীমাহীন অ্যাকাউন্ট, নিয়ম আর লগ, লাইসেন্স কী লাগে না।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "সামাজিক নেটওয়ার্ক"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "সোশ্যাল মিডিয়া",
+      "WordPress প্লাগইন",
+      "ফ্রি প্লাগইন",
+      "Bluesky",
+      "Buffer",
+      "Discord",
+      "Mastodon",
+      "Royal Post2Social",
+      "Slack",
+      "Telegram",
+      "Zernio",
+      "অটো পোস্ট"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-post2social-wordpress-social-media-auto-post.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-post2social-wordpress-social-media-auto-post/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-post2social-wordpress-social-media-auto-post.md"
+  },
+  {
+    "archive_id": "royaltechbd-5382",
+    "title": "Royal Post2Social: Free WordPress Plugin to Auto-Publish Posts to Social Media",
+    "slug": "royal-post2social-wordpress-social-auto-publish-plugin",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-24T22:35:00",
+    "year": "2026",
+    "excerpt": "Royal Post2Social is a free WordPress plugin on WordPress.org that auto-publishes posts to Buffer, Zernio, Telegram, Bluesky, Mastodon, Discord and Slack, with unlimited accounts, rules, logs and a visual calendar.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "Buffer",
+      "Free WordPress Plugin",
+      "Auto Publish",
+      "Bluesky",
+      "Discord",
+      "Mastodon",
+      "Royal Post2Social",
+      "Slack",
+      "Social Scheduler",
+      "Telegram",
+      "WordPress Social Media Plugin",
+      "Zernio"
+    ],
+    "featured_image": "media/royaltechbd/royal-post2social-wordpress-social-auto-publish-plugin.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-post2social-wordpress-social-auto-publish-plugin/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-post2social-wordpress-social-auto-publish-plugin.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7578",
+    "title": "Royal Lead Manager: ক্রেতার তালিকা আর ফলো-আপ রাখার ফ্রি WordPress CRM প্লাগইন",
+    "slug": "royal-lead-manager-wordpress-crm",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-24T15:26:00",
+    "year": "2026",
+    "excerpt": "স্কুল, ক্লিনিক, দোকানের লিড তালিকা WordPress-এ রেখে প্রতিদিন WhatsApp ব্যাচ, ফলো-আপ, CSV ও Google Sheets import, bulk ইমেইল ও SMS চালানোর ফ্রি প্লাগইন Royal Lead Manager।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "WordPress প্লাগইন",
+      "ফ্রি প্লাগইন",
+      "Bulk SMS",
+      "Bulk ইমেইল",
+      "Royal Lead Manager",
+      "WhatsApp ব্যাচ",
+      "WordPress CRM",
+      "লিড ম্যানেজমেন্ট"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-lead-manager-wordpress-crm.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-lead-manager-wordpress-crm/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-lead-manager-wordpress-crm.md"
+  },
+  {
+    "archive_id": "royaltechbd-5372",
+    "title": "Royal Lead Manager: Free WordPress CRM and Lead Management Plugin",
+    "slug": "royal-lead-manager-wordpress-crm-plugin",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-24T15:26:00",
+    "year": "2026",
+    "excerpt": "Royal Lead Manager is a free WordPress CRM for Bangladeshi businesses: leads with BD phone normalization, daily manual WhatsApp batches, follow-ups, CSV and Google Sheets import, optional bulk email and SMS, reports and a REST API.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "REST API",
+      "wordpress crm",
+      "Free WordPress Plugin",
+      "Bulk Email",
+      "Bulk SMS",
+      "Google Sheets Import",
+      "Lead Management",
+      "Royal Lead Manager",
+      "WhatsApp Batch"
+    ],
+    "featured_image": "media/royaltechbd/royal-lead-manager-wordpress-crm-plugin.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-lead-manager-wordpress-crm-plugin/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-lead-manager-wordpress-crm-plugin.md"
+  },
+  {
     "archive_id": "royaltechbd-4675",
     "title": "Visualize Expertise & Metrics Across 10 Styles with Royal Skill Bar for Elementor",
     "slug": "royalskillbar-widget-elementor",
