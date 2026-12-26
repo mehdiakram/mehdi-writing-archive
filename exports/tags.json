@@ -162,11 +162,38 @@
     "count": 0
   },
   {
+    "id": 226562,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2043,
+    "name": "64 districts",
+    "slug": "64-districts",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 52901,
     "source": "royaltechbd",
     "wordpress_tag_id": 745,
     "name": "7 Layout Blog Grid WordPress",
     "slug": "7-layout-blog-grid-wordpress",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226564,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2044,
+    "name": "8 divisions",
+    "slug": "8-divisions",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226565,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2091,
+    "name": "A4 landscape certificate",
+    "slug": "a4-landscape-certificate",
     "description": "",
     "count": 0
   },
@@ -204,6 +231,15 @@
     "name": "AI Rewrite",
     "slug": "ai-rewrite",
     "description": "",
+    "count": 1
+  },
+  {
+    "id": 226593,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2073,
+    "name": "AI label remover",
+    "slug": "ai-label-remover",
+    "description": "",
     "count": 0
   },
   {
@@ -230,6 +266,15 @@
     "wordpress_tag_id": 648,
     "name": "AJAX Search Elementor",
     "slug": "ajax-search-elementor",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226623,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2083,
+    "name": "ANSI Bangla font",
+    "slug": "ansi-bangla-font",
     "description": "",
     "count": 0
   },
@@ -711,6 +756,15 @@
     "count": 1
   },
   {
+    "id": 226687,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2034,
+    "name": "BD Cities",
+    "slug": "bd-cities",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 115448,
     "source": "royaltechbd",
     "wordpress_tag_id": 1071,
@@ -810,6 +864,33 @@
     "count": 1
   },
   {
+    "id": 226662,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2089,
+    "name": "Bangla certificate",
+    "slug": "bangla-certificate",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226664,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2084,
+    "name": "Bangla font preview",
+    "slug": "bangla-font-preview",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226665,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2080,
+    "name": "Bangla fonts",
+    "slug": "bangla-fonts",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 28,
     "source": "royaltechbd",
     "wordpress_tag_id": 511,
@@ -873,6 +954,24 @@
     "count": 1
   },
   {
+    "id": 226671,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2041,
+    "name": "Bangladesh map",
+    "slug": "bangladesh-map",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226672,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2036,
+    "name": "Bangladesh mobile number",
+    "slug": "bangladesh-mobile-number",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 30,
     "source": "royaltechbd",
     "wordpress_tag_id": 283,
@@ -906,7 +1005,7 @@
     "name": "Bar Chart Elementor",
     "slug": "bar-chart-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 52966,
@@ -943,6 +1042,15 @@
     "slug": "bengali-keyboard",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 226695,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2081,
+    "name": "Bengali font download",
+    "slug": "bengali-font-download",
+    "description": "",
+    "count": 0
   },
   {
     "id": 52969,
@@ -1170,6 +1278,15 @@
     "count": 0
   },
   {
+    "id": 226763,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2076,
+    "name": "C2PA remover",
+    "slug": "c2pa-remover",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 41,
     "source": "royaltechbd",
     "wordpress_tag_id": 297,
@@ -1267,6 +1384,42 @@
     "slug": "css-spinner-overlay-elementor",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 226894,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2094,
+    "name": "CSS blob generator",
+    "slug": "css-blob-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226896,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2027,
+    "name": "CSS clip-path",
+    "slug": "css-clip-path",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 226902,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2098,
+    "name": "CSS shape generator",
+    "slug": "css-shape-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226904,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2029,
+    "name": "CSS tool",
+    "slug": "css-tool",
+    "description": "",
+    "count": 1
   },
   {
     "id": 53058,
@@ -1437,7 +1590,7 @@
     "name": "Chart.js WordPress Widget",
     "slug": "chart-js-wordpress-widget",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 44,
@@ -1591,6 +1744,15 @@
     "slug": "clipped-section-overlay-elementor",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 226825,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2028,
+    "name": "Clippy",
+    "slug": "clippy",
+    "description": "",
+    "count": 1
   },
   {
     "id": 115513,
@@ -2093,6 +2255,15 @@
     "wordpress_tag_id": 280,
     "name": "DNS cache",
     "slug": "dns-cache",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 227045,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2025,
+    "name": "DXF",
+    "slug": "dxf",
     "description": "",
     "count": 1
   },
@@ -2606,6 +2777,15 @@
     "wordpress_tag_id": 1656,
     "name": "ERP বনাম Accounting",
     "slug": "erp-%e0%a6%ac%e0%a6%a8%e0%a6%be%e0%a6%ae-accounting",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227150,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2075,
+    "name": "EXIF remover",
+    "slug": "exif-remover",
     "description": "",
     "count": 0
   },
@@ -3273,7 +3453,7 @@
     "name": "Facebook Auto Post",
     "slug": "facebook-auto-post",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53185,
@@ -3326,6 +3506,15 @@
     "wordpress_tag_id": 1892,
     "name": "Facebook posting",
     "slug": "facebook-posting",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227164,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2146,
+    "name": "Facebook puzzle posts",
+    "slug": "facebook-puzzle-posts",
     "description": "",
     "count": 0
   },
@@ -3569,6 +3758,15 @@
     "wordpress_tag_id": 874,
     "name": "Foreground Cutout Slider WordPress",
     "slug": "foreground-cutout-slider-wordpress",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227202,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2147,
+    "name": "Form 13",
+    "slug": "form-13",
     "description": "",
     "count": 0
   },
@@ -3861,6 +4059,15 @@
     "count": 1
   },
   {
+    "id": 227250,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2022,
+    "name": "Google Fonts",
+    "slug": "google-fonts",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 134,
     "source": "royaltechbd",
     "wordpress_tag_id": 96,
@@ -3885,7 +4092,7 @@
     "name": "Google News",
     "slug": "google-news",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 115750,
@@ -4122,6 +4329,15 @@
     "count": 0
   },
   {
+    "id": 227346,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2103,
+    "name": "HTML template",
+    "slug": "html-template",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 53256,
     "source": "royaltechbd",
     "wordpress_tag_id": 635,
@@ -4176,6 +4392,15 @@
     "count": 1
   },
   {
+    "id": 227292,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2164,
+    "name": "Hijri date",
+    "slug": "hijri-date",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 142,
     "source": "royaltechbd",
     "wordpress_tag_id": 390,
@@ -4191,7 +4416,7 @@
     "name": "Horizontal Bar Graph Elementor",
     "slug": "horizontal-bar-graph-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 219763,
@@ -4788,6 +5013,15 @@
     "count": 0
   },
   {
+    "id": 227399,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2159,
+    "name": "Islamic History",
+    "slug": "islamic-history",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 150,
     "source": "royaltechbd",
     "wordpress_tag_id": 343,
@@ -4795,6 +5029,24 @@
     "slug": "islamic-website",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227400,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2161,
+    "name": "Islamic history cards",
+    "slug": "islamic-history-cards",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227401,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2154,
+    "name": "Islamic reminder cards",
+    "slug": "islamic-reminder-cards",
+    "description": "",
+    "count": 0
   },
   {
     "id": 153,
@@ -4921,6 +5173,15 @@
     "slug": "lead-management",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227433,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2104,
+    "name": "Leaflet",
+    "slug": "leaflet",
+    "description": "",
+    "count": 0
   },
   {
     "id": 53319,
@@ -5126,6 +5387,15 @@
     "wordpress_tag_id": 1034,
     "name": "Magic Scroll Elementor Pro",
     "slug": "magic-scroll-elementor-pro",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227468,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2141,
+    "name": "Magic Square Generator",
+    "slug": "magic-square-generator",
     "description": "",
     "count": 0
   },
@@ -5499,6 +5769,15 @@
     "count": 1
   },
   {
+    "id": 227551,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2151,
+    "name": "NID",
+    "slug": "nid",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 184128,
     "source": "royaltechbd",
     "wordpress_tag_id": 1365,
@@ -5559,7 +5838,7 @@
     "name": "News Automation",
     "slug": "news-automation",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 115899,
@@ -5577,7 +5856,7 @@
     "name": "News Portal",
     "slug": "news-portal",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53384,
@@ -5614,6 +5893,15 @@
     "slug": "number",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227561,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2040,
+    "name": "Number Cleaner Pro",
+    "slug": "number-cleaner-pro",
+    "description": "",
+    "count": 0
   },
   {
     "id": 53389,
@@ -5866,6 +6154,15 @@
     "slug": "pdf-tools",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227647,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2152,
+    "name": "PDF form",
+    "slug": "pdf-form",
+    "description": "",
+    "count": 0
   },
   {
     "id": 184214,
@@ -6453,6 +6750,15 @@
     "count": 0
   },
   {
+    "id": 227738,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2140,
+    "name": "Puzzle PNG Generator",
+    "slug": "puzzle-png-generator",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 115997,
     "source": "royaltechbd",
     "wordpress_tag_id": 1108,
@@ -6516,6 +6822,15 @@
     "count": 1
   },
   {
+    "id": 227749,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2155,
+    "name": "Quran verses",
+    "slug": "quran-verses",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 116027,
     "source": "royaltechbd",
     "wordpress_tag_id": 1132,
@@ -6531,7 +6846,7 @@
     "name": "RSS",
     "slug": "rss",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 53522,
@@ -6559,6 +6874,15 @@
     "slug": "radiozilla",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227752,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2142,
+    "name": "Ramanujan magic square",
+    "slug": "ramanujan-magic-square",
+    "description": "",
+    "count": 0
   },
   {
     "id": 219,
@@ -6891,7 +7215,7 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 34
+    "count": 35
   },
   {
     "id": 198105,
@@ -6984,6 +7308,15 @@
     "count": 0
   },
   {
+    "id": 227837,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2165,
+    "name": "Royal History",
+    "slug": "royal-history",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 84457,
     "source": "royaltechbd",
     "wordpress_tag_id": 1056,
@@ -7025,6 +7358,15 @@
     "wordpress_tag_id": 2005,
     "name": "Royal News Pilot",
     "slug": "royal-news-pilot",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 227843,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2153,
+    "name": "Royal Noor",
+    "slug": "royal-noor",
     "description": "",
     "count": 0
   },
@@ -7116,7 +7458,16 @@
     "name": "Royal Technologies",
     "slug": "royal-technologies",
     "description": "",
-    "count": 18
+    "count": 23
+  },
+  {
+    "id": 227854,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2166,
+    "name": "Royal Today",
+    "slug": "royal-today",
+    "description": "",
+    "count": 0
   },
   {
     "id": 116060,
@@ -7344,6 +7695,15 @@
     "count": 1
   },
   {
+    "id": 227980,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2038,
+    "name": "SMS list",
+    "slug": "sms-list",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 184451,
     "source": "royaltechbd",
     "wordpress_tag_id": 1485,
@@ -7380,6 +7740,15 @@
     "count": 0
   },
   {
+    "id": 228055,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2021,
+    "name": "SVG",
+    "slug": "svg",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 53607,
     "source": "royaltechbd",
     "wordpress_tag_id": 859,
@@ -7403,6 +7772,15 @@
     "wordpress_tag_id": 1020,
     "name": "SVG Shape Background Video WordPress",
     "slug": "svg-shape-background-video-wordpress",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228057,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2042,
+    "name": "SVG map",
+    "slug": "svg-map",
     "description": "",
     "count": 0
   },
@@ -7639,6 +8017,15 @@
     "slug": "secure",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227908,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2162,
+    "name": "Seerah",
+    "slug": "seerah",
+    "description": "",
+    "count": 0
   },
   {
     "id": 53548,
@@ -8208,6 +8595,15 @@
     "count": 0
   },
   {
+    "id": 228053,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2133,
+    "name": "Sudoku Puzzle Generator",
+    "slug": "sudoku-puzzle-generator",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 269,
     "source": "royaltechbd",
     "wordpress_tag_id": 469,
@@ -8222,6 +8618,15 @@
     "wordpress_tag_id": 762,
     "name": "Syntax Highlighter Elementor",
     "slug": "syntax-highlighter-elementor",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228112,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2085,
+    "name": "TTF OTF WOFF",
+    "slug": "ttf-otf-woff",
     "description": "",
     "count": 0
   },
@@ -8622,6 +9027,15 @@
     "count": 1
   },
   {
+    "id": 228124,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2082,
+    "name": "Unicode Bangla font",
+    "slug": "unicode-bangla-font",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 287,
     "source": "royaltechbd",
     "wordpress_tag_id": 166,
@@ -8889,7 +9303,7 @@
     "name": "Web Design",
     "slug": "web-design",
     "description": "",
-    "count": 2
+    "count": 3
   },
   {
     "id": 297,
@@ -9095,6 +9509,15 @@
     "wordpress_tag_id": 928,
     "name": "WhatsApp Telegram Share Elementor",
     "slug": "whatsapp-telegram-share-elementor",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228228,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2037,
+    "name": "WhatsApp list",
+    "slug": "whatsapp-list",
     "description": "",
     "count": 0
   },
@@ -9483,7 +9906,7 @@
     "name": "WordPress AI Plugin",
     "slug": "wordpress-ai-plugin",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 220664,
@@ -10431,6 +10854,15 @@
     "count": 0
   },
   {
+    "id": 226686,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2093,
+    "name": "batch PDF",
+    "slug": "batch-pdf",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 183439,
     "source": "royaltechbd",
     "wordpress_tag_id": 1373,
@@ -10445,6 +10877,15 @@
     "wordpress_tag_id": 1482,
     "name": "batch management",
     "slug": "batch-management",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226685,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2078,
+    "name": "batch metadata cleaner",
+    "slug": "batch-metadata-cleaner",
     "description": "",
     "count": 0
   },
@@ -10485,6 +10926,15 @@
     "count": 0
   },
   {
+    "id": 226701,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2116,
+    "name": "bike number plate design",
+    "slug": "bike-number-plate-design",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 183451,
     "source": "royaltechbd",
     "wordpress_tag_id": 1356,
@@ -10518,7 +10968,7 @@
     "name": "booking system",
     "slug": "booking-system",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 183464,
@@ -10526,6 +10976,15 @@
     "wordpress_tag_id": 1331,
     "name": "bookkeeping software",
     "slug": "bookkeeping-software",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226717,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2096,
+    "name": "border-radius generator",
+    "slug": "border-radius-generator",
     "description": "",
     "count": 0
   },
@@ -10539,11 +10998,29 @@
     "count": 0
   },
   {
+    "id": 226719,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2060,
+    "name": "box-shadow generator",
+    "slug": "box-shadow-generator",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 183465,
     "source": "royaltechbd",
     "wordpress_tag_id": 1305,
     "name": "branch ERP software",
     "slug": "branch-erp-software",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226721,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2101,
+    "name": "branch locator",
+    "slug": "branch-locator",
     "description": "",
     "count": 0
   },
@@ -10593,6 +11070,33 @@
     "count": 0
   },
   {
+    "id": 226728,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2109,
+    "name": "breaking news",
+    "slug": "breaking-news",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226731,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2137,
+    "name": "browser game",
+    "slug": "browser-game",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226732,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2052,
+    "name": "browser tool",
+    "slug": "browser-tool",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197128,
     "source": "royaltechbd",
     "wordpress_tag_id": 1948,
@@ -10626,7 +11130,7 @@
     "name": "business automation",
     "slug": "business-automation",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 183478,
@@ -10823,6 +11327,15 @@
     "wordpress_tag_id": 1833,
     "name": "charity website",
     "slug": "charity-website",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226798,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2031,
+    "name": "checkout address",
+    "slug": "checkout-address",
     "description": "",
     "count": 0
   },
@@ -11025,6 +11538,15 @@
     "count": 0
   },
   {
+    "id": 226835,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2121,
+    "name": "code editor",
+    "slug": "code-editor",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197221,
     "source": "royaltechbd",
     "wordpress_tag_id": 1975,
@@ -11048,6 +11570,15 @@
     "wordpress_tag_id": 1474,
     "name": "college fees",
     "slug": "college-fees",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226840,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2049,
+    "name": "college id card",
+    "slug": "college-id-card",
     "description": "",
     "count": 0
   },
@@ -11142,6 +11673,15 @@
     "count": 0
   },
   {
+    "id": 226866,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2100,
+    "name": "copy CSS",
+    "slug": "copy-css",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 183582,
     "source": "royaltechbd",
     "wordpress_tag_id": 1166,
@@ -11210,6 +11750,33 @@
     "wordpress_tag_id": 1313,
     "name": "cpanel hosting price",
     "slug": "cpanel-hosting-price",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226895,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2059,
+    "name": "css box shadow generator",
+    "slug": "css-box-shadow-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226898,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2062,
+    "name": "css generator",
+    "slug": "css-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226900,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2132,
+    "name": "css offset-path",
+    "slug": "css-offset-path",
     "description": "",
     "count": 0
   },
@@ -11292,7 +11859,7 @@
     "name": "custom dashboard",
     "slug": "custom-dashboard",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 183621,
@@ -11355,7 +11922,7 @@
     "name": "custom software Bangladesh",
     "slug": "custom-software-bangladesh",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 183632,
@@ -11382,7 +11949,7 @@
     "name": "custom web application",
     "slug": "custom-web-application",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 183643,
@@ -11391,7 +11958,7 @@
     "name": "custom website development",
     "slug": "custom-website-development",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 197317,
@@ -11457,6 +12024,33 @@
     "count": 0
   },
   {
+    "id": 226958,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2157,
+    "name": "daily Islamic post",
+    "slug": "daily-islamic-post",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226956,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2163,
+    "name": "daily card",
+    "slug": "daily-card",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226957,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2168,
+    "name": "daily history",
+    "slug": "daily-history",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197332,
     "source": "royaltechbd",
     "wordpress_tag_id": 1960,
@@ -11472,7 +12066,7 @@
     "name": "dealer portal",
     "slug": "dealer-portal",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 183658,
@@ -11507,6 +12101,15 @@
     "wordpress_tag_id": 1473,
     "name": "department management",
     "slug": "department-management",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 226974,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2113,
+    "name": "developer tool",
+    "slug": "developer-tool",
     "description": "",
     "count": 0
   },
@@ -11601,6 +12204,15 @@
     "count": 0
   },
   {
+    "id": 227002,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2032,
+    "name": "division district upazila",
+    "slug": "division-district-upazila",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197372,
     "source": "royaltechbd",
     "wordpress_tag_id": 1864,
@@ -11688,7 +12300,7 @@
     "name": "domain name",
     "slug": "domain-name",
     "description": "",
-    "count": 1
+    "count": 2
   },
   {
     "id": 183703,
@@ -11786,6 +12398,15 @@
     "wordpress_tag_id": 1357,
     "name": "due management software",
     "slug": "due-management-software",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227044,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2039,
+    "name": "duplicate remover",
+    "slug": "duplicate-remover",
     "description": "",
     "count": 0
   },
@@ -11907,6 +12528,15 @@
     "count": 0
   },
   {
+    "id": 227067,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2150,
+    "name": "election office",
+    "slug": "election-office",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 102,
     "source": "royaltechbd",
     "wordpress_tag_id": 89,
@@ -11997,6 +12627,15 @@
     "count": 0
   },
   {
+    "id": 227165,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2095,
+    "name": "fancy border radius",
+    "slug": "fancy-border-radius",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 183829,
     "source": "royaltechbd",
     "wordpress_tag_id": 1361,
@@ -12051,6 +12690,15 @@
     "count": 0
   },
   {
+    "id": 227199,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2023,
+    "name": "font tool",
+    "slug": "font-tool",
+    "description": "",
+    "count": 1
+  },
+  {
     "id": 183859,
     "source": "royaltechbd",
     "wordpress_tag_id": 1387,
@@ -12069,6 +12717,42 @@
     "count": 10
   },
   {
+    "id": 227205,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2086,
+    "name": "free Bangla fonts",
+    "slug": "free-bangla-fonts",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227208,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2050,
+    "name": "free online tool",
+    "slug": "free-online-tool",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227211,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2055,
+    "name": "free photo card",
+    "slug": "free-photo-card",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227212,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2135,
+    "name": "free puzzle tool",
+    "slug": "free-puzzle-tool",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 123,
     "source": "royaltechbd",
     "wordpress_tag_id": 272,
@@ -12076,6 +12760,42 @@
     "slug": "free-space",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227216,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2106,
+    "name": "free template",
+    "slug": "free-template",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227217,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2026,
+    "name": "free tool",
+    "slug": "free-tool",
+    "description": "",
+    "count": 2
+  },
+  {
+    "id": 227218,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2144,
+    "name": "free tools",
+    "slug": "free-tools",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227219,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2071,
+    "name": "free web tool",
+    "slug": "free-web-tool",
+    "description": "",
+    "count": 0
   },
   {
     "id": 197573,
@@ -12123,6 +12843,15 @@
     "count": 0
   },
   {
+    "id": 227229,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2064,
+    "name": "frontend tool",
+    "slug": "frontend-tool",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 126,
     "source": "royaltechbd",
     "wordpress_tag_id": 199,
@@ -12150,11 +12879,38 @@
     "count": 0
   },
   {
+    "id": 227271,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2092,
+    "name": "grade scale",
+    "slug": "grade-scale",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227276,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2057,
+    "name": "greeting card maker",
+    "slug": "greeting-card-maker",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 183916,
     "source": "royaltechbd",
     "wordpress_tag_id": 1522,
     "name": "guest billing",
     "slug": "guest-billing",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227281,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2156,
+    "name": "hadith cards",
+    "slug": "hadith-cards",
     "description": "",
     "count": 0
   },
@@ -12182,6 +12938,15 @@
     "wordpress_tag_id": 1433,
     "name": "healthcare software Bangladesh",
     "slug": "healthcare-software-bangladesh",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227290,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2127,
+    "name": "hero section design",
+    "slug": "hero-section-design",
     "description": "",
     "count": 0
   },
@@ -12220,6 +12985,15 @@
     "slug": "hire-wordpress-expert",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227297,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2167,
+    "name": "history by date",
+    "slug": "history-by-date",
+    "description": "",
+    "count": 0
   },
   {
     "id": 183924,
@@ -12393,6 +13167,33 @@
     "count": 1
   },
   {
+    "id": 227348,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2047,
+    "name": "id card maker",
+    "slug": "id-card-maker",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227349,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2051,
+    "name": "id card preview",
+    "slug": "id-card-preview",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227357,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2074,
+    "name": "image metadata remover",
+    "slug": "image-metadata-remover",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 183983,
     "source": "royaltechbd",
     "wordpress_tag_id": 1162,
@@ -12400,6 +13201,15 @@
     "slug": "institutional-website",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227377,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2045,
+    "name": "interactive map",
+    "slug": "interactive-map",
+    "description": "",
+    "count": 0
   },
   {
     "id": 184002,
@@ -12452,6 +13262,15 @@
     "wordpress_tag_id": 1355,
     "name": "invoice software Bangladesh",
     "slug": "invoice-software-bangladesh",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227411,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2108,
+    "name": "jQuery",
+    "slug": "jquery",
     "description": "",
     "count": 0
   },
@@ -12600,6 +13419,15 @@
     "count": 0
   },
   {
+    "id": 227449,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2122,
+    "name": "local development",
+    "slug": "local-development",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197773,
     "source": "royaltechbd",
     "wordpress_tag_id": 1917,
@@ -12627,6 +13455,15 @@
     "count": 0
   },
   {
+    "id": 227457,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2138,
+    "name": "logic puzzle",
+    "slug": "logic-puzzle",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197780,
     "source": "royaltechbd",
     "wordpress_tag_id": 1882,
@@ -12634,6 +13471,15 @@
     "slug": "login-protection",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 227460,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2024,
+    "name": "logo design",
+    "slug": "logo-design",
+    "description": "",
+    "count": 1
   },
   {
     "id": 184061,
@@ -12690,11 +13536,47 @@
     "count": 0
   },
   {
+    "id": 227476,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2105,
+    "name": "map",
+    "slug": "map",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227479,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2130,
+    "name": "maskcurver",
+    "slug": "maskcurver",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 164,
     "source": "royaltechbd",
     "wordpress_tag_id": 41,
     "name": "mastercard",
     "slug": "mastercard",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227487,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2139,
+    "name": "math practice",
+    "slug": "math-practice",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227488,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2145,
+    "name": "math puzzles",
+    "slug": "math-puzzles",
     "description": "",
     "count": 0
   },
@@ -12780,11 +13662,38 @@
     "count": 0
   },
   {
+    "id": 227504,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2069,
+    "name": "mobile layout test",
+    "slug": "mobile-layout-test",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 184089,
     "source": "royaltechbd",
     "wordpress_tag_id": 1484,
     "name": "model test software",
     "slug": "model-test-software",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227515,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2129,
+    "name": "motion path maker",
+    "slug": "motion-path-maker",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227516,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2118,
+    "name": "motorcycle plate",
+    "slug": "motorcycle-plate",
     "description": "",
     "count": 0
   },
@@ -12805,6 +13714,15 @@
     "slug": "multi-language-website",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227532,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2111,
+    "name": "multi url opener",
+    "slug": "multi-url-opener",
+    "description": "",
+    "count": 0
   },
   {
     "id": 180,
@@ -12830,6 +13748,15 @@
     "wordpress_tag_id": 1398,
     "name": "near expiry report",
     "slug": "near-expiry-report",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227548,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2107,
+    "name": "news ticker",
+    "slug": "news-ticker",
     "description": "",
     "count": 0
   },
@@ -12879,6 +13806,33 @@
     "count": 0
   },
   {
+    "id": 227559,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2110,
+    "name": "notice bar",
+    "slug": "notice-bar",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227562,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2115,
+    "name": "number plate generator bangladesh",
+    "slug": "number-plate-generator-bangladesh",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227563,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2136,
+    "name": "number puzzle",
+    "slug": "number-puzzle",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 184132,
     "source": "royaltechbd",
     "wordpress_tag_id": 1291,
@@ -12915,6 +13869,15 @@
     "count": 1
   },
   {
+    "id": 227575,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2160,
+    "name": "on this day",
+    "slug": "on-this-day",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197878,
     "source": "royaltechbd",
     "wordpress_tag_id": 1954,
@@ -12924,11 +13887,29 @@
     "count": 0
   },
   {
+    "id": 227589,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2134,
+    "name": "online Sudoku",
+    "slug": "online-sudoku",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197880,
     "source": "royaltechbd",
     "wordpress_tag_id": 1854,
     "name": "online course website",
     "slug": "online-course-website",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227579,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2058,
+    "name": "online design tool",
+    "slug": "online-design-tool",
     "description": "",
     "count": 0
   },
@@ -13014,6 +13995,15 @@
     "count": 0
   },
   {
+    "id": 227593,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2112,
+    "name": "open multiple urls",
+    "slug": "open-multiple-urls",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 187,
     "source": "royaltechbd",
     "wordpress_tag_id": 356,
@@ -13050,6 +14040,15 @@
     "count": 0
   },
   {
+    "id": 227605,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2097,
+    "name": "organic CSS shape",
+    "slug": "organic-css-shape",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197906,
     "source": "royaltechbd",
     "wordpress_tag_id": 1772,
@@ -13068,11 +14067,38 @@
     "count": 0
   },
   {
+    "id": 227618,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2169,
+    "name": "page posts",
+    "slug": "page-posts",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197917,
     "source": "royaltechbd",
     "wordpress_tag_id": 1976,
     "name": "paid trial task",
     "slug": "paid-trial-task",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227623,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2125,
+    "name": "particle background",
+    "slug": "particle-background",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227624,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2124,
+    "name": "particles generator",
+    "slug": "particles-generator",
     "description": "",
     "count": 0
   },
@@ -13230,6 +14256,15 @@
     "count": 0
   },
   {
+    "id": 227658,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2035,
+    "name": "phone number cleaner",
+    "slug": "phone-number-cleaner",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 197,
     "source": "royaltechbd",
     "wordpress_tag_id": 164,
@@ -13237,6 +14272,33 @@
     "slug": "phonetic",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 227661,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2053,
+    "name": "photo card generator",
+    "slug": "photo-card-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227662,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2054,
+    "name": "photo card maker",
+    "slug": "photo-card-maker",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227666,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2117,
+    "name": "plate preview",
+    "slug": "plate-preview",
+    "description": "",
+    "count": 0
   },
   {
     "id": 197957,
@@ -13273,6 +14335,15 @@
     "slug": "point-of-sale",
     "description": "",
     "count": 0
+  },
+  {
+    "id": 227674,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2030,
+    "name": "polygon",
+    "slug": "polygon",
+    "description": "",
+    "count": 1
   },
   {
     "id": 201,
@@ -13334,6 +14405,15 @@
     "wordpress_tag_id": 1411,
     "name": "printed prescription",
     "slug": "printed-prescription",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227705,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2079,
+    "name": "privacy tool",
+    "slug": "privacy-tool",
     "description": "",
     "count": 0
   },
@@ -13428,6 +14508,15 @@
     "count": 0
   },
   {
+    "id": 227733,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2087,
+    "name": "prottoyonpotro maker",
+    "slug": "prottoyonpotro-maker",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 213,
     "source": "royaltechbd",
     "wordpress_tag_id": 279,
@@ -13442,6 +14531,15 @@
     "wordpress_tag_id": 1265,
     "name": "push notification",
     "slug": "push-notification",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227737,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2143,
+    "name": "puzzle images",
+    "slug": "puzzle-images",
     "description": "",
     "count": 0
   },
@@ -13554,6 +14652,15 @@
     "count": 0
   },
   {
+    "id": 227777,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2077,
+    "name": "remove GPS from photo",
+    "slug": "remove-gps-from-photo",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 198058,
     "source": "royaltechbd",
     "wordpress_tag_id": 1848,
@@ -13613,6 +14720,24 @@
     "wordpress_tag_id": 1523,
     "name": "resort software",
     "slug": "resort-software",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227787,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2066,
+    "name": "responsinator",
+    "slug": "responsinator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227788,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2067,
+    "name": "responsive design checker",
+    "slug": "responsive-design-checker",
     "description": "",
     "count": 0
   },
@@ -13869,11 +14994,29 @@
     "count": 0
   },
   {
+    "id": 227880,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2088,
+    "name": "school certificate maker",
+    "slug": "school-certificate-maker",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 184373,
     "source": "royaltechbd",
     "wordpress_tag_id": 1460,
     "name": "school fees software",
     "slug": "school-fees-software",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227883,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2048,
+    "name": "school id card",
+    "slug": "school-id-card",
     "description": "",
     "count": 0
   },
@@ -14136,7 +15279,7 @@
     "name": "small business website maintenance",
     "slug": "small-business-website-maintenance",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198239,
@@ -14171,6 +15314,24 @@
     "wordpress_tag_id": 1718,
     "name": "social media",
     "slug": "social-media",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227986,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2158,
+    "name": "social media automation",
+    "slug": "social-media-automation",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 227987,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2056,
+    "name": "social media card",
+    "slug": "social-media-card",
     "description": "",
     "count": 0
   },
@@ -14225,6 +15386,15 @@
     "wordpress_tag_id": 1233,
     "name": "software development cost",
     "slug": "software-development-cost",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228004,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2123,
+    "name": "software list",
+    "slug": "software-list",
     "description": "",
     "count": 0
   },
@@ -14319,6 +15489,15 @@
     "count": 0
   },
   {
+    "id": 228030,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2102,
+    "name": "store locator",
+    "slug": "store-locator",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 198291,
     "source": "royaltechbd",
     "wordpress_tag_id": 1934,
@@ -14355,11 +15534,29 @@
     "count": 0
   },
   {
+    "id": 228042,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2090,
+    "name": "student certificate print",
+    "slug": "student-certificate-print",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 184498,
     "source": "royaltechbd",
     "wordpress_tag_id": 1483,
     "name": "student fees software",
     "slug": "student-fees-software",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228044,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2046,
+    "name": "student id card generator",
+    "slug": "student-id-card-generator",
     "description": "",
     "count": 0
   },
@@ -14387,6 +15584,24 @@
     "wordpress_tag_id": 1400,
     "name": "supplier due management",
     "slug": "supplier-due-management",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228058,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2131,
+    "name": "svg mask generator",
+    "slug": "svg-mask-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228063,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2114,
+    "name": "tab management",
+    "slug": "tab-management",
     "description": "",
     "count": 0
   },
@@ -14423,6 +15638,15 @@
     "wordpress_tag_id": 1795,
     "name": "table reservation plugin",
     "slug": "table-reservation-plugin",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228071,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2061,
+    "name": "tailwind shadow",
+    "slug": "tailwind-shadow",
     "description": "",
     "count": 0
   },
@@ -14481,6 +15705,15 @@
     "count": 0
   },
   {
+    "id": 228093,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2033,
+    "name": "three level states",
+    "slug": "three-level-states",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 198345,
     "source": "royaltechbd",
     "wordpress_tag_id": 1974,
@@ -14499,11 +15732,29 @@
     "count": 0
   },
   {
+    "id": 228111,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2128,
+    "name": "tsparticles",
+    "slug": "tsparticles",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 198366,
     "source": "royaltechbd",
     "wordpress_tag_id": 1880,
     "name": "two-factor authentication",
     "slug": "two-factor-authentication",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228121,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2065,
+    "name": "ui design",
+    "slug": "ui-design",
     "description": "",
     "count": 0
   },
@@ -14517,6 +15768,15 @@
     "count": 1
   },
   {
+    "id": 228137,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2119,
+    "name": "vehicle plate mockup",
+    "slug": "vehicle-plate-mockup",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 293,
     "source": "royaltechbd",
     "wordpress_tag_id": 11,
@@ -14526,11 +15786,38 @@
     "count": 0
   },
   {
+    "id": 228148,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2070,
+    "name": "viewport testing",
+    "slug": "viewport-testing",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 184579,
     "source": "royaltechbd",
     "wordpress_tag_id": 1455,
     "name": "virtual private server",
     "slug": "virtual-private-server",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228153,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2148,
+    "name": "voter area transfer",
+    "slug": "voter-area-transfer",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228154,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2149,
+    "name": "voter list Bangladesh",
+    "slug": "voter-list-bangladesh",
     "description": "",
     "count": 0
   },
@@ -14580,13 +15867,22 @@
     "count": 0
   },
   {
+    "id": 228165,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2126,
+    "name": "web animation",
+    "slug": "web-animation",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 184592,
     "source": "royaltechbd",
     "wordpress_tag_id": 1214,
     "name": "web app development",
     "slug": "web-app-development",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 184595,
@@ -14596,6 +15892,33 @@
     "slug": "web-design-cost",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 228170,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2063,
+    "name": "web design tool",
+    "slug": "web-design-tool",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228171,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2099,
+    "name": "web design tools",
+    "slug": "web-design-tools",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228174,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2120,
+    "name": "web development software",
+    "slug": "web-development-software",
+    "description": "",
+    "count": 0
   },
   {
     "id": 132982,
@@ -14631,7 +15954,7 @@
     "name": "web portal development",
     "slug": "web-portal-development",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198418,
@@ -14694,7 +16017,7 @@
     "name": "website care plan pricing",
     "slug": "website-care-plan-pricing",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 184607,
@@ -14802,7 +16125,7 @@
     "name": "website maintenance cost usa",
     "slug": "website-maintenance-cost-usa",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198445,
@@ -14848,6 +16171,15 @@
     "slug": "website-redesign",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 228215,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2068,
+    "name": "website responsive test",
+    "slug": "website-responsive-test",
+    "description": "",
+    "count": 0
   },
   {
     "id": 184632,
@@ -15027,7 +16359,7 @@
     "name": "wordpress backup service",
     "slug": "wordpress-backup-service",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 184679,
@@ -15045,7 +16377,7 @@
     "name": "wordpress care plan",
     "slug": "wordpress-care-plan",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198530,
@@ -15198,7 +16530,7 @@
     "name": "wordpress maintenance cost",
     "slug": "wordpress-maintenance-cost",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198564,
@@ -15207,7 +16539,7 @@
     "name": "wordpress maintenance services",
     "slug": "wordpress-maintenance-services",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198567,
@@ -15228,13 +16560,22 @@
     "count": 1
   },
   {
+    "id": 228343,
+    "source": "royaltechbd",
+    "wordpress_tag_id": 2072,
+    "name": "wordpress responsive",
+    "slug": "wordpress-responsive",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 198575,
     "source": "royaltechbd",
     "wordpress_tag_id": 1765,
     "name": "wordpress security monitoring",
     "slug": "wordpress-security-monitoring",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198580,
@@ -15270,7 +16611,7 @@
     "name": "wordpress support plan",
     "slug": "wordpress-support-plan",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198592,
@@ -15279,7 +16620,7 @@
     "name": "wordpress updates service",
     "slug": "wordpress-updates-service",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 198598,
@@ -15522,7 +16863,7 @@
     "name": "ওয়েব ডেভেলপমেন্ট",
     "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac-%e0%a6%a1%e0%a7%87%e0%a6%ad%e0%a7%87%e0%a6%b2%e0%a6%aa%e0%a6%ae%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%9f",
     "description": "",
-    "count": 2
+    "count": 3
   },
   {
     "id": 339,
@@ -15549,7 +16890,7 @@
     "name": "ওয়েব হোস্টিং",
     "slug": "%e0%a6%93%e0%a7%9f%e0%a7%87%e0%a6%ac-%e0%a6%b9%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a6%bf%e0%a6%82",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 341,
@@ -15558,7 +16899,7 @@
     "name": "ওয়েবসাইট",
     "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%9f",
     "description": "",
-    "count": 1
+    "count": 2
   },
   {
     "id": 342,
@@ -15981,7 +17322,7 @@
     "name": "ডোমেইন নাম",
     "slug": "%e0%a6%a1%e0%a7%8b%e0%a6%ae%e0%a7%87%e0%a6%87%e0%a6%a8-%e0%a6%a8%e0%a6%be%e0%a6%ae",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 184805,
@@ -15990,7 +17331,7 @@
     "name": "ডোমেইন নির্বাচন",
     "slug": "%e0%a6%a1%e0%a7%8b%e0%a6%ae%e0%a7%87%e0%a6%87%e0%a6%a8-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%9a%e0%a6%a8",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 184806,
@@ -16179,7 +17520,7 @@
     "name": "বাংলাদেশ",
     "slug": "%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6",
     "description": "",
-    "count": 2
+    "count": 3
   },
   {
     "id": 184828,
@@ -16323,7 +17664,7 @@
     "name": "ব্যবসার ওয়েবসাইট",
     "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%b8%e0%a6%be%e0%a6%b0-%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%9f",
     "description": "",
-    "count": 5
+    "count": 6
   },
   {
     "id": 184843,
@@ -16404,7 +17745,7 @@
     "name": "ব্র্যান্ড নাম",
     "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a1-%e0%a6%a8%e0%a6%be%e0%a6%ae",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 184852,
@@ -17556,7 +18897,7 @@
     "name": "AI সংবাদ",
     "slug": "ai-%e0%a6%b8%e0%a6%82%e0%a6%ac%e0%a6%be%e0%a6%a6",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 473,
@@ -18720,6 +20061,15 @@
     "count": 1
   },
   {
+    "id": 228894,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6443,
+    "name": "BD Cities",
+    "slug": "bd-cities",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 116641,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5358,
@@ -19707,7 +21057,7 @@
     "name": "CIPC",
     "slug": "cipc",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 745,
@@ -19787,6 +21137,24 @@
     "wordpress_tag_id": 4679,
     "name": "CSS Spinner Overlay Elementor",
     "slug": "css-spinner-overlay-elementor",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 229184,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6481,
+    "name": "CSS clip-path",
+    "slug": "css-clip-path",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 229190,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6483,
+    "name": "CSS টুল",
+    "slug": "css-%e0%a6%9f%e0%a7%81%e0%a6%b2",
     "description": "",
     "count": 0
   },
@@ -20266,6 +21634,15 @@
     "slug": "clipped-section-overlay-elementor",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 229074,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6482,
+    "name": "Clippy",
+    "slug": "clippy",
+    "description": "",
+    "count": 0
   },
   {
     "id": 725,
@@ -21184,6 +22561,15 @@
     "slug": "dvd-maker",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 229365,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6489,
+    "name": "DXF",
+    "slug": "dxf",
+    "description": "",
+    "count": 0
   },
   {
     "id": 833,
@@ -23352,7 +24738,7 @@
     "name": "Facebook অটো পোস্ট",
     "slug": "facebook-%e0%a6%85%e0%a6%9f%e0%a7%8b-%e0%a6%aa%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 1024,
@@ -24660,6 +26046,15 @@
     "count": 0
   },
   {
+    "id": 229764,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6486,
+    "name": "Google Font",
+    "slug": "google-font",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1202,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 1039,
@@ -24702,7 +26097,7 @@
     "name": "Google News",
     "slug": "google-news",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 1206,
@@ -24962,6 +26357,15 @@
     "wordpress_tag_id": 4815,
     "name": "HTML Table Elementor",
     "slug": "html-table-elementor",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 229868,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6492,
+    "name": "HTML টেমপ্লেট",
+    "slug": "html-%e0%a6%9f%e0%a7%87%e0%a6%ae%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a7%87%e0%a6%9f",
     "description": "",
     "count": 0
   },
@@ -26001,6 +27405,15 @@
     "count": 1
   },
   {
+    "id": 229963,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6544,
+    "name": "Islamic History",
+    "slug": "islamic-history",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1355,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 3369,
@@ -26240,6 +27653,15 @@
     "wordpress_tag_id": 4638,
     "name": "Lazy Load YouTube Elementor",
     "slug": "lazy-load-youtube-elementor",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 230023,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6493,
+    "name": "Leaflet",
+    "slug": "leaflet",
     "description": "",
     "count": 0
   },
@@ -26773,6 +28195,15 @@
     "slug": "magic-scroll-elementor-pro",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 230086,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6532,
+    "name": "Magic Square",
+    "slug": "magic-square",
+    "description": "",
+    "count": 0
   },
   {
     "id": 55106,
@@ -27873,6 +29304,15 @@
     "count": 1
   },
   {
+    "id": 230285,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6537,
+    "name": "NID",
+    "slug": "nid",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 193349,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6092,
@@ -28332,6 +29772,15 @@
     "count": 3
   },
   {
+    "id": 230332,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6449,
+    "name": "Number Cleaner Pro",
+    "slug": "number-cleaner-pro",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1627,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 1208,
@@ -28760,6 +30209,15 @@
     "wordpress_tag_id": 6428,
     "name": "PDF ইনভয়েস",
     "slug": "pdf-%e0%a6%87%e0%a6%a8%e0%a6%ad%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b8",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 230445,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6538,
+    "name": "PDF ফরম",
+    "slug": "pdf-%e0%a6%ab%e0%a6%b0%e0%a6%ae",
     "description": "",
     "count": 0
   },
@@ -29880,6 +31338,15 @@
     "count": 1
   },
   {
+    "id": 230598,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6531,
+    "name": "Puzzle PNG Generator",
+    "slug": "puzzle-png-generator",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1823,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4457,
@@ -29994,7 +31461,7 @@
     "name": "RSS",
     "slug": "rss",
     "description": "",
-    "count": 3
+    "count": 4
   },
   {
     "id": 55721,
@@ -30750,7 +32217,7 @@
     "name": "Royal Addons",
     "slug": "royal-addons",
     "description": "",
-    "count": 28
+    "count": 29
   },
   {
     "id": 55678,
@@ -30969,6 +32436,15 @@
     "count": 0
   },
   {
+    "id": 230761,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6550,
+    "name": "Royal History",
+    "slug": "royal-history",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 86659,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5099,
@@ -31028,6 +32504,15 @@
     "wordpress_tag_id": 6395,
     "name": "Royal News Pilot",
     "slug": "royal-news-pilot",
+    "description": "",
+    "count": 1
+  },
+  {
+    "id": 230769,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6539,
+    "name": "Royal Noor",
+    "slug": "royal-noor",
     "description": "",
     "count": 0
   },
@@ -31227,7 +32712,7 @@
     "name": "Royal Technologies",
     "slug": "royal-technologies",
     "description": "",
-    "count": 6
+    "count": 7
   },
   {
     "id": 55711,
@@ -31253,6 +32738,15 @@
     "wordpress_tag_id": 4822,
     "name": "Royal Timeline",
     "slug": "royal-timeline",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 230795,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6551,
+    "name": "Royal Today",
+    "slug": "royal-today",
     "description": "",
     "count": 0
   },
@@ -31428,6 +32922,15 @@
     "count": 23
   },
   {
+    "id": 230966,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6447,
+    "name": "SMS তালিকা",
+    "slug": "sms-%e0%a6%a4%e0%a6%be%e0%a6%b2%e0%a6%bf%e0%a6%95%e0%a6%be",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 187213,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5964,
@@ -31473,6 +32976,15 @@
     "count": 1
   },
   {
+    "id": 231080,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6485,
+    "name": "SVG",
+    "slug": "svg",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 55962,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4730,
@@ -31507,6 +33019,15 @@
     "slug": "svg-video-mask",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 231086,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6451,
+    "name": "SVG ম্যাপ",
+    "slug": "svg-%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa",
+    "description": "",
+    "count": 0
   },
   {
     "id": 55966,
@@ -33100,6 +34621,15 @@
     "slug": "subscribe",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 231071,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6526,
+    "name": "Sudoku Puzzle Generator",
+    "slug": "sudoku-puzzle-generator",
+    "description": "",
+    "count": 0
   },
   {
     "id": 2132,
@@ -35469,6 +36999,15 @@
     "count": 0
   },
   {
+    "id": 231441,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6446,
+    "name": "WhatsApp তালিকা",
+    "slug": "whatsapp-%e0%a6%a4%e0%a6%be%e0%a6%b2%e0%a6%bf%e0%a6%95%e0%a6%be",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 223761,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6383,
@@ -35808,7 +37347,7 @@
     "name": "WooCommerce প্রোডাক্ট গ্রিড Elementor",
     "slug": "woocommerce-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%a1%e0%a6%be%e0%a6%95%e0%a7%8d%e0%a6%9f-%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%a1-elementor",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 56336,
@@ -36252,6 +37791,15 @@
     "count": 1
   },
   {
+    "id": 231552,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6513,
+    "name": "WordPress ডেভেলপমেন্ট",
+    "slug": "wordpress-%e0%a6%a1%e0%a7%87%e0%a6%ad%e0%a7%87%e0%a6%b2%e0%a6%aa%e0%a6%ae%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%9f",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 56378,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4689,
@@ -36285,7 +37833,7 @@
     "name": "WordPress প্লাগইন",
     "slug": "wordpress-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%97%e0%a6%87%e0%a6%a8",
     "description": "",
-    "count": 3
+    "count": 4
   },
   {
     "id": 56381,
@@ -37248,7 +38796,7 @@
     "name": "bb.cipc@bb.org.bd",
     "slug": "bb-cipcbb-org-bd",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 613,
@@ -37402,6 +38950,24 @@
     "slug": "bouchez",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 228955,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6468,
+    "name": "box-shadow",
+    "slug": "box-shadow",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 228959,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6490,
+    "name": "branch locator",
+    "slug": "branch-locator",
+    "description": "",
+    "count": 0
   },
   {
     "id": 657,
@@ -37987,6 +39553,33 @@
     "slug": "crossrider",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 229183,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6467,
+    "name": "css box shadow generator",
+    "slug": "css-box-shadow-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 229185,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6469,
+    "name": "css generator",
+    "slug": "css-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 229187,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6524,
+    "name": "css offset-path",
+    "slug": "css-offset-path",
+    "description": "",
+    "count": 0
   },
   {
     "id": 823,
@@ -38961,6 +40554,24 @@
     "count": 1
   },
   {
+    "id": 229649,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6464,
+    "name": "free photo card",
+    "slug": "free-photo-card",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 229654,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6458,
+    "name": "free tools",
+    "slug": "free-tools",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1116,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4464,
@@ -39429,6 +41040,15 @@
     "count": 1
   },
   {
+    "id": 229803,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6466,
+    "name": "greeting card",
+    "slug": "greeting-card",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 156704,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5481,
@@ -39616,6 +41236,15 @@
     "slug": "ianandmonica",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 229881,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6457,
+    "name": "id card maker",
+    "slug": "id-card-maker",
+    "description": "",
+    "count": 0
   },
   {
     "id": 1301,
@@ -40221,6 +41850,15 @@
     "count": 1
   },
   {
+    "id": 230131,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6522,
+    "name": "maskcurver",
+    "slug": "maskcurver",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1482,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 2178,
@@ -40311,11 +41949,29 @@
     "count": 1
   },
   {
+    "id": 230185,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6474,
+    "name": "mobile layout test",
+    "slug": "mobile-layout-test",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 186487,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6012,
     "name": "monthly budget",
     "slug": "monthly-budget",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 230202,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6521,
+    "name": "motion path maker",
+    "slug": "motion-path-maker",
     "description": "",
     "count": 0
   },
@@ -40399,6 +42055,15 @@
     "slug": "mrd",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 230238,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6499,
+    "name": "multi url opener",
+    "slug": "multi-url-opener",
+    "description": "",
+    "count": 0
   },
   {
     "id": 1562,
@@ -40489,6 +42154,15 @@
     "slug": "new7wonders",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 230280,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6495,
+    "name": "news ticker",
+    "slug": "news-ticker",
+    "description": "",
+    "count": 0
   },
   {
     "id": 1595,
@@ -40617,6 +42291,15 @@
     "count": 1
   },
   {
+    "id": 230333,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6506,
+    "name": "number plate generator bangladesh",
+    "slug": "number-plate-generator-bangladesh",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1628,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 2401,
@@ -40725,6 +42408,15 @@
     "count": 1
   },
   {
+    "id": 230358,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6460,
+    "name": "online tool",
+    "slug": "online-tool",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1648,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 2794,
@@ -40813,6 +42505,15 @@
     "slug": "panoramio",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 230407,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6515,
+    "name": "particles generator",
+    "slug": "particles-generator",
+    "description": "",
+    "count": 0
   },
   {
     "id": 1682,
@@ -41004,6 +42705,24 @@
     "count": 2
   },
   {
+    "id": 230465,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6461,
+    "name": "photo card generator",
+    "slug": "photo-card-generator",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 230466,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6463,
+    "name": "photo card maker",
+    "slug": "photo-card-maker",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1722,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4066,
@@ -41128,6 +42847,15 @@
     "slug": "police-clearance-certificate",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 230505,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6484,
+    "name": "polygon",
+    "slug": "polygon",
+    "description": "",
+    "count": 0
   },
   {
     "id": 1761,
@@ -41679,6 +43407,15 @@
     "count": 1
   },
   {
+    "id": 230705,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6471,
+    "name": "responsinator",
+    "slug": "responsinator",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 1911,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 3644,
@@ -41686,6 +43423,15 @@
     "slug": "responsive",
     "description": "",
     "count": 3
+  },
+  {
+    "id": 230708,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6472,
+    "name": "responsive design check",
+    "slug": "responsive-design-check",
+    "description": "",
+    "count": 0
   },
   {
     "id": 1913,
@@ -41839,6 +43585,15 @@
     "slug": "scanwith",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 230839,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6459,
+    "name": "school id card",
+    "slug": "school-id-card",
+    "description": "",
+    "count": 0
   },
   {
     "id": 1970,
@@ -42111,6 +43866,15 @@
     "count": 2
   },
   {
+    "id": 230972,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6465,
+    "name": "social media card",
+    "slug": "social-media-card",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2064,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4164,
@@ -42381,6 +44145,15 @@
     "count": 0
   },
   {
+    "id": 231055,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6491,
+    "name": "store locator",
+    "slug": "store-locator",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2125,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 2584,
@@ -42388,6 +44161,15 @@
     "slug": "streetview",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 231061,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6454,
+    "name": "student id card generator",
+    "slug": "student-id-card-generator",
+    "description": "",
+    "count": 0
   },
   {
     "id": 2131,
@@ -42415,6 +44197,15 @@
     "slug": "supersite",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 231083,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6523,
+    "name": "svg mask generator",
+    "slug": "svg-mask-generator",
+    "description": "",
+    "count": 0
   },
   {
     "id": 2144,
@@ -42487,6 +44278,15 @@
     "slug": "table",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 231116,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6470,
+    "name": "tailwind shadow",
+    "slug": "tailwind-shadow",
+    "description": "",
+    "count": 0
   },
   {
     "id": 2165,
@@ -42703,6 +44503,15 @@
     "slug": "trustfm",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 231214,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6519,
+    "name": "tsParticles",
+    "slug": "tsparticles",
+    "description": "",
+    "count": 0
   },
   {
     "id": 2241,
@@ -43101,6 +44910,15 @@
     "count": 1
   },
   {
+    "id": 231356,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6475,
+    "name": "viewport test",
+    "slug": "viewport-test",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2362,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 3096,
@@ -43243,6 +45061,15 @@
     "slug": "webshot",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 231427,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6473,
+    "name": "website responsive test",
+    "slug": "website-responsive-test",
+    "description": "",
+    "count": 0
   },
   {
     "id": 187665,
@@ -43737,7 +45564,7 @@
     "name": "অটোমেশন",
     "slug": "%e0%a6%85%e0%a6%9f%e0%a7%8b%e0%a6%ae%e0%a7%87%e0%a6%b6%e0%a6%a8",
     "description": "",
-    "count": 2
+    "count": 3
   },
   {
     "id": 2547,
@@ -43956,6 +45783,15 @@
     "count": 0
   },
   {
+    "id": 231662,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6527,
+    "name": "অনলাইন ধাঁধা",
+    "slug": "%e0%a6%85%e0%a6%a8%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%a8-%e0%a6%a7%e0%a6%be%e0%a6%81%e0%a6%a7%e0%a6%be",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 194666,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6044,
@@ -44026,6 +45862,15 @@
     "slug": "%e0%a6%85%e0%a6%a8%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%a8-%e0%a6%b0%e0%a7%87%e0%a6%a1%e0%a6%bf%e0%a6%93",
     "description": "",
     "count": 2
+  },
+  {
+    "id": 231671,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6442,
+    "name": "অনলাইন শপ",
+    "slug": "%e0%a6%85%e0%a6%a8%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%a8-%e0%a6%b6%e0%a6%aa",
+    "description": "",
+    "count": 0
   },
   {
     "id": 119145,
@@ -44703,6 +46548,15 @@
     "count": 1
   },
   {
+    "id": 231747,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6455,
+    "name": "আইডি কার্ড",
+    "slug": "%e0%a6%86%e0%a6%87%e0%a6%a1%e0%a6%bf-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2623,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4060,
@@ -44818,6 +46672,15 @@
     "slug": "%e0%a6%86%e0%a6%8f%e0%a6%b8%e0%a6%93",
     "description": "",
     "count": 3
+  },
+  {
+    "id": 231761,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6552,
+    "name": "আজকের ইতিহাস",
+    "slug": "%e0%a6%86%e0%a6%9c%e0%a6%95%e0%a7%87%e0%a6%b0-%e0%a6%87%e0%a6%a4%e0%a6%bf%e0%a6%b9%e0%a6%be%e0%a6%b8",
+    "description": "",
+    "count": 0
   },
   {
     "id": 2635,
@@ -45222,7 +47085,7 @@
     "name": "আর্থিক প্রতিষ্ঠান অভিযোগ",
     "slug": "%e0%a6%86%e0%a6%b0%e0%a7%8d%e0%a6%a5%e0%a6%bf%e0%a6%95-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%b7%e0%a7%8d%e0%a6%a0%e0%a6%be%e0%a6%a8-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a7%8b%e0%a6%97",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 188012,
@@ -45711,6 +47574,15 @@
     "count": 3
   },
   {
+    "id": 231859,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6546,
+    "name": "ইতিহাসের এই দিনে",
+    "slug": "%e0%a6%87%e0%a6%a4%e0%a6%bf%e0%a6%b9%e0%a6%be%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%8f%e0%a6%87-%e0%a6%a6%e0%a6%bf%e0%a6%a8%e0%a7%87",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2704,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4393,
@@ -45815,6 +47687,15 @@
     "wordpress_tag_id": 4666,
     "name": "ইন্টারঅ্যাক্টিভ চার্ট Elementor",
     "slug": "%e0%a6%87%e0%a6%a8%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b0%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a7%8d%e0%a6%9f%e0%a6%bf%e0%a6%ad-%e0%a6%9a%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%9f-elementor",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 231872,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6453,
+    "name": "ইন্টারঅ্যাক্টিভ ম্যাপ",
+    "slug": "%e0%a6%87%e0%a6%a8%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b0%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a7%8d%e0%a6%9f%e0%a6%bf%e0%a6%ad-%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa",
     "description": "",
     "count": 0
   },
@@ -46134,6 +48015,15 @@
     "count": 1
   },
   {
+    "id": 231912,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6540,
+    "name": "ইসলামিক কার্ড",
+    "slug": "%e0%a6%87%e0%a6%b8%e0%a6%b2%e0%a6%be%e0%a6%ae%e0%a6%bf%e0%a6%95-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2739,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 171,
@@ -46141,6 +48031,15 @@
     "slug": "%e0%a6%87%e0%a6%b8%e0%a6%b2%e0%a6%be%e0%a6%ae%e0%a7%80",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 231914,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6545,
+    "name": "ইসলামী ইতিহাস",
+    "slug": "%e0%a6%87%e0%a6%b8%e0%a6%b2%e0%a6%be%e0%a6%ae%e0%a7%80-%e0%a6%87%e0%a6%a4%e0%a6%bf%e0%a6%b9%e0%a6%be%e0%a6%b8",
+    "description": "",
+    "count": 0
   },
   {
     "id": 158605,
@@ -46931,6 +48830,15 @@
     "wordpress_tag_id": 5866,
     "name": "একপে",
     "slug": "%e0%a6%8f%e0%a6%95%e0%a6%aa%e0%a7%87",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232002,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6500,
+    "name": "একসঙ্গে লিংক খোলা",
+    "slug": "%e0%a6%8f%e0%a6%95%e0%a6%b8%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a7%87-%e0%a6%b2%e0%a6%bf%e0%a6%82%e0%a6%95-%e0%a6%96%e0%a7%8b%e0%a6%b2%e0%a6%be",
     "description": "",
     "count": 0
   },
@@ -48105,6 +50013,15 @@
     "count": 1
   },
   {
+    "id": 232163,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6517,
+    "name": "ওয়েব অ্যানিমেশন",
+    "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a6%bf%e0%a6%ae%e0%a7%87%e0%a6%b6%e0%a6%a8",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2896,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 3933,
@@ -48112,6 +50029,24 @@
     "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%bf%e0%a6%95%e0%a7%87%e0%a6%b6%e0%a6%a8",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 232165,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6502,
+    "name": "ওয়েব টুল",
+    "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac-%e0%a6%9f%e0%a7%81%e0%a6%b2",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232168,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6509,
+    "name": "ওয়েব ডেভেলপমেন্ট সফটওয়্যার",
+    "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac-%e0%a6%a1%e0%a7%87%e0%a6%ad%e0%a7%87%e0%a6%b2%e0%a6%aa%e0%a6%ae%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%9f-%e0%a6%b8%e0%a6%ab%e0%a6%9f%e0%a6%93%e0%a6%af%e0%a6%bc",
+    "description": "",
+    "count": 0
   },
   {
     "id": 195125,
@@ -48164,6 +50099,15 @@
     "wordpress_tag_id": 5626,
     "name": "ওয়েবসাইট গতি",
     "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%9f-%e0%a6%97%e0%a6%a4%e0%a6%bf",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232188,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6479,
+    "name": "ওয়েবসাইট ডিজাইন",
+    "slug": "%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%9f-%e0%a6%a1%e0%a6%bf%e0%a6%9c%e0%a6%be%e0%a6%87%e0%a6%a8",
     "description": "",
     "count": 0
   },
@@ -49182,7 +51126,7 @@
     "name": "কার্ড প্রতারণা",
     "slug": "%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%be%e0%a6%b0%e0%a6%a3%e0%a6%be",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 202371,
@@ -49455,6 +51399,15 @@
     "count": 5
   },
   {
+    "id": 232287,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6511,
+    "name": "কোড এডিটর",
+    "slug": "%e0%a6%95%e0%a7%8b%e0%a6%a1-%e0%a6%8f%e0%a6%a1%e0%a6%bf%e0%a6%9f%e0%a6%b0",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 2976,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 4116,
@@ -49469,6 +51422,15 @@
     "wordpress_tag_id": 5873,
     "name": "কোয়ান্টাম ফাউন্ডেশন",
     "slug": "%e0%a6%95%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%ae-%e0%a6%ab%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%8d%e0%a6%a1%e0%a7%87%e0%a6%b6%e0%a6%a8",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232290,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6541,
+    "name": "কোরআনের আয়াত",
+    "slug": "%e0%a6%95%e0%a7%8b%e0%a6%b0%e0%a6%86%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%86%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%a4",
     "description": "",
     "count": 0
   },
@@ -49488,7 +51450,7 @@
     "name": "ক্যাটাগরি ফিল্টার্ড প্রোডাক্ট গ্রিড",
     "slug": "%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%9f%e0%a6%be%e0%a6%97%e0%a6%b0%e0%a6%bf-%e0%a6%ab%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a7%8b",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 56906,
@@ -50045,6 +52007,24 @@
     "wordpress_tag_id": 6319,
     "name": "গণবিজ্ঞপ্তি",
     "slug": "%e0%a6%97%e0%a6%a3%e0%a6%ac%e0%a6%bf%e0%a6%9c%e0%a7%8d%e0%a6%9e%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%bf",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232355,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6530,
+    "name": "গণিত অনুশীলন",
+    "slug": "%e0%a6%97%e0%a6%a3%e0%a6%bf%e0%a6%a4-%e0%a6%85%e0%a6%a8%e0%a7%81%e0%a6%b6%e0%a7%80%e0%a6%b2%e0%a6%a8",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232356,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6535,
+    "name": "গণিত ধাঁধা",
+    "slug": "%e0%a6%97%e0%a6%a3%e0%a6%bf%e0%a6%a4-%e0%a6%a7%e0%a6%be%e0%a6%81%e0%a6%a7%e0%a6%be",
     "description": "",
     "count": 0
   },
@@ -50868,6 +52848,15 @@
     "count": 0
   },
   {
+    "id": 232448,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6440,
+    "name": "চেকআউট ঠিকানা",
+    "slug": "%e0%a6%9a%e0%a7%87%e0%a6%95%e0%a6%86%e0%a6%89%e0%a6%9f-%e0%a6%a0%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a8%e0%a6%be",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3067,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 2342,
@@ -50999,6 +52988,15 @@
     "wordpress_tag_id": 5786,
     "name": "ছবির ব্যাকগ্রাউন্ড বদল",
     "slug": "%e0%a6%9b%e0%a6%ac%e0%a6%bf%e0%a6%b0-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%8d%e0%a6%a1-%e0%a6%ac%e0%a6%a6%e0%a6%b2",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232464,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6456,
+    "name": "ছাত্র আইডি কার্ড",
+    "slug": "%e0%a6%9b%e0%a6%be%e0%a6%a4%e0%a7%8d%e0%a6%b0-%e0%a6%86%e0%a6%87%e0%a6%a1%e0%a6%bf-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1",
     "description": "",
     "count": 0
   },
@@ -52551,6 +54549,15 @@
     "count": 3
   },
   {
+    "id": 232637,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6503,
+    "name": "ট্যাব ম্যানেজমেন্ট",
+    "slug": "%e0%a6%9f%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%ac-%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%9c%e0%a6%ae%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%9f",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 119852,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5400,
@@ -53271,6 +55278,15 @@
     "count": 2
   },
   {
+    "id": 232718,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6448,
+    "name": "ডুপ্লিকেট নম্বর",
+    "slug": "%e0%a6%a1%e0%a7%81%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a6%bf%e0%a6%95%e0%a7%87%e0%a6%9f-%e0%a6%a8%e0%a6%ae%e0%a7%8d%e0%a6%ac%e0%a6%b0",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 202818,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6298,
@@ -53449,6 +55465,15 @@
     "slug": "%e0%a6%a1%e0%a7%87%e0%a6%ac%e0%a6%bf%e0%a6%a1-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 232739,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6510,
+    "name": "ডেভেলপার টুল",
+    "slug": "%e0%a6%a1%e0%a7%87%e0%a6%ad%e0%a7%87%e0%a6%b2%e0%a6%aa%e0%a6%be%e0%a6%b0-%e0%a6%9f%e0%a7%81%e0%a6%b2",
+    "description": "",
+    "count": 0
   },
   {
     "id": 159217,
@@ -53701,6 +55726,15 @@
     "slug": "%e0%a6%a4%e0%a6%be%e0%a6%b0%e0%a6%bf%e0%a6%96",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 232769,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6553,
+    "name": "তারিখ অনুযায়ী ইতিহাস",
+    "slug": "%e0%a6%a4%e0%a6%be%e0%a6%b0%e0%a6%bf%e0%a6%96-%e0%a6%85%e0%a6%a8%e0%a7%81%e0%a6%af%e0%a6%be%e0%a6%af%e0%a6%bc%e0%a7%80-%e0%a6%87%e0%a6%a4%e0%a6%bf%e0%a6%b9%e0%a6%be%e0%a6%b8",
+    "description": "",
+    "count": 0
   },
   {
     "id": 114387,
@@ -54162,6 +56196,24 @@
     "count": 1
   },
   {
+    "id": 232821,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6548,
+    "name": "দৈনিক কার্ড",
+    "slug": "%e0%a6%a6%e0%a7%88%e0%a6%a8%e0%a6%bf%e0%a6%95-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232822,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6543,
+    "name": "দৈনিক বাণী",
+    "slug": "%e0%a6%a6%e0%a7%88%e0%a6%a8%e0%a6%bf%e0%a6%95-%e0%a6%ac%e0%a6%be%e0%a6%a3%e0%a7%80",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 188874,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5990,
@@ -54293,6 +56345,15 @@
     "wordpress_tag_id": 6128,
     "name": "ধর্মীয় বিধান",
     "slug": "%e0%a6%a7%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a7%80%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%bf%e0%a6%a7%e0%a6%be%e0%a6%a8",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 232838,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6533,
+    "name": "ধাঁধার ছবি",
+    "slug": "%e0%a6%a7%e0%a6%be%e0%a6%81%e0%a6%a7%e0%a6%be%e0%a6%b0-%e0%a6%9b%e0%a6%ac%e0%a6%bf",
     "description": "",
     "count": 0
   },
@@ -54504,6 +56565,15 @@
     "count": 0
   },
   {
+    "id": 232862,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6504,
+    "name": "নম্বর প্লেট জেনারেটর",
+    "slug": "%e0%a6%a8%e0%a6%ae%e0%a7%8d%e0%a6%ac%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a7%87%e0%a6%9f-%e0%a6%9c%e0%a7%87%e0%a6%a8%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%9f%e0%a6%b0",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 202954,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6189,
@@ -54609,7 +56679,7 @@
     "name": "নাগরিক সেবা",
     "slug": "%e0%a6%a8%e0%a6%be%e0%a6%97%e0%a6%b0%e0%a6%bf%e0%a6%95-%e0%a6%b8%e0%a7%87%e0%a6%ac%e0%a6%be",
     "description": "",
-    "count": 31
+    "count": 32
   },
   {
     "id": 3282,
@@ -54798,7 +56868,7 @@
     "name": "নিউজ পোর্টাল",
     "slug": "%e0%a6%a8%e0%a6%bf%e0%a6%89%e0%a6%9c-%e0%a6%aa%e0%a7%8b%e0%a6%b0%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b2",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 114449,
@@ -55107,6 +57177,15 @@
     "count": 1
   },
   {
+    "id": 232930,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6497,
+    "name": "নোটিশ",
+    "slug": "%e0%a6%a8%e0%a7%8b%e0%a6%9f%e0%a6%bf%e0%a6%b6",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3307,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 434,
@@ -55384,6 +57463,15 @@
     "slug": "%e0%a6%aa%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%95",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 232965,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6516,
+    "name": "পার্টিকল ব্যাকগ্রাউন্ড",
+    "slug": "%e0%a6%aa%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%b2-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%8d%e0%a6%a1",
+    "description": "",
+    "count": 0
   },
   {
     "id": 3330,
@@ -56790,6 +58878,15 @@
     "count": 1
   },
   {
+    "id": 233122,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6507,
+    "name": "প্লেট প্রিভিউ",
+    "slug": "%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a7%87%e0%a6%9f-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%ad%e0%a6%bf%e0%a6%89",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 114603,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5327,
@@ -56871,6 +58968,15 @@
     "count": 1
   },
   {
+    "id": 233129,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6462,
+    "name": "ফটো কার্ড",
+    "slug": "%e0%a6%ab%e0%a6%9f%e0%a7%8b-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3422,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 491,
@@ -56896,6 +59002,15 @@
     "slug": "%e0%a6%ab%e0%a6%a8%e0%a7%87%e0%a6%9f%e0%a6%bf%e0%a6%95",
     "description": "",
     "count": 2
+  },
+  {
+    "id": 233133,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6487,
+    "name": "ফন্ট টুল",
+    "slug": "%e0%a6%ab%e0%a6%a8%e0%a7%8d%e0%a6%9f-%e0%a6%9f%e0%a7%81%e0%a6%b2",
+    "description": "",
+    "count": 0
   },
   {
     "id": 159495,
@@ -57402,6 +59517,15 @@
     "count": 0
   },
   {
+    "id": 233190,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6536,
+    "name": "ফেসবুক পোস্ট",
+    "slug": "%e0%a6%ab%e0%a7%87%e0%a6%b8%e0%a6%ac%e0%a7%81%e0%a6%95-%e0%a6%aa%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 189179,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5894,
@@ -57470,6 +59594,15 @@
     "wordpress_tag_id": 5810,
     "name": "ফোন চুরি",
     "slug": "%e0%a6%ab%e0%a7%8b%e0%a6%a8-%e0%a6%9a%e0%a7%81%e0%a6%b0%e0%a6%bf",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 233199,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6444,
+    "name": "ফোন নম্বর পরিষ্কার",
+    "slug": "%e0%a6%ab%e0%a7%8b%e0%a6%a8-%e0%a6%a8%e0%a6%ae%e0%a7%8d%e0%a6%ac%e0%a6%b0-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%b7%e0%a7%8d%e0%a6%95%e0%a6%be%e0%a6%b0",
     "description": "",
     "count": 0
   },
@@ -57690,6 +59823,15 @@
     "count": 0
   },
   {
+    "id": 233225,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6520,
+    "name": "ফ্রি ওয়েব টুল",
+    "slug": "%e0%a6%ab%e0%a7%8d%e0%a6%b0%e0%a6%bf-%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%ac-%e0%a6%9f%e0%a7%81%e0%a6%b2",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 120246,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 5365,
@@ -57715,6 +59857,24 @@
     "slug": "%e0%a6%ab%e0%a7%8d%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2-gmail",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 233229,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6480,
+    "name": "ফ্রি টুল",
+    "slug": "%e0%a6%ab%e0%a7%8d%e0%a6%b0%e0%a6%bf-%e0%a6%9f%e0%a7%81%e0%a6%b2",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 233230,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6494,
+    "name": "ফ্রি টেমপ্লেট",
+    "slug": "%e0%a6%ab%e0%a7%8d%e0%a6%b0%e0%a6%bf-%e0%a6%9f%e0%a7%87%e0%a6%ae%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a7%87%e0%a6%9f",
+    "description": "",
+    "count": 0
   },
   {
     "id": 3486,
@@ -58158,6 +60318,15 @@
     "count": 1
   },
   {
+    "id": 233279,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6477,
+    "name": "বর্ডার রেডিয়াস",
+    "slug": "%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%be%e0%a6%b0-%e0%a6%b0%e0%a7%87%e0%a6%a1%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b8",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3518,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 533,
@@ -58479,7 +60648,7 @@
     "name": "বাংলাদেশ ব্যাংকে অভিযোগ",
     "slug": "%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%82%e0%a6%95%e0%a7%87-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a7%8b%e0%a6%97",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 3549,
@@ -58498,6 +60667,15 @@
     "slug": "%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%ad%e0%a7%8d%e0%a6%b0%e0%a6%ae%e0%a6%a3-%e0%a6%a1%e0%a6%bf%e0%a6%b0%e0%a7%87%e0%a6%95%e0%a7%8d%e0%a6%9f%e0%a6%b0%e0%a6%bf",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 233340,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6450,
+    "name": "বাংলাদেশ ম্যাপ",
+    "slug": "%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa",
+    "description": "",
+    "count": 0
   },
   {
     "id": 203407,
@@ -58523,6 +60701,15 @@
     "wordpress_tag_id": 6307,
     "name": "বাংলাদেশ সেনাবাহিনী",
     "slug": "%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%b9%e0%a6%bf%e0%a6%a8%e0%a7%80",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 233344,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6445,
+    "name": "বাংলাদেশি মোবাইল নম্বর",
+    "slug": "%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%bf-%e0%a6%ae%e0%a7%8b%e0%a6%ac%e0%a6%be%e0%a6%87%e0%a6%b2-%e0%a6%a8%e0%a6%ae%e0%a7%8d%e0%a6%ac%e0%a6%b0",
     "description": "",
     "count": 0
   },
@@ -58579,6 +60766,15 @@
     "slug": "%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a7%9f",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 233282,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6505,
+    "name": "বাইক নম্বর প্লেট ডিজাইন",
+    "slug": "%e0%a6%ac%e0%a6%be%e0%a6%87%e0%a6%95-%e0%a6%a8%e0%a6%ae%e0%a7%8d%e0%a6%ac%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a7%87%e0%a6%9f-%e0%a6%a1%e0%a6%bf%e0%a6%9c%e0%a6%be%e0%a6%87%e0%a6%a8",
+    "description": "",
+    "count": 0
   },
   {
     "id": 203354,
@@ -58893,7 +61089,7 @@
     "name": "বিকাশ নগদ অভিযোগ",
     "slug": "%e0%a6%ac%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%b6-%e0%a6%a8%e0%a6%97%e0%a6%a6-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a7%8b%e0%a6%97",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 114767,
@@ -59236,6 +61432,15 @@
     "slug": "%e0%a6%ac%e0%a6%bf%e0%a6%ac%e0%a6%bf%e0%a6%a7",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 233403,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6441,
+    "name": "বিভাগ জেলা উপজেলা",
+    "slug": "%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97-%e0%a6%9c%e0%a7%87%e0%a6%b2%e0%a6%be-%e0%a6%89%e0%a6%aa%e0%a6%9c%e0%a7%87%e0%a6%b2%e0%a6%be",
+    "description": "",
+    "count": 0
   },
   {
     "id": 203467,
@@ -59748,7 +61953,7 @@
     "name": "ব্যাংক অভিযোগ হটলাইন ১৬২৩৬",
     "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%82%e0%a6%95-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a7%8b%e0%a6%97-%e0%a6%b9%e0%a6%9f%e0%a6%b2%e0%a6%be%e0%a6%87%e0%a6%a8-%e0%a7%a7%e0%a7%ac%e0%a7%a8",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 189409,
@@ -59766,7 +61971,7 @@
     "name": "ব্যাংক অ্যাকাউন্ট সমস্যা",
     "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%82%e0%a6%95-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%8d%e0%a6%9f-%e0%a6%b8%e0%a6%ae%e0%a6%b8%e0%a7%8d%e0%a6%af%e0%a6%be",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 189411,
@@ -59913,6 +62118,24 @@
     "count": 30
   },
   {
+    "id": 233479,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6529,
+    "name": "ব্রাউজার গেম",
+    "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%b0-%e0%a6%97%e0%a7%87%e0%a6%ae",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 233480,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6501,
+    "name": "ব্রাউজার টুল",
+    "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%b0-%e0%a6%9f%e0%a7%81%e0%a6%b2",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 196265,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6033,
@@ -59954,6 +62177,15 @@
     "wordpress_tag_id": 5983,
     "name": "ব্রেক-ইভেন",
     "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%95-%e0%a6%87%e0%a6%ad%e0%a7%87%e0%a6%a8",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 233486,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6496,
+    "name": "ব্রেকিং নিউজ",
+    "slug": "%e0%a6%ac%e0%a7%8d%e0%a6%b0%e0%a7%87%e0%a6%95%e0%a6%bf%e0%a6%82-%e0%a6%a8%e0%a6%bf%e0%a6%89%e0%a6%9c",
     "description": "",
     "count": 0
   },
@@ -61794,6 +64026,15 @@
     "count": 1
   },
   {
+    "id": 233691,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6508,
+    "name": "মোটরসাইকেল প্লেট",
+    "slug": "%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2-%e0%a6%aa%e0%a7%8d%e0%a6%b2%e0%a7%87%e0%a6%9f",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 203748,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6245,
@@ -61872,7 +64113,7 @@
     "name": "মোবাইল ব্যাংকিং অভিযোগ",
     "slug": "%e0%a6%ae%e0%a7%8b%e0%a6%ac%e0%a6%be%e0%a6%87%e0%a6%b2-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%82%e0%a6%95%e0%a6%bf%e0%a6%82-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a7%8b%e0%a6%97",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 109539,
@@ -62440,6 +64681,15 @@
     "slug": "%e0%a6%b0%e0%a6%be%e0%a6%a8%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%9c%e0%a6%a1%e0%a7%87%e0%a6%9f",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 233764,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6534,
+    "name": "রামানুজন",
+    "slug": "%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%81%e0%a6%9c%e0%a6%a8",
+    "description": "",
+    "count": 0
   },
   {
     "id": 3758,
@@ -63666,6 +65916,24 @@
     "count": 1
   },
   {
+    "id": 233901,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6512,
+    "name": "লোকাল সার্ভার",
+    "slug": "%e0%a6%b2%e0%a7%8b%e0%a6%95%e0%a6%be%e0%a6%b2-%e0%a6%b8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%ad%e0%a6%be%e0%a6%b0",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 233902,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6488,
+    "name": "লোগো ডিজাইন",
+    "slug": "%e0%a6%b2%e0%a7%8b%e0%a6%97%e0%a7%8b-%e0%a6%a1%e0%a6%bf%e0%a6%9c%e0%a6%be%e0%a6%87%e0%a6%a8",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3864,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 701,
@@ -64062,6 +66330,15 @@
     "count": 1
   },
   {
+    "id": 233949,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6528,
+    "name": "সংখ্যার খেলা",
+    "slug": "%e0%a6%b8%e0%a6%82%e0%a6%96%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0-%e0%a6%96%e0%a7%87%e0%a6%b2%e0%a6%be",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3896,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 713,
@@ -64078,6 +66355,15 @@
     "slug": "%e0%a6%b8%e0%a6%82%e0%a6%ac%e0%a6%be%e0%a6%a6-%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%b0",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 233973,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6498,
+    "name": "সংবাদ পোর্টাল",
+    "slug": "%e0%a6%b8%e0%a6%82%e0%a6%ac%e0%a6%be%e0%a6%a6-%e0%a6%aa%e0%a7%8b%e0%a6%b0%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b2",
+    "description": "",
+    "count": 0
   },
   {
     "id": 3910,
@@ -64240,6 +66526,15 @@
     "slug": "%e0%a6%b8%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%b6%e0%a7%8d%e0%a6%9a%e0%a6%b0%e0%a7%8d%e0%a6%af",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 233963,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6514,
+    "name": "সফটওয়্যার তালিকা",
+    "slug": "%e0%a6%b8%e0%a6%ab%e0%a6%9f%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0-%e0%a6%a4%e0%a6%be%e0%a6%b2%e0%a6%bf%e0%a6%95%e0%a6%be",
+    "description": "",
+    "count": 0
   },
   {
     "id": 189835,
@@ -65070,6 +67365,24 @@
     "count": 2
   },
   {
+    "id": 234065,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6478,
+    "name": "সিএসএস জেনারেটর",
+    "slug": "%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%b8%e0%a6%8f%e0%a6%b8-%e0%a6%9c%e0%a7%87%e0%a6%a8%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%9f%e0%a6%b0",
+    "description": "",
+    "count": 0
+  },
+  {
+    "id": 234066,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6476,
+    "name": "সিএসএস ব্লব",
+    "slug": "%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%b8%e0%a6%8f%e0%a6%b8-%e0%a6%ac%e0%a7%8d%e0%a6%b2%e0%a6%ac",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3944,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 3512,
@@ -65412,6 +67725,15 @@
     "count": 1
   },
   {
+    "id": 234105,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6547,
+    "name": "সীরাত",
+    "slug": "%e0%a6%b8%e0%a7%80%e0%a6%b0%e0%a6%be%e0%a6%a4",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 3969,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 3777,
@@ -65446,6 +67768,15 @@
     "slug": "%e0%a6%b8%e0%a7%81%e0%a6%97%e0%a6%be%e0%a6%b0-%e0%a6%b8%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%95",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 234110,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6525,
+    "name": "সুডোকু",
+    "slug": "%e0%a6%b8%e0%a7%81%e0%a6%a1%e0%a7%8b%e0%a6%95%e0%a7%81",
+    "description": "",
+    "count": 0
   },
   {
     "id": 3972,
@@ -66591,6 +68922,15 @@
     "count": 1
   },
   {
+    "id": 234235,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6542,
+    "name": "হাদিস",
+    "slug": "%e0%a6%b9%e0%a6%be%e0%a6%a6%e0%a6%bf%e0%a6%b8",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 204275,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 6211,
@@ -66744,6 +69084,15 @@
     "count": 0
   },
   {
+    "id": 234253,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6549,
+    "name": "হিজরি তারিখ",
+    "slug": "%e0%a6%b9%e0%a6%bf%e0%a6%9c%e0%a6%b0%e0%a6%bf-%e0%a6%a4%e0%a6%be%e0%a6%b0%e0%a6%bf%e0%a6%96",
+    "description": "",
+    "count": 0
+  },
+  {
     "id": 4055,
     "source": "shamokaldarpon",
     "wordpress_tag_id": 777,
@@ -66769,6 +69118,15 @@
     "slug": "%e0%a6%b9%e0%a6%bf%e0%a6%a1%e0%a7%87%e0%a6%a8-%e0%a6%b9%e0%a6%be%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be%e0%a6%b0",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 234257,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6518,
+    "name": "হিরো সেকশন ডিজাইন",
+    "slug": "%e0%a6%b9%e0%a6%bf%e0%a6%b0%e0%a7%8b-%e0%a6%b8%e0%a7%87%e0%a6%95%e0%a6%b6%e0%a6%a8-%e0%a6%a1%e0%a6%bf%e0%a6%9c%e0%a6%be%e0%a6%87%e0%a6%a8",
+    "description": "",
+    "count": 0
   },
   {
     "id": 58021,
@@ -67254,7 +69612,7 @@
     "name": "৬ স্টাইলের শপ গ্রিড WordPress",
     "slug": "%e0%a7%ac-%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%87%e0%a6%b2%e0%a7%87%e0%a6%b0-%e0%a6%b6%e0%a6%aa-%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%a1-wordpress",
     "description": "",
-    "count": 0
+    "count": 1
   },
   {
     "id": 406,
@@ -67282,6 +69640,15 @@
     "slug": "%e0%a7%ad%e0%a6%aa%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%ab",
     "description": "",
     "count": 1
+  },
+  {
+    "id": 228641,
+    "source": "shamokaldarpon",
+    "wordpress_tag_id": 6452,
+    "name": "৮ বিভাগ",
+    "slug": "%e0%a7%ae-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97",
+    "description": "",
+    "count": 0
   },
   {
     "id": 184972,

@@ -1,5 +1,116 @@
 [
   {
+    "archive_id": "royaltechbd-4679",
+    "title": "Create Interactive Vertical & Horizontal Chart.js Bar Charts with Royal Bar Chart for Elementor",
+    "slug": "royalchartbar-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-26T09:25:20",
+    "year": "2026",
+    "excerpt": "Uploading static PNG screenshots of Excel charts onto a modern WordPress landing page looks dated immediately: text blurs on Retina displays, axes overflow on smartphones, and readers cannot hover bars to inspect exact values between competing series. In Part 31 of our widget series, we introduce Bar Chart (RoyalChartBar)—a Free data-visualization widget in Royal Addons […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Bar Chart Elementor",
+      "Chart.js WordPress Widget",
+      "Horizontal Bar Graph Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-chart-bar.jpg",
+    "original_url": "https://www.royaltechbd.com/royalchartbar-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalchartbar-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6592",
+    "title": "Elementor-এ সেকশন হেডিংসহ ৬ স্টাইলের WooCommerce প্রোডাক্ট গ্রিড তৈরি করুন Royal Products Grid দিয়ে",
+    "slug": "royalwooproductsgrid-widget-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-26T09:13:25",
+    "year": "2026",
+    "excerpt": "ধরুন, আপনার একটি WooCommerce ই-কমার্স ওয়েবসাইট রয়েছে এবং সেখানে হোমপেজ বা অফার পেজের জন্য নতুন আসা পণ্যগুলোর একটি আকর্ষণীয় সারি দেখাতে চান। সাধারণত WordPress ও WooCommerce-এর ডিফল্ট [products] শর্টকোড ব্যবহার করলে প্রায় সব দোকানের মতোই একঘেয়ে ও বাঁধাধরা ডিজাইন চলে আসে। তার ওপর আলাদা করে সেকশন শিরোনাম বসানো আর পণ্যের গ্রিডকে একসাথে সুন্দরভাবে মিলিয়ে সাজানো […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "৬ স্টাইলের শপ গ্রিড WordPress",
+      "Royal Addons",
+      "WooCommerce প্রোডাক্ট গ্রিড Elementor",
+      "ক্যাটাগরি ফিল্টার্ড প্রোডাক্ট গ্রিড"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-woo-products-grid.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalwooproductsgrid-widget-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalwooproductsgrid-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7585",
+    "title": "Royal News Pilot: ওয়ার্ডপ্রেসে AI দিয়ে সংবাদ সংগ্রহ ও প্রকাশের প্লাগইন",
+    "slug": "royal-news-pilot-wordpress-ai-news-automation",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-25T13:00:00",
+    "year": "2026",
+    "excerpt": "Royal News Pilot ওয়ার্ডপ্রেস প্লাগইনে RSS, Google News ও Sitemap থেকে খবর এনে একই খবর বাদ দিয়ে ২১টি AI প্রোভাইডার দিয়ে বাংলা বা ইংরেজিতে লেখা তৈরি হয়, যাচাই শেষে প্রকাশ ও Facebook পেজে পোস্ট হয়।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "AI",
+      "অটোমেশন",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "RSS",
+      "অটোমেশন",
+      "WordPress প্লাগইন",
+      "AI সংবাদ",
+      "Facebook অটো পোস্ট",
+      "Google News",
+      "Royal News Pilot",
+      "নিউজ পোর্টাল"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-news-pilot-wordpress-ai-news-automation.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-news-pilot-wordpress-ai-news-automation/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-news-pilot-wordpress-ai-news-automation.md"
+  },
+  {
+    "archive_id": "royaltechbd-5390",
+    "title": "Royal News Pilot: WordPress AI News Automation Plugin for News Portals",
+    "slug": "royal-news-pilot-wordpress-ai-news-automation-plugin",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-25T13:00:00",
+    "year": "2026",
+    "excerpt": "Royal News Pilot collects news from RSS, Google News and sitemaps, clusters duplicate stories, rewrites them with 21 AI providers in Bangla or English, and publishes to WordPress and your Facebook Page under editor control.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "AI Rewrite",
+      "Facebook Auto Post",
+      "Google News",
+      "News Automation",
+      "News Portal",
+      "Royal News Pilot",
+      "RSS",
+      "WordPress AI Plugin"
+    ],
+    "featured_image": "media/royaltechbd/royal-news-pilot-wordpress-ai-news-automation-plugin.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-news-pilot-wordpress-ai-news-automation-plugin/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-news-pilot-wordpress-ai-news-automation-plugin.md"
+  },
+  {
     "archive_id": "shamokaldarpon-6590",
     "title": "Royal Products Category: Elementor-এ WooCommerce ক্যাটাগরি সাজানোর সহজ সমাধান",
     "slug": "royalwoocategory-widget-elementor",
@@ -5847,13 +5958,13 @@
     "language": "en",
     "published_at": "2025-05-05T20:13:39",
     "year": "2025",
-    "excerpt": "",
+    "excerpt": "Clippy and the CSS clip-path Maker let you shape images and boxes with polygon, circle, ellipse and inset clip-paths in the browser and copy the ready CSS.",
     "author": "S M Mehdi Akram",
     "categories": [
       "Tools"
     ],
     "tags": [],
-    "featured_image": "",
+    "featured_image": "media/royaltechbd/clippy-css-clip-path-maker.jpg",
     "original_url": "https://www.royaltechbd.com/clippy-css-clip-path-maker/",
     "markdown_path": "articles/royaltechbd/english/2025/clippy-css-clip-path-maker.md"
   },
@@ -5866,13 +5977,13 @@
     "language": "en",
     "published_at": "2025-05-05T20:12:53",
     "year": "2025",
-    "excerpt": "",
+    "excerpt": "Google Font to SVG Path converts text in a chosen Google font, or your own uploaded font, into downloadable SVG and DXF outlines in the browser.",
     "author": "S M Mehdi Akram",
     "categories": [
       "Tools"
     ],
     "tags": [],
-    "featured_image": "",
+    "featured_image": "media/royaltechbd/google-font-to-svg-path.jpg",
     "original_url": "https://www.royaltechbd.com/google-font-to-svg-path/",
     "markdown_path": "articles/royaltechbd/english/2025/google-font-to-svg-path.md"
   },
