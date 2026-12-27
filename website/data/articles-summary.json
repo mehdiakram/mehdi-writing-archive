@@ -1,5 +1,86 @@
 [
   {
+    "archive_id": "shamokaldarpon-6594",
+    "title": "Royal Products Single: Elementor-এ সিঙ্গেল WooCommerce প্রোডাক্ট কার্ড তৈরির সহজ সমাধান",
+    "slug": "royalwooproductsingle-widget-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-27T09:56:36",
+    "year": "2026",
+    "excerpt": "ল্যান্ডিং পেজ, গিফট গাইড বা নতুন প্রোডাক্ট লঞ্চের পেজে অনেক সময় পুরো স্টোরের বদলে মাত্র একটি মূল প্রোডাক্ট আলাদাভাবে তুলে ধরার দরকার হয়। কিন্তু WordPress ও WooCommerce-এর সাধারণ শর্টকোড বা ডিফল্ট প্রোডাক্ট গ্রিড ব্যবহার করলে সেই স্বাধীনতা পাওয়া যায় না। ডিফল্ট শর্টকোডে ডিজাইন কাস্টমাইজেশনের সুযোগ খুব সীমিত থাকে, আর ক্যাটালগ গ্রিড বসালে পেজ অযথা ভারী […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "ওয়ার্ডপ্রেস",
+      "Elementor Products Single Widget",
+      "Royal Addons for Elementor",
+      "WooCommerce সিঙ্গেল প্রোডাক্ট",
+      "সেলস পেজ প্রোডাক্ট কার্ড"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-woo-product-single.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalwooproductsingle-widget-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalwooproductsingle-widget-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4681",
+    "title": "Build a Filterable 5-Style Work Showcase with Royal Portfolio for Elementor",
+    "slug": "royalportfolio-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-27T09:13:56",
+    "year": "2026",
+    "excerpt": "Designers, agencies, and photographers frequently want a clean, manually curated project showcase with clickable category tabs—without creating dozens of unused custom post types just to arrange six to twelve featured client projects in a responsive filterable grid. In Part 32 of our widget series, we showcase Portfolio (RoyalPortfolio)—a Free curated showcase widget inside Royal Addons […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Agency Showcase Elementor",
+      "Filterable Project Grid WordPress",
+      "Portfolio Widget Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-portfolio.jpg",
+    "original_url": "https://www.royaltechbd.com/royalportfolio-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalportfolio-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7593",
+    "title": "Royal Client Management: ওয়ার্ডপ্রেসেই ক্লায়েন্ট, ইনভয়েস আর হিসাব রাখার CRM প্লাগইন",
+    "slug": "royal-client-management-wordpress-crm-invoicing",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-26T13:00:00",
+    "year": "2026",
+    "excerpt": "Royal Client Management দিয়ে ওয়ার্ডপ্রেস ড্যাশবোর্ডেই ক্লায়েন্ট, প্রজেক্ট, PDF ইনভয়েস, পেমেন্ট, খরচ আর লাভের হিসাব রাখা যায়। দাম, ফিচার আর অর্ডারের নিয়ম জানুন।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "PDF ইনভয়েস",
+      "Royal Client Management",
+      "WordPress CRM",
+      "ইনভয়েস প্লাগইন",
+      "এজেন্সি সফটওয়্যার",
+      "ওয়ার্ডপ্রেস CRM প্লাগইন",
+      "ক্লায়েন্ট ম্যানেজমেন্ট",
+      "ফ্রিল্যান্সার হিসাব",
+      "বাংলা CRM"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-client-management-wordpress-crm-invoicing.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-client-management-wordpress-crm-invoicing/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-client-management-wordpress-crm-invoicing.md"
+  },
+  {
     "archive_id": "royaltechbd-4679",
     "title": "Create Interactive Vertical & Horizontal Chart.js Bar Charts with Royal Bar Chart for Elementor",
     "slug": "royalchartbar-widget-elementor",
