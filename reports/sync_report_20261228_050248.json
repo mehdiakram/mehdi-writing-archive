@@ -1,0 +1,30 @@
+[
+  {
+    "source_key": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "mode": "incremental",
+    "status": "success",
+    "posts_created": 1,
+    "posts_updated": 0,
+    "posts_unchanged": 6,
+    "media_downloaded": 7,
+    "errors_count": 0,
+    "error_details": [],
+    "started_at": "2026-12-28T04:59:45.143910+00:00",
+    "finished_at": "2026-12-28T05:01:09.201667+00:00"
+  },
+  {
+    "source_key": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "mode": "incremental",
+    "status": "success",
+    "posts_created": 2,
+    "posts_updated": 0,
+    "posts_unchanged": 4,
+    "media_downloaded": 6,
+    "errors_count": 0,
+    "error_details": [],
+    "started_at": "2026-12-28T05:01:09.206872+00:00",
+    "finished_at": "2026-12-28T05:02:47.457063+00:00"
+  }
+]
