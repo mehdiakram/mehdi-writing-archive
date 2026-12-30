@@ -1,5 +1,91 @@
 [
   {
+    "archive_id": "royaltechbd-4687",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4687,
+    "title": "Design 11-Style Program, Branch, Metric & Checklist Cards with Royal Preview Card for Elementor",
+    "slug": "royalpreviewcard-widget-elementor",
+    "language": "en",
+    "excerpt": "Building different card types across a WordPress site—pricing boxes, service checklist cards, process step cards, office HQ cards, glow-ring contact cards, and KPI stat blocks—usually means installing separate card widgets or maintaining inconsistent container styles from page to page. In Part 35 of our widget series, we cover Preview Card (RoyalPreviewCard)—a Free, multi-purpose showcase card […]",
+    "published_at": "2026-12-30T09:05:07",
+    "modified_at": "2026-12-30T09:05:07",
+    "original_url": "https://www.royaltechbd.com/royalpreviewcard-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Checklist Metric Card Elementor",
+      "Multi-Style Info Card WordPress",
+      "Preview Card Elementor",
+      "Royal Addons"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-preview-card.jpg",
+    "markdown_path": "articles/royaltechbd/english/2026/royalpreviewcard-widget-elementor.md",
+    "content_hash": "0bf5e24ea14fdfb10d8b5eb9f3eef92b08a7272ddbe7a345403d37d43140529c"
+  },
+  {
+    "archive_id": "shamokaldarpon-6600",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6600,
+    "title": "Elementor ওয়েবসাইটে লাইভ Facebook পেজ ফিড যুক্ত করুন Royal Facebook Feed দিয়ে",
+    "slug": "royalsocialfacebookfeed-widget-elementor",
+    "language": "bn",
+    "excerpt": "অনেকেই নিজেদের প্রতিষ্ঠানের নিয়মিত ঘোষণা, ইভেন্টের ছবি আর কমিউনিটি আপডেট ওয়েবসাইটে দেখানোর জন্য আলাদা থার্ড-পার্টি প্লাগইন ইনস্টল করেন অথবা কাস্টম কোডিং ও iframe এমবেডের সাহায্য নেন। কিন্তু বাড়তি প্লাগইন যোগ করলে ওয়েবসাইট অযথা ভারী হয়ে যায় এবং পেজ লোড হতে সময় বেশি লাগে। অন্যদিকে Facebook-এর ডিফল্ট iframe বক্স দেখতেও বেশ চাপা লাগে, যা Elementor-এর আধুনিক […]",
+    "published_at": "2026-12-30T09:03:01",
+    "modified_at": "2026-12-30T09:03:01",
+    "original_url": "https://www.shamokaldarpon.com/royalsocialfacebookfeed-widget-elementor/",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Elementor Facebook Feed Widget",
+      "Facebook Feed Elementor",
+      "Royal Addons",
+      "WordPress Facebook Feed"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-social-facebook-feed.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalsocialfacebookfeed-widget-elementor.md",
+    "content_hash": "21ef58fddc7241cb97af9c83475048de364f0a697e01b4a2735cf74e80ba8fa8"
+  },
+  {
+    "archive_id": "shamokaldarpon-7591",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 7591,
+    "title": "Royal Carrybee: WooCommerce অর্ডার থেকে সরাসরি Carrybee কুরিয়ারে পার্সেল পাঠানোর প্লাগইন",
+    "slug": "royal-carrybee-woocommerce-courier-shipping",
+    "language": "bn",
+    "excerpt": "Royal Carrybee প্লাগইন দিয়ে WooCommerce অর্ডার থেকে সরাসরি Carrybee কুরিয়ারে পার্সেল তৈরি, এক ক্লিকে বা বাল্ক ডিসপ্যাচ আর অর্ডার নোটে ডেলিভারির স্ট্যাটাস পাওয়া যায়। ফ্রি ডাউনলোড, লাইফটাইম লাইসেন্স ৩,০০০ টাকা।",
+    "published_at": "2026-12-29T13:00:00",
+    "modified_at": "2026-12-29T13:00:00",
+    "original_url": "https://www.shamokaldarpon.com/royal-carrybee-woocommerce-courier-shipping/",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Carrybee",
+      "Royal Carrybee",
+      "WooCommerce কুরিয়ার",
+      "WooCommerce শিপিং",
+      "অনলাইন দোকান",
+      "ওয়ার্ডপ্রেস প্লাগইন",
+      "কুরিয়ার প্লাগইন",
+      "পার্সেল ট্র্যাকিং",
+      "বাংলাদেশ ই-কমার্স",
+      "বাল্ক ডিসপ্যাচ"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-carrybee-woocommerce-courier-shipping.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-carrybee-woocommerce-courier-shipping.md",
+    "content_hash": "86993bac449dfb08d51f0f80f1391ca95adbfeac3c2728f6dbbbe695252a29a8"
+  },
+  {
     "archive_id": "royaltechbd-4685",
     "source": "royaltechbd",
     "source_name": "Royal Technologies",
