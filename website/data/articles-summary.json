@@ -1,5 +1,116 @@
 [
   {
+    "archive_id": "shamokaldarpon-6602",
+    "title": "Elementor ওয়েবসাইটে লাইভ, আজকের ও মোট ভিজিটর কাউন্টার দেখান Royal Visitors Stats দিয়ে",
+    "slug": "royalvisitorsstats-widget-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-31T09:44:52",
+    "year": "2026",
+    "excerpt": "নতুন ভিজিটর যখন কোনো নিউজ পোর্টাল, কমিউনিটি ফোরাম বা ইভেন্ট পেজে ঢোকেন, তখন তারা প্রায়ই বুঝতে চান সাইটটিতে এই মুহূর্তে কতজন পাঠক সক্রিয় আছেন বা নিয়মিত কত মানুষ ভিজিট করেন। এই সক্রিয়তার স্পষ্ট ধারণা না পেলে ভিজিটরদের আস্থা তৈরি হতে সময় লাগে, যার ফলে সাইটের এনগেজমেন্ট বা কনভার্সন অনেক সময় থমকে যায়। অন্যদিকে, ফুটার বা […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Active Users Stats WordPress",
+      "Live Visitor Counter Elementor",
+      "Royal Addons",
+      "Total Hit Counter Elementor"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-visitors-stats.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalvisitorsstats-widget-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royalvisitorsstats-widget-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4689",
+    "title": "Add a Smart Progress Ring, Frosted Glass & Rocket Animation with Royal Scroll To Top for Elementor",
+    "slug": "royalscrolltotop-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-31T09:39:05",
+    "year": "2026",
+    "excerpt": "On long articles, documentation portals, and store category pages, visitors shouldn’t have to flick their scroll wheel endlessly to reach your top navigation or filters. At the same time, basic floating arrow squares often clutter mobile screens and stay frozen in the way when readers pause. In Part 36 of our widget series, we examine […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Back To Top Button Elementor",
+      "Scroll Progress Ring WordPress",
+      "Scroll To Top Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-scroll-to-top.jpg",
+    "original_url": "https://www.royaltechbd.com/royalscrolltotop-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2026/royalscrolltotop-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7595",
+    "title": "Royal Doctors Serial: ডাক্তারের চেম্বারের সিরিয়াল রাখার ফ্রি ওয়ার্ডপ্রেস প্লাগইন",
+    "slug": "royal-doctor-serial-wordpress-appointment",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2026-12-30T13:00:00",
+    "year": "2026",
+    "excerpt": "Royal Doctors Serial দিয়ে ডাক্তারের চেম্বার ও ক্লিনিকের প্রতিদিনের সিরিয়াল নম্বর আর রোগীর ক্রম ওয়ার্ডপ্রেসেই রাখুন। সম্পূর্ণ ফ্রি প্লাগইন, ডাউনলোড ও ইনস্টলের নিয়মসহ।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "ফ্রি ওয়ার্ডপ্রেস প্লাগইন",
+      "Royal Doctors Serial",
+      "WordPress appointment",
+      "অ্যাপয়েন্টমেন্ট প্লাগইন",
+      "ক্লিনিক সফটওয়্যার",
+      "চেম্বার সিরিয়াল",
+      "ডাক্তার সিরিয়াল",
+      "রোগীর সিরিয়াল",
+      "হাসপাতাল সিরিয়াল"
+    ],
+    "featured_image": "media/shamokaldarpon/royal-doctor-serial-wordpress-appointment.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royal-doctor-serial-wordpress-appointment/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2026/royal-doctor-serial-wordpress-appointment.md"
+  },
+  {
+    "archive_id": "royaltechbd-5392",
+    "title": "Royal Doctors Serial: Free WordPress Plugin for Doctor Appointment Serials and Patient Queues",
+    "slug": "royal-doctor-serial-wordpress-appointment-plugin",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2026-12-30T13:00:00",
+    "year": "2026",
+    "excerpt": "Royal Doctors Serial is a free WordPress plugin by Royal Technologies for managing doctor appointment serials and patient queues in chambers, clinics and diagnostic centers.",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Wordpress"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "Free WordPress Plugin",
+      "Clinic Management",
+      "Doctor Chamber",
+      "Doctor Serial",
+      "Healthcare Plugin",
+      "Hospital WordPress",
+      "Patient Queue",
+      "Royal Doctors Serial",
+      "WordPress Appointment Plugin"
+    ],
+    "featured_image": "media/royaltechbd/royal-doctor-serial-wordpress-appointment-plugin.jpg",
+    "original_url": "https://www.royaltechbd.com/royal-doctor-serial-wordpress-appointment-plugin/",
+    "markdown_path": "articles/royaltechbd/english/2026/royal-doctor-serial-wordpress-appointment-plugin.md"
+  },
+  {
     "archive_id": "royaltechbd-4687",
     "title": "Design 11-Style Program, Branch, Metric & Checklist Cards with Royal Preview Card for Elementor",
     "slug": "royalpreviewcard-widget-elementor",
