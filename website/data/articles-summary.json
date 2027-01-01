@@ -1,5 +1,55 @@
 [
   {
+    "archive_id": "royaltechbd-4691",
+    "title": "Trigger Exit-Intent, Scroll & Cookie-Controlled Elementor Popups with Royal Modal Popup",
+    "slug": "royalmodalpopup-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2027-01-01T09:49:35",
+    "year": "2027",
+    "excerpt": "Promotions, newsletter signups, age confirmations, and video previews convert best when they appear at the exact moment of visitor intent—not repeatedly on every reload until users bounce in frustration. Yet standalone popup plugins often lock scroll triggers, cookie schedules, or Elementor template embedding behind bulky third-party dashboards. In Part 37 of our widget series, we […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "Exit Intent Popup WordPress",
+      "Modal Popup Elementor",
+      "Scroll Depth Popup Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-popup.jpg",
+    "original_url": "https://www.royaltechbd.com/royalmodalpopup-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2027/royalmodalpopup-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-6604",
+    "title": "Elementor ওয়েবসাইটে সরাসরি অ্যাপয়েন্টমেন্ট ক্যালেন্ডার যুক্ত করুন Royal Calendly দিয়ে",
+    "slug": "royalcalendly-widget-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2027-01-01T09:47:42",
+    "year": "2027",
+    "excerpt": "ধরুন আপনার একটি কনসালটেন্সি, এজেন্সি বা সার্ভিস ভিত্তিক ওয়েবসাইট রয়েছে। ভিজিটররা আপনার কাজ দেখে কথা বলার আগ্রহ দেখালেন, কিন্তু মিটিংয়ের সময় ঠিক করার লিংকে ক্লিক করতেই তারা ওয়েবসাইট ছেড়ে বাইরে চলে গেলেন। এভাবে অন্য কোনো সাইটে পাঠালে অনেক সম্ভাব্য ক্লায়েন্ট সময় বেছে নেওয়ার আগেই আগ্রহ হারিয়ে ফেলেন। আবার অনেকেই এই ঝামেলা এড়াতে ওয়েবসাইটে সরাসরি Calendly-র […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "Booking Scheduler Widget WordPress",
+      "Calendly Embed Elementor",
+      "Consultation Calendar Elementor",
+      "Royal Addons"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-calendly.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalcalendly-widget-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2027/royalcalendly-widget-elementor.md"
+  },
+  {
     "archive_id": "shamokaldarpon-6602",
     "title": "Elementor ওয়েবসাইটে লাইভ, আজকের ও মোট ভিজিটর কাউন্টার দেখান Royal Visitors Stats দিয়ে",
     "slug": "royalvisitorsstats-widget-elementor",
