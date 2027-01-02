@@ -6,7 +6,7 @@
     "name": "Business",
     "slug": "business",
     "description": "",
-    "count": 9
+    "count": 11
   },
   {
     "id": 2,
@@ -60,7 +60,7 @@
     "name": "Online",
     "slug": "online",
     "description": "",
-    "count": 12
+    "count": 13
   },
   {
     "id": 8,
@@ -69,7 +69,7 @@
     "name": "Our Plugins",
     "slug": "our-plugins",
     "description": "",
-    "count": 74
+    "count": 75
   },
   {
     "id": 9,
@@ -78,7 +78,7 @@
     "name": "Royal Addons for Elementor",
     "slug": "royal-addons-for-elementor",
     "description": "",
-    "count": 47
+    "count": 48
   },
   {
     "id": 10,
@@ -159,7 +159,7 @@
     "name": "অটোমেশন",
     "slug": "automation",
     "description": "",
-    "count": 5
+    "count": 6
   },
   {
     "id": 19,
@@ -213,7 +213,7 @@
     "name": "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
     "slug": "web-design-and-development",
     "description": "",
-    "count": 51
+    "count": 53
   },
   {
     "id": 24,
@@ -222,7 +222,7 @@
     "name": "ওয়ার্ডপ্রেস",
     "slug": "wordpress",
     "description": "",
-    "count": 85
+    "count": 86
   },
   {
     "id": 26,
@@ -249,7 +249,7 @@
     "name": "কম্পিউটার ও প্রযুক্তি",
     "slug": "computer-technology",
     "description": "",
-    "count": 163
+    "count": 164
   },
   {
     "id": 29,
@@ -267,7 +267,7 @@
     "name": "টিপস এন্ড ট্রিকস",
     "slug": "tips-and-tricks",
     "description": "",
-    "count": 390
+    "count": 391
   },
   {
     "id": 31,

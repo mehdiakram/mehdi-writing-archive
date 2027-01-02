@@ -1,5 +1,85 @@
 [
   {
+    "archive_id": "shamokaldarpon-6606",
+    "title": "Royal Contact Form 7: Elementor-এ কন্টাক্ট ফর্ম ডিজাইন ও রিডাইরেক্টের সহজ সমাধান",
+    "slug": "royalcontactform7-widget-elementor",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2027-01-02T09:42:40",
+    "year": "2027",
+    "excerpt": "WordPress ওয়েবসাইটে যোগাযোগ বা লিড সংগ্রহের ফর্ম তৈরির জন্য Contact Form 7 এখনো বেশ জনপ্রিয় ও নির্ভরযোগ্য একটি প্লাগইন। তবে ডিফল্ট অবস্থায় এই ফর্ম সাইটে বসালে সেটি থিমের সাধারণ, সাদামাটা ডিজাইন ধরে নেয় এবং দেখতে খুব একটা আকর্ষণীয় হয় না। তাছাড়া ডিফল্ট ফর্ম সাবমিট করার পর ভিজিটরকে আলাদা কোনো থ্যাংক ইউ পেজে পাঠানোর সরাসরি অপশনও […]",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়ার্ডপ্রেস",
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট"
+    ],
+    "tags": [
+      "CF7 থ্যাংক ইউ পেজ রিডাইরেক্ট",
+      "Contact Form 7 স্টাইলার",
+      "Elementor ফর্ম ডিজাইন",
+      "Royal Addons",
+      "ওয়ার্ডপ্রেস ফর্ম"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-contact-form7.jpg",
+    "original_url": "https://www.shamokaldarpon.com/royalcontactform7-widget-elementor/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2027/royalcontactform7-widget-elementor.md"
+  },
+  {
+    "archive_id": "royaltechbd-4693",
+    "title": "Build Interactive 3D Mouse Parallax Photo Layouts with Royal Image Collage for Elementor",
+    "slug": "royalimagecollage-widget-elementor",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "language": "en",
+    "published_at": "2027-01-02T09:16:08",
+    "year": "2027",
+    "excerpt": "Side-by-side square image grids rarely capture editorial depth or modern studio polish. Creating overlapping multi-photo compositions where foreground photos subtly float at different parallax speeds when a visitor moves their cursor normally requires custom JavaScript libraries and delicate absolute positioning CSS. In Part 38 of our widget series, we highlight Image Collage (RoyalImageCollage)—a Free visual […]",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "Royal Addons",
+      "3D Parallax Photos WordPress",
+      "Image Collage Elementor",
+      "Overlapping Image Mosaic Elementor"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-image-collage.jpg",
+    "original_url": "https://www.royaltechbd.com/royalimagecollage-widget-elementor/",
+    "markdown_path": "articles/royaltechbd/english/2027/royalimagecollage-widget-elementor.md"
+  },
+  {
+    "archive_id": "shamokaldarpon-7604",
+    "title": "Number Cleaner Pro: WhatsApp ও SMS পাঠানোর আগে বাংলাদেশি নম্বর পরিষ্কার করুন",
+    "slug": "number-cleaner-pro-bangladesh-phone-number",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "language": "bn",
+    "published_at": "2027-01-01T13:00:00",
+    "year": "2027",
+    "excerpt": "+880, স্পেস ও ড্যাশ মেশানো নম্বরের তালিকা Number Cleaner Pro দিয়ে এক ফরম্যাটে সাজিয়ে ডুপ্লিকেট বাদ দিন। ব্রাউজারেই চলে, লগইন লাগে না।",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "অটোমেশন",
+      "কম্পিউটার ও প্রযুক্তি",
+      "টিপস এন্ড ট্রিকস"
+    ],
+    "tags": [
+      "Royal Technologies",
+      "Number Cleaner Pro",
+      "SMS তালিকা",
+      "WhatsApp তালিকা",
+      "ডুপ্লিকেট নম্বর",
+      "ফোন নম্বর পরিষ্কার",
+      "বাংলাদেশি মোবাইল নম্বর"
+    ],
+    "featured_image": "media/shamokaldarpon/number-cleaner-pro-bangladesh-phone-number.jpg",
+    "original_url": "https://www.shamokaldarpon.com/number-cleaner-pro-bangladesh-phone-number/",
+    "markdown_path": "articles/shamokaldarpon/bangla/2027/number-cleaner-pro-bangladesh-phone-number.md"
+  },
+  {
     "archive_id": "royaltechbd-4691",
     "title": "Trigger Exit-Intent, Scroll & Cookie-Controlled Elementor Popups with Royal Modal Popup",
     "slug": "royalmodalpopup-widget-elementor",

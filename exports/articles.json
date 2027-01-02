@@ -1,5 +1,91 @@
 [
   {
+    "archive_id": "shamokaldarpon-6606",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 6606,
+    "title": "Royal Contact Form 7: Elementor-এ কন্টাক্ট ফর্ম ডিজাইন ও রিডাইরেক্টের সহজ সমাধান",
+    "slug": "royalcontactform7-widget-elementor",
+    "language": "bn",
+    "excerpt": "WordPress ওয়েবসাইটে যোগাযোগ বা লিড সংগ্রহের ফর্ম তৈরির জন্য Contact Form 7 এখনো বেশ জনপ্রিয় ও নির্ভরযোগ্য একটি প্লাগইন। তবে ডিফল্ট অবস্থায় এই ফর্ম সাইটে বসালে সেটি থিমের সাধারণ, সাদামাটা ডিজাইন ধরে নেয় এবং দেখতে খুব একটা আকর্ষণীয় হয় না। তাছাড়া ডিফল্ট ফর্ম সাবমিট করার পর ভিজিটরকে আলাদা কোনো থ্যাংক ইউ পেজে পাঠানোর সরাসরি অপশনও […]",
+    "published_at": "2027-01-02T09:42:40",
+    "modified_at": "2027-01-02T09:42:40",
+    "original_url": "https://www.shamokaldarpon.com/royalcontactform7-widget-elementor/",
+    "author": "মেহেদী আকরাম",
+    "categories": [
+      "ওয়েব ডিজাইন এবং ডেভেলপমেন্ট",
+      "ওয়ার্ডপ্রেস"
+    ],
+    "tags": [
+      "CF7 থ্যাংক ইউ পেজ রিডাইরেক্ট",
+      "Contact Form 7 স্টাইলার",
+      "Elementor ফর্ম ডিজাইন",
+      "Royal Addons",
+      "ওয়ার্ডপ্রেস ফর্ম"
+    ],
+    "featured_image": "media/shamokaldarpon/featured-royal-contact-form7.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2027/royalcontactform7-widget-elementor.md",
+    "content_hash": "696cc87a725a20cec1bd9b6dca4ac66d1f21a94c5c09af4ce504cf5d3882578e"
+  },
+  {
+    "archive_id": "royaltechbd-4693",
+    "source": "royaltechbd",
+    "source_name": "Royal Technologies",
+    "wordpress_id": 4693,
+    "title": "Build Interactive 3D Mouse Parallax Photo Layouts with Royal Image Collage for Elementor",
+    "slug": "royalimagecollage-widget-elementor",
+    "language": "en",
+    "excerpt": "Side-by-side square image grids rarely capture editorial depth or modern studio polish. Creating overlapping multi-photo compositions where foreground photos subtly float at different parallax speeds when a visitor moves their cursor normally requires custom JavaScript libraries and delicate absolute positioning CSS. In Part 38 of our widget series, we highlight Image Collage (RoyalImageCollage)—a Free visual […]",
+    "published_at": "2027-01-02T09:16:08",
+    "modified_at": "2027-01-02T09:16:08",
+    "original_url": "https://www.royaltechbd.com/royalimagecollage-widget-elementor/",
+    "author": "S M Mehdi Akram",
+    "categories": [
+      "Our Plugins",
+      "Royal Addons for Elementor"
+    ],
+    "tags": [
+      "3D Parallax Photos WordPress",
+      "Image Collage Elementor",
+      "Overlapping Image Mosaic Elementor",
+      "Royal Addons"
+    ],
+    "featured_image": "media/royaltechbd/featured-royal-image-collage.jpg",
+    "markdown_path": "articles/royaltechbd/english/2027/royalimagecollage-widget-elementor.md",
+    "content_hash": "170dc57f26858f452e7235b08394c635fd4d122cec5af8537bbb12c205455584"
+  },
+  {
+    "archive_id": "shamokaldarpon-7604",
+    "source": "shamokaldarpon",
+    "source_name": "সমকাল দর্পণ",
+    "wordpress_id": 7604,
+    "title": "Number Cleaner Pro: WhatsApp ও SMS পাঠানোর আগে বাংলাদেশি নম্বর পরিষ্কার করুন",
+    "slug": "number-cleaner-pro-bangladesh-phone-number",
+    "language": "bn",
+    "excerpt": "+880, স্পেস ও ড্যাশ মেশানো নম্বরের তালিকা Number Cleaner Pro দিয়ে এক ফরম্যাটে সাজিয়ে ডুপ্লিকেট বাদ দিন। ব্রাউজারেই চলে, লগইন লাগে না।",
+    "published_at": "2027-01-01T13:00:00",
+    "modified_at": "2027-01-01T13:00:00",
+    "original_url": "https://www.shamokaldarpon.com/number-cleaner-pro-bangladesh-phone-number/",
+    "author": "এস এম মেহেদী আকরাম",
+    "categories": [
+      "অটোমেশন",
+      "কম্পিউটার ও প্রযুক্তি",
+      "টিপস এন্ড ট্রিকস"
+    ],
+    "tags": [
+      "Number Cleaner Pro",
+      "Royal Technologies",
+      "SMS তালিকা",
+      "WhatsApp তালিকা",
+      "ডুপ্লিকেট নম্বর",
+      "ফোন নম্বর পরিষ্কার",
+      "বাংলাদেশি মোবাইল নম্বর"
+    ],
+    "featured_image": "media/shamokaldarpon/number-cleaner-pro-bangladesh-phone-number.jpg",
+    "markdown_path": "articles/shamokaldarpon/bangla/2027/number-cleaner-pro-bangladesh-phone-number.md",
+    "content_hash": "023e90fbe936fed8422f1e26055e80e59fca74625c2c07dc7a561afc4b47a6be"
+  },
+  {
     "archive_id": "royaltechbd-4691",
     "source": "royaltechbd",
     "source_name": "Royal Technologies",
